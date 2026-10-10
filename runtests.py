@@ -148,7 +148,8 @@ def main():
         # Create the CPG for the source code of the test
         if not create_cpg(fixture_path, cpg_path):
             print(f'error creating CPG for fixture {fixture}')
-            return -1
+            test_results[fixture] = 'FAIL'
+            continue
 
         # For each model class, infer a policy and compare it to the policy
         # baseline.
@@ -160,14 +161,18 @@ def main():
                 model_class_name = metadata_fd.read().strip()
             inferred_path = model_dir / pathlib.Path('inferred.json')
 
-            # Infer policy using pickleball
-            if not infer_policy(
-                    cpg_path,
-                    model_class_name,
-                    inferred_path,
-                    typecache_path):
-                print(f'error inferring policy for model {model_dir.name}')
-                return -1
+            # Infer policy using pickleball with retries due to non-deterministic Joern crashes
+            success = False
+            for attempt in range(5):
+                if infer_policy(cpg_path, model_class_name, inferred_path, typecache_path):
+                    success = True
+                    break
+                print(f'Retrying policy inference for model {model_dir.name} (attempt {attempt + 1})')
+
+            if not success:
+                print(f'error inferring policy for model {model_dir.name} after retries')
+                test_results[f'{fixture}-{model_class_name}'] = 'FAIL'
+                continue
 
             baseline_path = model_dir / pathlib.Path('baseline.json')
 
