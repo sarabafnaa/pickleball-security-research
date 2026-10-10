@@ -90,3 +90,12 @@ Build from `git diff --stat` and `git status`:
 ## 11. Unresolved Questions
 - What mechanism or undocumented step is intended to populate `typecache/`?
 - What exactly causes the intermittent, non-deterministic `XImportResolverPass` and `XInheritanceFullNamePass` crashes during Joern's policy inference phase?
+
+## 12. Baseline Commits
+Branch `baseline-and-research`, based on upstream `9f69c87`. These hashes are from after the author-reset rebase.
+- `5430cb5` fix: pass --use-cpg flag to create_cpg (candidate bug fix, VERIFIED no-op before)
+- `c1eceff` chore: remove simplest-inheritance (registered in FIXTURES, no directory; upstream defect)
+- `e8b9269` test: retry infer_policy on Joern crash, continue on fixture failure (infrastructure change)
+- `6d11c0f` docs: baseline report, logs and enforcer smoke tests
+- Not committed: `query_cpg.sc` at the repo root (copy committed under `research/scripts/`).
+- Tag `baseline-v1` marks the final baseline commit.
