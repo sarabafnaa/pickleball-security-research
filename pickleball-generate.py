@@ -205,6 +205,7 @@ if __name__ == '__main__':
         available_mem,
         out_path=intermediate_cpg,
         ignore_paths=args.ignore_paths,
+        use_cpg=args.use_cpg,
         dry_run=args.dry_run)
 
     if args.only_cpg:
