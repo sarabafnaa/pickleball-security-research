@@ -1,0 +1,12 @@
+{
+  "model.py:<module>.Model": {
+    "globals": [
+      "model.Model",
+      "parentmodel.Foo",
+      "parentmodel.rebuild_tensor"
+    ],
+    "reduces": [
+      "parentmodel.rebuild_tensor"
+    ]
+  }
+}

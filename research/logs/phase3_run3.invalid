@@ -1,0 +1,66 @@
+time="2026-10-09T21:58:50+05:30" level=warning msg="Found orphan containers ([pickleball-pickleball-generate-run-f0621bf9cfba]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container pickleball-pickleball-generate-run-e4e2a2b822e6 Creating 
+ Container pickleball-pickleball-generate-run-e4e2a2b822e6 Created 
+[94m[*] Test fixture: annotations[0m
+- Creating CPG: /pickleball/analyze/tests/annotations
+- Command: /joern/joern-parse /pickleball/analyze/tests/annotations/src -o /pickleball/analyze/tests/annotations/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/annotations/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/annotations/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: no-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/no-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/no-inheritance/src -o /pickleball/analyze/tests/no-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/no-inheritance/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/no-inheritance/models/Model/inferred.json
+b'Oct 09, 2026 4:31:07 PM org.jline.utils.Log logr\nWARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)\nexecuting /pickleball/analyze/analyze.sc with params=Map(inputPath -> /pickleball/analyze/tests/no-inheritance/out.cpg, modelClass -> model.py:<module>.Model, outputPath -> /pickleball/analyze/tests/no-inheritance/models/Model/inferred.json)\nCreating project `out.cpg1` for CPG at `/pickleball/analyze/tests/no-inheritance/out.cpg`\nCreating working copy of CPG to be safe\nLoading base CPG from: /joern/workspace/out.cpg1/cpg.bin.tmp\nOverlay dataflowOss already exists - skipping\nThe graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit\njava.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "$this" is null\n\tat scala.collection.StringOps$.stripPrefix$extension(StringOps.scala:735)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart$$anonfun$1(XImportResolverPass.scala:28)\n\tat scala.collection.Iterator$$anon$9.next(Iterator.scala:584)\n\tat scala.collection.IterableOnceOps.foreach(IterableOnce.scala:576)\n\tat scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:574)\n\tat scala.collection.AbstractIterator.foreach(Iterator.scala:1300)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:33)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:26)\n\tat io.shiftleft.passes.ConcurrentWriterCpgPass.createApplySerializeAndStore$$anonfun$1(ParallelCpgPass.scala:91)\n\tat scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)\n\tat scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)\n\tat java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1311)\n\tat java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)\n\tat java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)\n\tat java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)\n\n'
+Retrying policy inference for model Model (attempt 1)
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/no-inheritance/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/no-inheritance/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.6153846153846154
+- globals precision: 0.4444444444444444
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: simple-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/simple-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/simple-inheritance/src -o /pickleball/analyze/tests/simple-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/simple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/simple-inheritance/models/SpecializedModel/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.631578947368421
+- globals precision: 0.46153846153846156
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: multiple-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/multiple-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/multiple-inheritance/src -o /pickleball/analyze/tests/multiple-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/multiple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json
+b'Oct 09, 2026 4:36:36 PM org.jline.utils.Log logr\nWARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)\nexecuting /pickleball/analyze/analyze.sc with params=Map(inputPath -> /pickleball/analyze/tests/multiple-inheritance/out.cpg, modelClass -> model.py:<module>.SpecializedModel, outputPath -> /pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json)\nCreating project `out.cpg4` for CPG at `/pickleball/analyze/tests/multiple-inheritance/out.cpg`\nCreating working copy of CPG to be safe\nLoading base CPG from: /joern/workspace/out.cpg4/cpg.bin.tmp\nOverlay dataflowOss already exists - skipping\nThe graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit\njava.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "$this" is null\n\tat scala.collection.StringOps$.stripPrefix$extension(StringOps.scala:735)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart$$anonfun$1(XImportResolverPass.scala:28)\n\tat scala.collection.Iterator$$anon$9.next(Iterator.scala:584)\n\tat scala.collection.IterableOnceOps.foreach(IterableOnce.scala:576)\n\tat scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:574)\n\tat scala.collection.AbstractIterator.foreach(Iterator.scala:1300)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:33)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:26)\n\tat io.shiftleft.passes.ConcurrentWriterCpgPass.createApplySerializeAndStore$$anonfun$1(ParallelCpgPass.scala:91)\n\tat scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)\n\tat scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)\n\tat java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1311)\n\tat java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)\n\tat java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)\n\tat java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)\n\n'
+Retrying policy inference for model SpecializedModel (attempt 1)
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/multiple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json
+b'Oct 09, 2026 4:38:14 PM org.jline.utils.Log logr\nWARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)\nexecuting /pickleball/analyze/analyze.sc with params=Map(inputPath -> /pickleball/analyze/tests/multiple-inheritance/out.cpg, modelClass -> model.py:<module>.SpecializedModel, outputPath -> /pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json)\nCreating project `out.cpg5` for CPG at `/pickleball/analyze/tests/multiple-inheritance/out.cpg`\nCreating working copy of CPG to be safe\nLoading base CPG from: /joern/workspace/out.cpg5/cpg.bin.tmp\nOverlay dataflowOss already exists - skipping\nThe graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit\njava.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "$this" is null\n\tat scala.collection.StringOps$.stripPrefix$extension(StringOps.scala:735)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart$$anonfun$1(XImportResolverPass.scala:28)\n\tat scala.collection.Iterator$$anon$9.next(Iterator.scala:584)\n\tat scala.collection.IterableOnceOps.foreach(IterableOnce.scala:576)\n\tat scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:574)\n\tat scala.collection.AbstractIterator.foreach(Iterator.scala:1300)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:33)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:26)\n\tat io.shiftleft.passes.ConcurrentWriterCpgPass.createApplySerializeAndStore$$anonfun$1(ParallelCpgPass.scala:91)\n\tat scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)\n\tat scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)\n\tat java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1311)\n\tat java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)\n\tat java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)\n\tat java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)\n\n'
+Retrying policy inference for model SpecializedModel (attempt 2)
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/multiple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.42105263157894735
+- globals precision: 0.26666666666666666
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: nested-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/nested-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/nested-inheritance/src -o /pickleball/analyze/tests/nested-inheritance/out.cpg

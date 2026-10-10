@@ -1,0 +1,3 @@
+time="2026-10-09T22:14:56+05:30" level=warning msg="Found orphan containers ([pickleball-pickleball-generate-run-f0621bf9cfba]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container pickleball-pickleball-generate-run-f647d12e0879 Creating 
+ Container pickleball-pickleball-generate-run-f647d12e0879 Created 

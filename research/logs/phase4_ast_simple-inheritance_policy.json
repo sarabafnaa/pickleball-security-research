@@ -1,0 +1,1 @@
+{"model.py:<module>.SpecializedModel":{"globals":["model.create_tensor","builtins.str","model.Baz","__builtin__.str","model.SGD","model.Foo","__builtin__.dict","model.Optimizer","__builtin__.int","model.Model","builtins.int","model.SpecializedModel","builtins.dict"],"reduces":["model.create_tensor"]}}

@@ -1,0 +1,20 @@
+time="2026-10-09T21:59:23+05:30" level=warning msg="Found orphan containers ([pickleball-pickleball-generate-run-f0621bf9cfba]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container pickleball-pickleball-generate-run-ba9eb2f9c5dc Creating 
+ Container pickleball-pickleball-generate-run-ba9eb2f9c5dc Created 
+[94m[*] Test fixture: reduce-ancestor-library[0m
+- Creating CPG: /pickleball/analyze/tests/reduce-ancestor-library
+- Command: /joern/joern-parse /pickleball/analyze/tests/reduce-ancestor-library/src -o /pickleball/analyze/tests/reduce-ancestor-library/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce-ancestor-library/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json
+b'Oct 09, 2026 4:30:30 PM org.jline.utils.Log logr\nWARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)\nexecuting /pickleball/analyze/analyze.sc with params=Map(inputPath -> /pickleball/analyze/tests/reduce-ancestor-library/out.cpg, modelClass -> model.py:<module>.Child, outputPath -> /pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json)\nCreating project `out.cpg` for CPG at `/pickleball/analyze/tests/reduce-ancestor-library/out.cpg`\nCreating working copy of CPG to be safe\nLoading base CPG from: /joern/workspace/out.cpg/cpg.bin.tmp\nOverlay dataflowOss already exists - skipping\nThe graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit\njava.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "$this" is null\n\tat scala.collection.StringOps$.stripPrefix$extension(StringOps.scala:735)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart$$anonfun$1(XImportResolverPass.scala:28)\n\tat scala.collection.Iterator$$anon$9.next(Iterator.scala:584)\n\tat scala.collection.IterableOnceOps.foreach(IterableOnce.scala:576)\n\tat scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:574)\n\tat scala.collection.AbstractIterator.foreach(Iterator.scala:1300)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:33)\n\tat io.joern.x2cpg.passes.frontend.XImportResolverPass.runOnPart(XImportResolverPass.scala:26)\n\tat io.shiftleft.passes.ConcurrentWriterCpgPass.createApplySerializeAndStore$$anonfun$1(ParallelCpgPass.scala:91)\n\tat scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)\n\tat scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)\n\tat java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1311)\n\tat java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841)\n\tat java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806)\n\tat java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:177)\n\n'
+Retrying policy inference for model Child (attempt 1)
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce-ancestor-library/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+Tests passed: 1 / 1

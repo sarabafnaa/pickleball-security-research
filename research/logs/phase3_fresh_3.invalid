@@ -1,0 +1,6 @@
+time="2026-10-09T22:14:35+05:30" level=warning msg="Found orphan containers ([pickleball-pickleball-generate-run-f0621bf9cfba]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container pickleball-pickleball-generate-run-c7a9a0a7c6ef Creating 
+ Container pickleball-pickleball-generate-run-c7a9a0a7c6ef Created 
+[94m[*] Test fixture: reduce-ancestor-library[0m
+- Creating CPG: /pickleball/analyze/tests/reduce-ancestor-library
+- Command: /joern/joern-parse /pickleball/analyze/tests/reduce-ancestor-library/src -o /pickleball/analyze/tests/reduce-ancestor-library/out.cpg
