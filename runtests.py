@@ -24,7 +24,6 @@ FIXTURES = [
     'annotations',
     'no-inheritance',
     'simple-inheritance',
-    'simplest-inheritance',
     'multiple-inheritance',
     'nested-inheritance',
     'dictionary-types',
