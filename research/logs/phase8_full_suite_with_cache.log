@@ -1,0 +1,140 @@
+time="2026-10-11T16:32:04+05:30" level=warning msg="Found orphan containers ([pickleball-pickleball-generate-run-f0621bf9cfba pickleball-pickleball-generate-run-14f93467b310]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container pickleball-pickleball-generate-run-b9726bfd0bd8 Creating 
+ Container pickleball-pickleball-generate-run-b9726bfd0bd8 Created 
+[94m[*] Test fixture: annotations[0m
+- Creating CPG: /pickleball/analyze/tests/annotations
+- Command: /joern/joern-parse /pickleball/analyze/tests/annotations/src -o /pickleball/analyze/tests/annotations/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/annotations/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/annotations/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: no-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/no-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/no-inheritance/src -o /pickleball/analyze/tests/no-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/no-inheritance/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/no-inheritance/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.6153846153846154
+- globals precision: 0.4444444444444444
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: simple-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/simple-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/simple-inheritance/src -o /pickleball/analyze/tests/simple-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/simple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/simple-inheritance/models/SpecializedModel/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.631578947368421
+- globals precision: 0.46153846153846156
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: multiple-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/multiple-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/multiple-inheritance/src -o /pickleball/analyze/tests/multiple-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/multiple-inheritance/out.cpg --param modelClass=model.py:<module>.SpecializedModel --param outputPath=/pickleball/analyze/tests/multiple-inheritance/models/SpecializedModel/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.42105263157894735
+- globals precision: 0.26666666666666666
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: nested-inheritance[0m
+- Creating CPG: /pickleball/analyze/tests/nested-inheritance
+- Command: /joern/joern-parse /pickleball/analyze/tests/nested-inheritance/src -o /pickleball/analyze/tests/nested-inheritance/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/nested-inheritance/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/nested-inheritance/models/Child/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.8
+- globals precision: 0.6666666666666666
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: dictionary-types[0m
+- Creating CPG: /pickleball/analyze/tests/dictionary-types
+- Command: /joern/joern-parse /pickleball/analyze/tests/dictionary-types/src -o /pickleball/analyze/tests/dictionary-types/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/dictionary-types/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/dictionary-types/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.5
+- globals precision: 0.3333333333333333
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: interprocedural-attribute-writes[0m
+- Creating CPG: /pickleball/analyze/tests/interprocedural-attribute-writes
+- Command: /joern/joern-parse /pickleball/analyze/tests/interprocedural-attribute-writes/src -o /pickleball/analyze/tests/interprocedural-attribute-writes/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/interprocedural-attribute-writes/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/interprocedural-attribute-writes/models/Model/inferred.json
+[92m[+] PASS[0m
+- globals F1: 0.36363636363636365
+- globals precision: 0.2222222222222222
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: reduce[0m
+- Creating CPG: /pickleball/analyze/tests/reduce
+- Command: /joern/joern-parse /pickleball/analyze/tests/reduce/src -o /pickleball/analyze/tests/reduce/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce/out.cpg --param modelClass=Person --param outputPath=/pickleball/analyze/tests/reduce/models/Person/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: reduce-ancestor[0m
+- Creating CPG: /pickleball/analyze/tests/reduce-ancestor
+- Command: /joern/joern-parse /pickleball/analyze/tests/reduce-ancestor/src -o /pickleball/analyze/tests/reduce-ancestor/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce-ancestor/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/reduce-ancestor/models/Child/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: reduce-ancestor-library[0m
+- Creating CPG: /pickleball/analyze/tests/reduce-ancestor-library
+- Command: /joern/joern-parse /pickleball/analyze/tests/reduce-ancestor-library/src -o /pickleball/analyze/tests/reduce-ancestor-library/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce-ancestor-library/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json
+b'Oct 11, 2026 11:08:23 AM org.jline.utils.Log logr\nWARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)\nexecuting /pickleball/analyze/analyze.sc with params=Map(inputPath -> /pickleball/analyze/tests/reduce-ancestor-library/out.cpg, modelClass -> model.py:<module>.Child, outputPath -> /pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json)\nCreating project `out.cpg9` for CPG at `/pickleball/analyze/tests/reduce-ancestor-library/out.cpg`\nCreating working copy of CPG to be safe\nLoading base CPG from: /joern/workspace/out.cpg9/cpg.bin.tmp\nOverlay dataflowOss already exists - skipping\nThe graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit\njava.lang.NullPointerException: Cannot invoke "overflowdb.AdjacentNodes.getOffset(int)" because "adjacentNodesTmp" is null\n\tat overflowdb.NodeDb.startIndex(NodeDb.java:679)\n\tat overflowdb.NodeDb.createAdjacentNodeScalaIteratorByOffSet(NodeDb.java:610)\n\tat io.shiftleft.codepropertygraph.generated.nodes.MethodDb.containsOut(Method.scala:668)\n\tat io.shiftleft.codepropertygraph.generated.nodes.MethodDb._callViaContainsOut(Method.scala:671)\n\tat io.shiftleft.codepropertygraph.generated.nodes.Method._callViaContainsOut(Method.scala:246)\n\tat io.joern.x2cpg.passes.frontend.XInheritanceFullNamePass.$anonfun$2(XInheritanceFullNamePass.scala:60)\n\tat scala.collection.Iterator$$anon$10.nextCur(Iterator.scala:594)\n\tat scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:608)\n\tat scala.collection.Iterator$ConcatIterator.hasNext(Iterator.scala:1149)\n\tat scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:601)\n\tat scala.collection.Iterator$$anon$6.hasNext(Iterator.scala:477)\n\tat scala.collection.immutable.List.prependedAll(List.scala:155)\n\tat scala.collection.IterableOnceOps.toList(IterableOnce.scala:1315)\n\tat scala.collection.IterableOnceOps.toList$(IterableOnce.scala:1315)\n\tat scala.collection.AbstractIterator.toList(Iterator.scala:1300)\n\tat overflowdb.traversal.TraversalSugarExt$.l$extension(Traversal.scala:25)\n\tat io.joern.x2cpg.passes.frontend.XInheritanceFullNamePass.resolveInheritedTypeFullName(XInheritanceFullNamePass.scala:64)\n\tat io.joern.x2cpg.passes.frontend.XInheritanceFullNamePass.runOnPart(XInheritanceFullNamePass.scala:32)\n\tat io.joern.x2cpg.passes.frontend.XInheritanceFullNamePass.runOnPart(XInheritanceFullNamePass.scala:31)\n\tat io.shiftleft.passes.NewStyleCpgPassBase$$anon$2.accept(CpgPass.scala:152)\n\tat io.shiftleft.passes.NewStyleCpgPassBase$$anon$2.accept(CpgPass.scala:151)\n\tat java.base/java.util.stream.ReduceOps$4ReducingSink.accept(ReduceOps.java:220)\n\tat java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1006)\n\tat java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)\n\tat java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)\n\tat java.base/java.util.stream.ReduceOps$ReduceTask.doLeaf(ReduceOps.java:960)\n\tat java.base/java.util.stream.ReduceOps$ReduceTask.doLeaf(ReduceOps.java:934)\n\tat java.base/java.util.stream.AbstractTask.compute(AbstractTask.java:327)\n\tat java.base/java.util.concurrent.CountedCompleter.exec(CountedCompleter.java:754)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)\n\tat java.base/java.util.concurrent.ForkJoinTask.invoke(ForkJoinTask.java:667)\n\tat java.base/java.util.stream.ReduceOps$ReduceOp.evaluateParallel(ReduceOps.java:927)\n\tat java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:233)\n\tat java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:693)\n\tat io.shiftleft.passes.NewStyleCpgPassBase.runWithBuilder(CpgPass.scala:157)\n\tat io.shiftleft.passes.ForkJoinParallelCpgPass.createApplySerializeAndStore(CpgPass.scala:72)\n\tat io.shiftleft.passes.NewStyleCpgPassBase.createAndApply(CpgPass.scala:124)\n\tat io.joern.console.cpgcreation.PythonSrcCpgGenerator.applyPostProcessingPasses(PythonSrcCpgGenerator.scala:33)\n\tat io.joern.console.Console.applyPostProcessingPasses(Console.scala:405)\n\tat io.joern.console.Console.importCpg$$anonfun$2(Console.scala:376)\n\tat scala.Option.foreach(Option.scala:437)\n\tat io.joern.console.Console.importCpg(Console.scala:376)\n\tat ScalaReplPP$.main(scala-repl-pp-script-with-predef17915194318252629595.sc:830)\n\tat ScalaReplPP$.$anonfun$23(scala-repl-pp-script-with-predef17915194318252629595.sc:862)\n\tat replpp.shaded.mainargs.Invoker$.$anonfun$2(Invoker.scala:68)\n\tat replpp.shaded.mainargs.Result.flatMap(Result.scala:13)\n\tat replpp.shaded.mainargs.Result.flatMap$(Result.scala:7)\n\tat replpp.shaded.mainargs.Result$Success.flatMap(Result.scala:23)\n\tat replpp.shaded.mainargs.Invoker$.invoke0(Invoker.scala:68)\n\tat replpp.shaded.mainargs.Invoker$.invoke(Invoker.scala:77)\n\tat replpp.shaded.mainargs.Invoker$.invokeLocal$1(Invoker.scala:89)\n\tat replpp.shaded.mainargs.Invoker$.groupArgs$1$$anonfun$2(Invoker.scala:103)\n\tat replpp.shaded.mainargs.Result.flatMap(Result.scala:13)\n\tat replpp.shaded.mainargs.Result.flatMap$(Result.scala:7)\n\tat replpp.shaded.mainargs.Result$Success.flatMap(Result.scala:23)\n\tat replpp.shaded.mainargs.Invoker$.groupArgs$1(Invoker.scala:103)\n\tat replpp.shaded.mainargs.Invoker$.runMains(Invoker.scala:108)\n\tat replpp.shaded.mainargs.ParserForMethods.runRaw0(Parser.scala:170)\n\tat replpp.shaded.mainargs.ParserForMethods.runEither(Parser.scala:108)\n\tat replpp.shaded.mainargs.ParserForMethods.runEither(Parser.scala:151)\n\tat replpp.shaded.mainargs.ParserForMethods.runOrExit(Parser.scala:56)\n\tat ScalaReplPP$.main(scala-repl-pp-script-with-predef17915194318252629595.sc:862)\n\tat ScalaReplPP.main(scala-repl-pp-script-with-predef17915194318252629595.sc)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:578)\n\tat replpp.scripting.ScriptingDriver.compileAndRun$$anonfun$1(ScriptingDriver.scala:55)\n\tat scala.Option.flatMap(Option.scala:283)\n\tat replpp.scripting.ScriptingDriver.compileAndRun(ScriptingDriver.scala:61)\n\tat replpp.scripting.NonForkingScriptRunner$.exec(NonForkingScriptRunner.scala:58)\n\tat replpp.scripting.NonForkingScriptRunner$.main(NonForkingScriptRunner.scala:23)\n\tat replpp.scripting.NonForkingScriptRunner.main(NonForkingScriptRunner.scala)\n\n'
+Retrying policy inference for model Child (attempt 1)
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/reduce-ancestor-library/out.cpg --param modelClass=model.py:<module>.Child --param outputPath=/pickleball/analyze/tests/reduce-ancestor-library/models/Child/inferred.json
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+[94m[*] Test fixture: inherit-from-library[0m
+- Creating CPG: /pickleball/analyze/tests/inherit-from-library
+- Command: /joern/joern-parse /pickleball/analyze/tests/inherit-from-library/src -o /pickleball/analyze/tests/inherit-from-library/out.cpg
+- Inferring policy
+- Command: /joern/joern --script /pickleball/analyze/analyze.sc --param inputPath=/pickleball/analyze/tests/inherit-from-library/out.cpg --param modelClass=model.py:<module>.Model --param outputPath=/pickleball/analyze/tests/inherit-from-library/models/Model/inferred.json --param cache=/pickleball/analyze/tests/inherit-from-library/typecache
+[92m[+] PASS[0m
+- globals F1: 1.0
+- globals precision: 1.0
+- globals recall: 1.0
+- reduces F1: 1.0
+- reduces precision: 1.0
+- reduces recall: 1.0
+Tests passed: 11 / 11
