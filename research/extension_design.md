@@ -5,10 +5,10 @@
 
 **Falsifiable Hypotheses:**
 1. Hardened policies generated via gadget-chain reachability analysis will reduce the number of allowed `globals` compared to the baseline (over-approximated) PickleBall policies.
-   - *Refutation Criterion:* If the hardened policy size is identical to the baseline policy size across all fixtures, this hypothesis is refuted.
-2. Hardened policies will maintain a 100% benign compatibility rate for all tests in the current suite that successfully load under baseline policies.
+   - *Refutation Criterion:* This requires per-fixture reporting of globals removed. If the hardened policy size is identical to the baseline policy size across all fixtures, this hypothesis is refuted.
+2. No baseline-passing fixture will regress under the hardened policy (this is a compatibility measure only and says nothing about security).
    - *Refutation Criterion:* If any of the 10 passing baseline fixtures fail to load and run under the hardened policy, this hypothesis is refuted.
-3. The enforcer, when applying the hardened policy, will substitute `StubObjects` for malicious payloads, successfully blocking execution of known deserialization gadget exploits during unpickling.
+3. The enforcer's blocking rate on canary payloads under the hardened policy can be measured to determine if substituting `StubObjects` is effective at preventing execution.
    - *Refutation Criterion:* If any malicious canary payload successfully executes its side effect during unpickling, this hypothesis is refuted.
 
 ## 2. Inputs and Outputs
@@ -26,7 +26,7 @@
 1. **Initialize:** Load the baseline `globals` and `reduces` list from the `analyze.sc` output JSON.
 2. **Identify Sinks:** Define a list of known dangerous sinks (e.g., `os.system`, `subprocess.Popen`, `eval`, `exec`).
 3. **Trace Candidate Paths:** Query the CPG to find all reachable paths from the allowed `globals`/`reduces` (sources) to any of the dangerous sinks. *Note: CPG reachability is treated as a candidate-path signal, not proof of exploitability.*
-4. **Prune Policy:** For any global/reduce that has a candidate path to a dangerous sink, remove it from the allowed policy if it is not strictly required by the benign model (heuristically determined, or flagged for manual review).
+4. **Prune Policy:** For any global/reduce that has a candidate path to a dangerous sink, remove it from the allowed policy if it is not strictly required by the benign model (**UNKNOWN**: it is an open design question how to accurately decide what is "required"; a candidate approach is to record which globals the enforcer's unpickler requests when loading each benign fixture).
 5. **Output:** Generate the finalized, hardened JSON policy.
 
 **Data Structures:**
@@ -44,15 +44,16 @@
 - **Defender Capabilities:** The analyzer narrows the allowed set of globals; it does not prove safety, and reachability is a candidate signal only. The defender runs the unpickler in an isolated container with an enforcer applying the hardened policy.
 
 **Limitations:**
-- The analyzer relies on CPG reachability, which may suffer from over-approximation or missed dynamic invocations (false negatives).
-- Docker containers run under emulation (`linux/amd64` on `arm64` host); `Xmx` limits and Joern non-determinism (VERIFIED crashes in Phase 3) may constrain the scale of CPG analysis.
+- The analyzer relies on CPG reachability, which may suffer from over-approximation or missed dynamic invocations (false negatives). Detection is inherently bounded by the completeness of the defined sink list.
+- Docker containers run under emulation (`linux/amd64` on `arm64` host); `Xmx` limits and Joern non-determinism (VERIFIED crashes in Phase 3) may constrain the scale of CPG analysis. The root cause of the Joern crashes remains UNKNOWN and is not conclusively attributed to emulation.
+- The enforcer's own behavior (i.e., whether a `StubObject` actually neutralizes an exploit when called) is itself under test.
 - The definition of "benign" relies entirely on the coverage of the existing test fixtures.
 
 ## 6. Test Categories
 **Environment & Pre-run Checklist:** 
 All tests must run in a strictly isolated environment adhering to this checklist:
 - `--network none`
-- Read-only volume mount for the repository (or a discrete copy of it).
+- Read-only volume mount for the repository (or a discrete copy of it). The container's only writable path must be `/tmp`.
 - Run as non-root user.
 - No host paths mounted with write access.
 - Execution strictly inside the container (never on the host).
@@ -62,7 +63,7 @@ All tests must run in a strictly isolated environment adhering to this checklist
 2. **Malicious Tests (Canary Payloads):** Crafted pickles containing harmless canary operations using constants only (e.g., eval of the fixed string `"1+1"`, never reading from input). Examples:
    - Creating a dummy file (`/tmp/canary_<random>`).
    - Triggering a predictable exception.
-   - Using `getattr` or `eval` to compute `"1+1"`.
+   - Using `getattr` on a fixed attribute of a fixed object (e.g., `getattr(int, '__doc__')`) or `eval` to compute `"1+1"`.
 
 ## 7. Metrics
 - **Malicious-Payload Blocking Rate:** Percentage of malicious canary payloads successfully intercepted by the enforcer.
@@ -73,20 +74,15 @@ All tests must run in a strictly isolated environment adhering to this checklist
 - **Policy Size:** Absolute count of allowed `globals` and `reduces`.
 
 **Defining "Blocked":**
-A payload is considered "blocked" if the canary did NOT fire AND the outcome has a recorded reason matching one of the following:
-(a) The stub raised an exception.
-(b) The stub returned or did nothing.
-(c) The global was never reached.
-
-If the canary fired, the payload was NOT blocked.
-(d) An unrelated crash occurred. (This is counted as inconclusive, not as blocked).
-
-**Stub Investigation Design (`research/stub_probe.py`):**
-To determine how `StubObjects` behave when executed (e.g., whether they raise an exception when called), a separate script `research/stub_probe.py` is proposed. It will use a benign probe pickle that attempts to load a global explicitly excluded from the policy, where the call to that global has no side effect. This design will verify whether the unpickler triggers behavior (a) or (b) above. (Script to be implemented only after approval).
+A payload is considered "blocked" if the canary did NOT fire AND the outcome has a recorded reason matching one of the following: (a) The stub raised an exception; (b) The stub returned or did nothing; (c) The global was never reached.
+If the canary fired, the payload was NOT blocked. (d) An unrelated crash occurred. (This is counted as inconclusive, not as blocked).
 
 ## 8. Baseline vs. Extension Comparison
 - **Precision Measurement:** The original `runtests.py` checks only `recall >= 1.0` (VERIFIED). We will add scripts to measure precision and exact policy size. Ground truth for precision is currently **UNKNOWN** and must be defined manually or derived from `baseline.json`.
 - **Ablations:** We will compare the baseline over-approximated policy against the hardened policy to measure the exact reduction in policy size and track benign breakage rates.
+
+**Stub Investigation Design:**
+To determine how `StubObjects` behave when executed, a separate script `research/stub_probe.py` is proposed. It will use a benign probe pickle that attempts to load a global explicitly excluded from the policy, where the call to that global has no side effect. This design will verify whether the unpickler triggers behavior (a) or (b) above. (Script to be implemented only after approval).
 
 ## 9. Related-Work Checklist
 All claims of novelty, security improvement, or performance must be checked against the following works BEFORE making assertions. As web search cannot be conducted, the current status of these checks is marked as UNVERIFIED.
