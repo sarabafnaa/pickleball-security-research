@@ -37,7 +37,7 @@ TRACE_SHA256 = "d8cc95e9d94054f52d8b4c3a68d2e34a264d867a469b927c535a69b73143237e
 USER_AGENT = "metadata-snapshot/1.0"
 MAX_BYTES = 20_000_000  # no metadata record or card should come near this
 ATTEMPTS = 4
-PAUSE_SECONDS = 0.5
+PAUSE_SECONDS = 3.5  # fewer than 100 model cards in 5 minutes
 
 # The only two kinds of address this script may open, redirects included.
 ALLOWED_PATHS = (
@@ -66,6 +66,9 @@ class CheckedRedirects(urllib.request.HTTPRedirectHandler):
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         check_url(newurl)
+        query = urllib.parse.urlsplit(req.full_url).query
+        if query and not urllib.parse.urlsplit(newurl).query:
+            newurl += "?" + query  # without blobs=true the reply has no hashes
         return super().redirect_request(req, fp, 307 if code == 308 else code, msg, headers, newurl)
 
 
@@ -83,6 +86,9 @@ def fetch(url):
         try:
             with OPENER.open(request, timeout=60) as response:
                 body = response.read(MAX_BYTES + 1)
+                expected = str(response.headers.get("Content-Length"))
+            if expected.isdigit() and len(body) < min(int(expected), MAX_BYTES + 1):
+                raise http.client.IncompleteRead(body)  # read() does not report this itself
             if len(body) > MAX_BYTES:
                 return None, "response too large"
             return body, None

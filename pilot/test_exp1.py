@@ -1163,6 +1163,29 @@ class MetadataReplies(unittest.TestCase):
                 ):
                     self.assertEqual(collect.fetch(self.api("a")), expected)
 
+    def test_cut_reply_and_lost_query_are_noticed(self):
+        """Both gave an answer that looked complete before."""
+        asked = []
+
+        class MadeUpSite(urllib.request.HTTPSHandler):
+            def https_open(self, request):
+                asked.append(request.full_url)
+                message, code, body = http.client.HTTPMessage(), 200, b"0123456789"
+                if "/new/" not in request.full_url:
+                    code, message["Location"] = 307, "/api/models/new/name"
+                elif len(asked) == 2:
+                    body = b"0123"
+                message["Content-Length"] = "10"
+                response = urllib.response.addinfourl(io.BytesIO(body), message, "", code)
+                response.msg = "made up"
+                return response
+
+        opener = urllib.request.build_opener(collect.CheckedRedirects, MadeUpSite)
+        with mock.patch.object(collect, "OPENER", opener):
+            self.assertEqual(collect.fetch(self.api("a")), (b"0123456789", None))
+        self.assertEqual(asked, [self.api("a"), "https://huggingface.co/api/models/new/name?blobs=true"] * 2)
+        self.assertEqual(self.waits, [10])
+
     def test_a_stopped_collection_leaves_only_cards_and_must_start_in_a_new_folder(self):
         self.card_replies = {self.card("a"): [b"A card."]}
         with self.assertRaises(KeyboardInterrupt):

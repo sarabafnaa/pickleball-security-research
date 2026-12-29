@@ -30,3 +30,18 @@
 **E. Visibility.** For groups left out under C or D, or under step 1 of point 20, the report states how many had a failed load, an unprocessed file or a crash without an identified cause under P4 or P6. It also shows what the conservative D and its upper limit would be if those groups counted as disagreements. This figure is descriptive and changes no verdict.
 
 **F. No silent replacement.** After selection step 6 a selected model is never replaced. Before that step, every skipped candidate is logged with its reason.
+
+## Script Correction 1 — G4 Metadata Collector
+
+- **Date:** 2026-12-29
+- **Recorded by:** Sara Bafna
+- **Results seen before this change:** No real metadata collection results or Experiment 1 coverage results had been examined.
+- **Reason for change:** Offline testing identified issues involving incomplete model-card responses, repository redirects losing the file-list query, and request pacing.
+- **Changes made:**
+  1. Increased the request interval to 3.5 seconds.
+  2. Preserved the `blobs=true` query when following repository redirects.
+  3. Added detection of truncated responses.
+  4. Added an automated test for the correction.
+- **Validation:** 109 synthetic tests passed before the correction; 110 synthetic tests passed after it.
+- **Scope:** This correction changes metadata collection reliability only. Research hypotheses, thresholds, repository selection, grouping rules, and analysis methods remain unchanged.
+- **Real-data status:** No Hugging Face metadata collection has been performed as part of this correction.
