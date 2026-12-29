@@ -109,3 +109,54 @@ As registered, an `unresolved` pair is not linked in the primary analysis and is
 **J. Privacy change to Deviation Note 1.** Before the note was committed, its sections B and G were changed so that they do not state labeller 2's relationship to the author. A sentence in section C now refers here. That person has not consented to publishing it. The withheld detail does not affect the ratings, because labeller 2 decided nothing. The text as first approved is kept in the private project record. SHA-256 of `amendments.md` with that text: `74e2da891ae9520dfe8653fcb1655df6bb5eb82b4910bf95395130fd4ea0dc05`.
 
 **K. Disclosure in the paper.** The paper says in its methods, results and limitations that AI rated rule 4 in place of the two registered human labellers.
+
+## Amendment 3 — Definitions of the causes for missing permissions
+
+- **Date adopted:** 2026-12-29, 15:16 UTC
+- **Entered here:** 2026-12-29, 15:20 UTC
+- **Approved by:** Sara Bafna, by choosing "Adopt the definitions" on a project decision card
+- **Results seen before this amendment:** none. It was adopted before Experiment 1 ran. When it was entered, both runs had finished and been compared by hash, but no result had been opened.
+- **Reason:** section 7 names six causes without defining them. The share of one cause matters for the "too narrow" finding in section 8.
+- **Not changed:** the six causes, the 80% limit, the agreement figures, and the requirement that two people label the causes.
+- **Drafted by** an AI model (Claude). SHA-256 of the definitions below, from "The question" to the last list item: `0a0001359e287a062b1ba4dea6af3b85e5aea390784c9631557fb11c5e2fe279`
+
+**The question for each missing permission:** why was this name not learned from the other publisher groups, and not in the shared core? Give one cause. Go down the table and **take the first row that fits**.
+
+| Order | Cause | It fits when |
+| --- | --- | --- |
+| 1 | metadata added after creation | The name is needed only for information stored beside the model, such as training settings, logs or dates, and not for its weights or structure |
+| 2 | version change | The same object is available under another name because a library moved or renamed it between versions, and release notes or source code show this |
+| 3 | name mismatch | The same object is available under another spelling or import path, without evidence of a version change. Example: `__builtin__` and `builtins` |
+| 4 | PyTorch class | The name belongs to PyTorch itself (`torch`) |
+| 5 | library class | The name belongs to the library that defines the test case, such as Flair in the Flair case |
+| 6 | third-party class | Everything else: other packages, the Python standard library, and the model author's own code |
+
+"Available" means: in the shared core, or learned from the training groups of that split.
+
+- "Class" includes functions and other importable names.
+- For "metadata added after creation", the trace shows no time. The labeller judges the purpose of the name and notes the evidence.
+- Every label gets one line of evidence, such as a link to the source code.
+- If nothing is certain, take the best supported row and write "uncertain" in the evidence.
+
+## Clarification 1 — Unresolved statements, and the timing of Amendment 3
+
+- **Date:** 2026-12-29
+- **Approved by:** Sara Bafna, in the project chat
+- **Results seen before this entry:** yes. Both Experiment 1 runs were finished and their results had been opened.
+- **Not changed:** every rating, final decision, link, group, rule, definition, calculation and result. The text of Amendments 2 and 3 stays as it is.
+
+**A. "Unresolved" is wider here than in Round 8.** In section 4, a statement is `unresolved` only if two people still disagree after discussing it. Under the combining rule of Amendment 2, a statement is also `unresolved` when either AI pass marks the wording of the rule as unclear, even if both gave the same answer. Of 65 statements, 28 are `unresolved`:
+
+| Reason | Statements |
+| --- | --- |
+| The passes gave different answers | 3 |
+| Both answered no, at least one marked the wording as unclear | 24 |
+| Both answered yes, at least one marked the wording as unclear | 1 |
+
+**B. What this affects.** The primary links are the same as if the unclear marks had been ignored: a no makes no link, and the pair with the double yes is already linked by a file hash. The sensitivity analysis "unresolved pairs linked" is affected. It links 10 pairs. For 7 of them, both passes answered no to every unresolved statement. For 2, the passes differed on one statement. The last is the pair already linked by hash. This analysis therefore joins more repositories than disagreement alone would. Its different outcome for Ultralytics is reported with this explanation.
+
+**C. Reading the summary.** "They differed on 3" in `pilot/results/exp1/summary.md` counts different answers only, not all unresolved statements. The file stays exactly as the runs wrote it.
+
+**D. Timing of Amendment 3.** It was adopted at 15:16:41 UTC on 29 December 2026. The runs wrote their results at 15:19:38 and 15:19:40. The entry was made at 15:20:36, before the results were first opened at 15:20:40. These times come from local records on the author's computer. The entry was first committed later, after the results had been opened, so the public history alone does not show this order. SHA-256 of `amendments.md` when Amendment 3 was entered: `29a303a28802e7e725f0c7fbf8858e3a4e3e7cbddb976b5c1d0f30044283cefb`.
+
+**E. Who drafted the definitions.** The AI session that drafted Amendment 3 had also prepared the repository links and knew the publisher groups.

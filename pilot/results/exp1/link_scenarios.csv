@@ -1,0 +1,17 @@
+scenario,status,linked_publishers,groups,coverage_p1,coverage_p4,coverage_difference,change_from_primary,newly_covered_groups,h1_verdict,same_groups_as
+S0,"primary, for reference",,6,0.000000,0.500000,0.500000,0.000000,3,Supported,
+S1,hypothetical,bingsu,5,0.000000,0.520000,0.520000,0.020000,3,Supported,
+S2,hypothetical,lewiswatson,6,0.000000,0.500000,0.500000,0.000000,3,Supported,S0
+S3,hypothetical,keremberke,5,0.000000,0.400000,0.400000,-0.100000,2,Supported,
+S4,hypothetical,foduucom,5,0.000000,0.400000,0.400000,-0.100000,2,Supported,
+S5,hypothetical,bingsu; lewiswatson,5,0.000000,0.520000,0.520000,0.020000,3,Supported,S1
+S6,hypothetical,bingsu; keremberke,4,0.000000,0.416667,0.416667,-0.083333,2,Not assessable,
+S7,hypothetical,bingsu; foduucom,4,0.000000,0.428571,0.428571,-0.071429,2,Not assessable,
+S8,hypothetical,lewiswatson; keremberke,5,0.000000,0.400000,0.400000,-0.100000,2,Supported,S3
+S9,hypothetical,lewiswatson; foduucom,5,0.000000,0.400000,0.400000,-0.100000,2,Supported,S4
+S10,hypothetical,keremberke; foduucom,4,0.000000,0.000000,0.000000,-0.500000,0,Not assessable,
+S11,hypothetical,bingsu; lewiswatson; keremberke,4,0.000000,0.416667,0.416667,-0.083333,2,Not assessable,S6
+S12,hypothetical,bingsu; lewiswatson; foduucom,4,0.000000,0.428571,0.428571,-0.071429,2,Not assessable,S7
+S13,hypothetical,bingsu; keremberke; foduucom,3,0.000000,0.000000,0.000000,-0.500000,0,Not assessable,
+S14,hypothetical,lewiswatson; keremberke; foduucom,4,0.000000,0.000000,0.000000,-0.500000,0,Not assessable,S10
+S15,hypothetical,bingsu; lewiswatson; keremberke; foduucom,3,0.000000,0.000000,0.000000,-0.500000,0,Not assessable,S13

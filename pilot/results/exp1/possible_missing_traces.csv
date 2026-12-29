@@ -1,0 +1,6 @@
+test_case,no_traced_files,current_eligible_name_not_traced,several_current_files_same_name,no_snapshot_in_sample,no_snapshot_outside_sample
+flair,0,0,0,0,0
+pyannote,2,0,0,0,2
+yolov5,0,0,0,0,0
+ultralytics,0,2,0,0,0
+transformers_settings,not applicable,0,4,5,0
