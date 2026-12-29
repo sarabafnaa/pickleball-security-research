@@ -1,0 +1,204 @@
+{
+ "ratings": [
+  {
+   "statement_id": "R4-041",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'fast' marks a variant in the same model series, not a mirror, conversion or fine-tune. The card shows a separate training script with other embeddings.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-042",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'large' marks a variant in the same model series. The card shows it was trained from xlm-roberta-large, not from flair/ner-english.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-043",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'ontonotes' names the training dataset. The name does not say that flair/ner-english was mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-044",
+   "answer": "no",
+   "deciding_words": "This is the fast version of the 18-class NER model for English",
+   "reason": "It calls the model the fast version of the 18-class model, which is a stated variant. A version is not said to be a mirror, conversion or fine-tune, and the training script builds a new tagger from other embeddings.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-045",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'fast' marks a variant in the same model series. The name has no word for mirroring, converting or fine-tuning.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-046",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'large' marks a variant in the same model series. The card shows it was trained from xlm-roberta-large, not from repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-047",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'large' marks a variant in the same model series. The card shows it was trained from xlm-roberta-large, not from repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-048",
+   "answer": "no",
+   "deciding_words": "im moving to yolo11 models, as they seem to be direct upgrade over v8",
+   "reason": "It implies that the versions before v3 used v8 models. It does not say that YOLOv8 weights were fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-049",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-050",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-051",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-052",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-053",
+   "answer": "no",
+   "deciding_words": "y8m",
+   "reason": "'y8m' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-054",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-055",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-056",
+   "answer": "no",
+   "deciding_words": "y8n",
+   "reason": "'y8n' in the file name most likely gives the YOLOv8 size used. A file name with the model type does not say that repository B was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-057",
+   "answer": "no",
+   "deciding_words": "created and saved using the official [ultralytics](https://github.com/ultralytics/ultralytics) library",
+   "reason": "It names the software used to create the models. It does not say that they start from the YOLOv8 weights of repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-058",
+   "answer": "no",
+   "deciding_words": "model weights for ultralytics yolo models",
+   "reason": "The card's title is 'YOLO World Mirror' and its link goes to the YOLO-World page, so the stated mirror is of YOLO-World weights. The general words 'ultralytics yolo models' do not name YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-059",
+   "answer": "no",
+   "deciding_words": "The model has been fine-tuned on a diverse dataset",
+   "reason": "It says the model was fine-tuned on a dataset but not from which model. The title calls it YOLOv8s, which makes a YOLOv8 start likely, but the card does not state it or name repository B.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-060",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "It describes the YOLOv8s architecture. Using an architecture is not a statement that repository B was mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-061",
+   "answer": "no",
+   "deciding_words": "The model has been fine-tuned on a vast dataset",
+   "reason": "It says the model was fine-tuned on a dataset but not from which model. The title calls it YOLOv8s, which makes a YOLOv8 start likely, but the card does not state it or name repository B.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-062",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A performance comparison with YOLO-Worldv2. It states no derivation from it or from the mirror repository.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-063",
+   "answer": "no",
+   "deciding_words": "The code base is built with",
+   "reason": "It credits the YOLO-World code on GitHub as a basis of the code. It does not say that the model weights in repository B were mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-064",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A performance comparison with YOLO-Worldv2-S. It states no derivation.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-065",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A performance comparison with YOLOv8-L. It does not say that YOLOE was made from YOLOv8 weights.",
+   "confidence": "high",
+   "wording_unclear": false
+  }
+ ]
+}

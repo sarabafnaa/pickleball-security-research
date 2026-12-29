@@ -1,0 +1,227 @@
+[
+ {
+  "statement_id": "R4-041",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-fast",
+  "repository_b": "flair/ner-english",
+  "source": "name",
+  "evidence": "flair/ner-english-fast",
+  "card_file": "cards/flair__ner-english-fast.md"
+ },
+ {
+  "statement_id": "R4-042",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-large",
+  "repository_b": "flair/ner-english",
+  "source": "name",
+  "evidence": "flair/ner-english-large",
+  "card_file": "cards/flair__ner-english-large.md"
+ },
+ {
+  "statement_id": "R4-043",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-ontonotes",
+  "repository_b": "flair/ner-english",
+  "source": "name",
+  "evidence": "flair/ner-english-ontonotes",
+  "card_file": "cards/flair__ner-english-ontonotes.md"
+ },
+ {
+  "statement_id": "R4-044",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-ontonotes-fast",
+  "repository_b": "flair/ner-english-ontonotes",
+  "source": "card",
+  "evidence": "This is the fast version of the 18-class NER model for English that ships with [Flair](https://github.com/flairNLP/flair/).",
+  "card_file": "cards/flair__ner-english-ontonotes-fast.md"
+ },
+ {
+  "statement_id": "R4-045",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-ontonotes-fast",
+  "repository_b": "flair/ner-english-ontonotes",
+  "source": "name",
+  "evidence": "flair/ner-english-ontonotes-fast",
+  "card_file": "cards/flair__ner-english-ontonotes-fast.md"
+ },
+ {
+  "statement_id": "R4-046",
+  "test_case": "flair",
+  "repository_a": "flair/ner-english-ontonotes-large",
+  "repository_b": "flair/ner-english-ontonotes",
+  "source": "name",
+  "evidence": "flair/ner-english-ontonotes-large",
+  "card_file": "cards/flair__ner-english-ontonotes-large.md"
+ },
+ {
+  "statement_id": "R4-047",
+  "test_case": "flair",
+  "repository_a": "flair/ner-german-large",
+  "repository_b": "flair/ner-german",
+  "source": "name",
+  "evidence": "flair/ner-german-large",
+  "card_file": "cards/flair__ner-german-large.md"
+ },
+ {
+  "statement_id": "R4-048",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Also starting from v3, im moving to yolo11 models, as they seem to be direct upgrade over v8.",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-049",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc Face seg 1024 v2 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-050",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc Face seg 640 v2 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-051",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc Face seg 768 v2 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-052",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc Face seg 768MS v2 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-053",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc HeadHair seg y8m.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-054",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhc HeadHair seg y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-055",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhcs ManFace v02 1024 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-056",
+  "test_case": "ultralytics",
+  "repository_a": "Anzhc/Anzhcs_YOLOs",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "Anzhcs WomanFace v05 1024 y8n.pt",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "statement_id": "R4-057",
+  "test_case": "ultralytics",
+  "repository_a": "Bingsu/adetailer",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "All models were created and saved using the official [ultralytics](https://github.com/ultralytics/ultralytics) library",
+  "card_file": "cards/Bingsu__adetailer.md"
+ },
+ {
+  "statement_id": "R4-058",
+  "test_case": "ultralytics",
+  "repository_a": "Bingsu/yolo-world-mirror",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "model weights for ultralytics yolo models",
+  "card_file": "cards/Bingsu__yolo-world-mirror.md"
+ },
+ {
+  "statement_id": "R4-059",
+  "test_case": "ultralytics",
+  "repository_a": "foduucom/stockmarket-pattern-detection-yolov8",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "The model has been fine-tuned on a diverse dataset and achieves high accuracy in detecting and classifying stock market patterns in live trading scenarios.",
+  "card_file": "cards/foduucom__stockmarket-pattern-detection-yolov8.md"
+ },
+ {
+  "statement_id": "R4-060",
+  "test_case": "ultralytics",
+  "repository_a": "foduucom/table-detection-and-extraction",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "The YOLOv8s architecture employs a modified CSPDarknet53 as its backbone, along with self-attention mechanisms and feature pyramid networks.",
+  "card_file": "cards/foduucom__table-detection-and-extraction.md"
+ },
+ {
+  "statement_id": "R4-061",
+  "test_case": "ultralytics",
+  "repository_a": "foduucom/table-detection-and-extraction",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "The model has been fine-tuned on a vast dataset and achieved high accuracy in detecting tables and distinguishing between bordered and borderless ones.",
+  "card_file": "cards/foduucom__table-detection-and-extraction.md"
+ },
+ {
+  "statement_id": "R4-062",
+  "test_case": "ultralytics",
+  "repository_a": "jameslahm/yoloe",
+  "repository_b": "Bingsu/yolo-world-mirror",
+  "source": "card",
+  "evidence": "Comparison of performance, training cost, and inference efficiency between YOLOE (Ours) and YOLO-Worldv2 in terms of open text prompts.",
+  "card_file": "cards/jameslahm__yoloe.md"
+ },
+ {
+  "statement_id": "R4-063",
+  "test_case": "ultralytics",
+  "repository_a": "jameslahm/yoloe",
+  "repository_b": "Bingsu/yolo-world-mirror",
+  "source": "card",
+  "evidence": "The code base is built with [ultralytics](https://github.com/ultralytics/ultralytics), [YOLO-World](https://github.com/AILab-CVC/YOLO-World)",
+  "card_file": "cards/jameslahm__yoloe.md"
+ },
+ {
+  "statement_id": "R4-064",
+  "test_case": "ultralytics",
+  "repository_a": "jameslahm/yoloe",
+  "repository_b": "Bingsu/yolo-world-mirror",
+  "source": "card",
+  "evidence": "YOLOE-v8-S surpasses YOLO-Worldv2-S by 3.5 AP.",
+  "card_file": "cards/jameslahm__yoloe.md"
+ },
+ {
+  "statement_id": "R4-065",
+  "test_case": "ultralytics",
+  "repository_a": "jameslahm/yoloe",
+  "repository_b": "Ultralytics/YOLOv8",
+  "source": "card",
+  "evidence": "When transferring to COCO, YOLOE-v8-L achieves 0.6 $AP^b$ and 0.4 $AP^m$ gains over closed-set YOLOv8-L with nearly $4\\times$ less training time.",
+  "card_file": "cards/jameslahm__yoloe.md"
+ }
+]

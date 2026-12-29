@@ -1,0 +1,157 @@
+line,repository,test_case,file,reason
+1,1-800-BAD-CODE/punct_cap_seg_47_language,,,no traced files
+2,1-800-BAD-CODE/xlm-roberta_punctuation_fullstop_truecase,,,no traced files
+16,ArthurZ/tiny-random-bert-sharded,,,no traced files
+30,BoscoTheDog/h2o-danube3-500m-chat_chunked,,,no traced files
+47,Danswer/intent-model,,,no traced files
+64,EleutherAI/pythia-1.4b-deduped,,,repeats line 63 with the same traces
+69,EmbeddedLLM/bge-m3-onnx-o2-cpu,,,no traced files
+70,EmbeddedLLM/bge-reranker-base-onnx-o3-cpu,,,no traced files
+71,EmbeddedLLM/bge-reranker-v2-m3-onnx-o3-cpu,,,no traced files
+77,FasterDecoding/medusa-vicuna-7b-v1.3,,,repeats line 76 with the same traces
+80,Felix92/doctr-torch-parseq-multilingual-v1,,,repeats line 79 with the same traces
+83,GPTCache/paraphrase-albert-small-v2,,,no traced files
+89,Helsinki-NLP/opus-mt-af-en,,,no traced files
+90,Helsinki-NLP/opus-mt-ar-en,,,no traced files
+100,Helsinki-NLP/opus-mt-de-es,,,repeated name with different traces
+101,Helsinki-NLP/opus-mt-de-es,,,repeated name with different traces
+184,IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment,,,no traced files
+234,MahmoodLab/CONCH,,,no traced files
+235,MahmoodLab/UNI,,,no traced files
+236,MahmoodLab/UNI2-h,,,no traced files
+243,MingZhong/unieval-dialog,,,repeats line 242 with the same traces
+246,MoMonir/Phi-3-mini-128k-instruct-GGUF,,,no traced files
+252,NepBERTa/NepBERTa,,,no traced files
+290,Prior-Labs/TabPFN-v2-clf,,,no traced files
+291,Prior-Labs/TabPFN-v2-reg,,,no traced files
+293,PrunaAI/Phi-3-mini-128k-instruct-GGUF-Imatrix-smashed,,,no traced files
+294,Purfview/faster-whisper-large-v3-turbo,,,no traced files
+297,Qdrant/multilingual-e5-large-onnx,,,no traced files
+311,Revai/reverb-diarization-v1,,,no traced files
+312,Revai/reverb-diarization-v2,,,no traced files
+322,SAPOSS/password-model,,,no traced files
+325,Salesforce/blip-itm-base-coco,,,repeats line 324 with the same traces
+343,Sony/SilentCipher,,,no traced files
+349,Systran/faster-distil-whisper-large-v3,,,no traced files
+350,Systran/faster-distil-whisper-medium.en,,,no traced files
+351,Systran/faster-whisper-base,,,no traced files
+352,Systran/faster-whisper-base.en,,,no traced files
+353,Systran/faster-whisper-large-v1,,,no traced files
+354,Systran/faster-whisper-large-v2,,,no traced files
+355,Systran/faster-whisper-large-v3,,,no traced files
+356,Systran/faster-whisper-medium,,,no traced files
+357,Systran/faster-whisper-medium,,,repeats line 356 with the same traces
+358,Systran/faster-whisper-medium.en,,,no traced files
+359,Systran/faster-whisper-small,,,no traced files
+360,Systran/faster-whisper-small.en,,,no traced files
+361,Systran/faster-whisper-tiny,,,no traced files
+362,Systran/faster-whisper-tiny.en,,,no traced files
+366,TalTechNLP/voxlingua107-epaca-tdnn,,,no traced files
+379,Ttimofeyka/MistralRP-Noromaid-NSFW-Mistral-7B-GGUF,,,no traced files
+385,Unbabel/wmt22-comet-da,,,no traced files
+390,WizardLMTeam/WizardLM-70B-V1.0,,,repeated name with different traces
+391,WizardLMTeam/WizardLM-70B-V1.0,,,repeated name with different traces
+393,XR17/antlm-llama-ntp_mlm-10m,,,no traced files
+395,Xenova/bge-reranker-base,,,no traced files
+396,Xenova/musicgen-small,,,no traced files
+397,Xenova/paraphrase-multilingual-mpnet-base-v2,,,no traced files
+408,absa/classifier-rest-0.2,,,no traced files
+409,acertainbru/emeltal-collection,,,no traced files
+427,ai4bharat/indic-bert,,,no traced files
+429,airesearch/wav2vec2-large-xlsr-53-th,,,repeats line 428 with the same traces
+453,allenai/wildguard,,,no traced files
+475,argmaxinc/whisperkit-coreml,,,no traced files
+476,arpanghoshal/EmoRoBERTa,,,no traced files
+493,basakdemirok/bert-base-turkish-cased-off_detect_v0_seed42,,,no traced files
+504,bionlp/bluebert_pubmed_mimic_uncased_L-12_H-768_A-12,,,repeats line 503 with the same traces
+564,cis-lmu/glotlid,,,no traced files
+591,d4data/bias-detection-model,,,no traced files
+609,deepdml/faster-whisper-large-v3-turbo-ct2,,,no traced files
+640,echarlaix/distilbert-base-uncased-finetuned-sst-2-english-openvino,,,no traced files
+641,echarlaix/t5-small-openvino,,,no traced files
+660,etri-lirs/eagle-3b-preview,,,no traced files
+665,facebook/DiT-XL-2-256,,,repeats line 664 with the same traces
+700,facebook/fasttext-language-identification,,,no traced files
+701,facebook/fasttext-zh-vectors,,,no traced files
+741,facebook/rag-token-base,,,repeats line 740 with the same traces
+754,facebook/timesformer-base-finetuned-k600,,,repeats line 753 with the same traces
+760,facebook/wav2vec2-large,,,repeats line 759 with the same traces
+808,flax-sentence-embeddings/st-codesearch-distilroberta-base,,,repeats line 807 with the same traces
+871,google/muril-base-cased,,,repeats line 870 with the same traces
+897,guillaumekln/faster-whisper-base,,,no traced files
+898,guillaumekln/faster-whisper-large-v2,,,no traced files
+899,guillaumekln/faster-whisper-large-v2,,,repeats line 898 with the same traces
+900,guillaumekln/faster-whisper-medium,,,no traced files
+901,guillaumekln/faster-whisper-medium,,,repeats line 900 with the same traces
+902,guillaumekln/faster-whisper-small,,,no traced files
+921,hfl/chinese-macbert-base,,,no traced files
+928,hooman650/bge-m3-onnx-o4,,,no traced files
+949,imageomics/bioclip,,,repeats line 948 with the same traces
+950,immich-app/XLM-Roberta-Large-Vit-B-16Plus,,,no traced files
+951,inceptionai/jais-13b-chat,,,no traced files
+1004,jplu/tiny-tf-bert-random,,,no traced files
+1007,julien-c/dummy-diff-tokenizer,,,repeated name with different traces
+1008,julien-c/dummy-diff-tokenizer,,,repeated name with different traces
+1016,katuni4ka/opt-125m-gptq,,,repeats line 1015 with the same traces
+1050,laion/CLIP-convnext_xxlarge-laion2B-s34B-b82K-augreg,,,repeats line 1049 with the same traces
+1063,laurievb/OpenLID-v2,,,no traced files
+1065,lelapa/InkubaLM-0.4B,,,no traced files
+1073,linhphanff/semantic-base-vi,,,repeats line 1072 with the same traces
+1153,lucadiliello/BLEURT-20,,,repeats line 1152 with the same traces
+1166,maidalun1020/bce-embedding-base_v1,,,no traced files
+1167,maidalun1020/bce-reranker-base_v1,,,no traced files
+1180,meetkai/functionary-small-v2.4-GGUF,,,no traced files
+1182,mental/mental-bert-base-uncased,,,no traced files
+1183,meta-llama/Llama-3.2-3B-Instruct-SpinQuant_INT4_EO8,,,no traced files
+1193,microsoft/BiomedParse,,,no traced files
+1203,microsoft/MiniLM-L12-H384-uncased,,,no traced files
+1204,microsoft/Multilingual-MiniLM-L12-H384,,,no traced files
+1214,microsoft/codereviewer,,,repeats line 1213 with the same traces
+1260,microsoft/wham,,,no traced files
+1270,mlc-ai/Llama-3.2-1B-Instruct-q4f16_1-MLC,,,no traced files
+1271,mlc-ai/Llama-3.2-1B-Instruct-q4f32_1-MLC,,,no traced files
+1272,mlc-ai/Llama-3.2-3B-Instruct-q4f16_0-MLC,,,no traced files
+1273,mlc-ai/Qwen2.5-0.5B-Instruct-q4f16_1-MLC,,,no traced files
+1274,mlc-ai/Qwen2.5-1.5B-Instruct-q4f16_1-MLC,,,no traced files
+1275,mlc-ai/gemma-2-2b-it-q4f16_1-MLC,,,no traced files
+1276,mobiuslabsgmbh/faster-whisper-large-v3-turbo,,,no traced files
+1295,myshell-ai/MeloTTS-Chinese,,,repeats line 1294 with the same traces
+1316,naver/splade-v3,,,no traced files
+1342,nlp-waseda/roberta-base-japanese-with-auto-jumanpp,,,repeats line 1341 with the same traces
+1355,nreimers/mmarco-mMiniLMv2-L12-H384-v1,,,repeats line 1354 with the same traces
+1374,nvidia/segformer-b3-finetuned-ade-512-512,,,repeats line 1373 with the same traces
+1380,onnx-community/Kokoro-82M-ONNX,,,no traced files
+1381,onnx-community/Kokoro-82M-v1.0-ONNX,,,no traced files
+1382,onnx-community/gliner_multi-v2.1,,,no traced files
+1411,pdelobelle/robbert-v2-dutch-ner,,,repeats line 1410 with the same traces
+1417,peft-internal-testing/tiny_OPTForQuestionAnswering-lora,,,repeats line 1416 with the same traces
+1421,persiannlp/mt5-base-parsinlu-opus-translation_fa_en,,,repeats line 1420 with the same traces
+1429,pierreguillou/gpt2-small-portuguese,,,repeated name with different traces
+1430,pierreguillou/gpt2-small-portuguese,,,repeated name with different traces
+1449,prithivida/Splade_PP_en_v1,,,repeats line 1448 with the same traces
+1454,protectai/xlm-roberta-base-language-detection-onnx,,,no traced files
+1455,prov-gigapath/prov-gigapath,,,no traced files
+1477,rhasspy/faster-whisper-base-int8,,,no traced files
+1478,rhasspy/faster-whisper-tiny-int8,,,no traced files
+1523,softcatala/wav2vec2-large-xlsr-catala,,,repeats line 1522 with the same traces
+1526,speechbrain/asr-crdnn-rnnlm-librispeech,,,no traced files
+1527,speechbrain/emotion-recognition-wav2vec2-IEMOCAP,,,no traced files
+1528,speechbrain/lang-id-commonlanguage_ecapa,,,no traced files
+1529,speechbrain/lang-id-voxlingua107-ecapa,,,no traced files
+1530,speechbrain/metricgan-plus-voicebank,,,no traced files
+1531,speechbrain/sepformer-dns4-16k-enhancement,,,no traced files
+1532,speechbrain/sepformer-wham16k-enhancement,,,no traced files
+1533,speechbrain/sepformer-wsj02mix,,,no traced files
+1534,speechbrain/spkrec-ecapa-voxceleb,,,no traced files
+1535,speechbrain/spkrec-resnet-voxceleb,,,no traced files
+1536,speechbrain/spkrec-xvect-voxceleb,,,no traced files
+1537,speechbrain/tts-hifigan-ljspeech,,,no traced files
+1538,speechbrain/vad-crdnn-libriparty,,,no traced files
+1546,sshleifer/tiny-distilbert-base-cased-distilled-squad,,,no traced files
+1550,sshleifer/tiny-mbart,,,no traced files
+1551,stabilityai/TripoSR,,,no traced files
+1585,taobao-mnn/deepseek-llm-7b-chat-MNN,,,no traced files
+1626,uclanlp/plbart-base,,,repeats line 1625 with the same traces
+1681,wonrax/phobert-base-vietnamese-sentiment,,,repeats line 1680 with the same traces
+1702,zhiqiulin/clip-flant5-xxl,,,repeats line 1701 with the same traces
+1703,zofinka/tiny-open-clip-model,,,no traced files

@@ -1,0 +1,204 @@
+{
+ "ratings": [
+  {
+   "statement_id": "R4-041",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -fast suffix marks a variant in a model series and does not say it mirrors, converts or fine-tunes flair/ner-english.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-042",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -large suffix marks a variant in a model series and does not say it mirrors, converts or fine-tunes flair/ner-english.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-043",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -ontonotes suffix points to a different tag set and dataset, not to mirroring, converting or fine-tuning flair/ner-english.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-044",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Calling it the fast version of the 18-class model describes a sibling variant, not a mirror, conversion or fine-tune of it.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-045",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -fast suffix marks a variant and does not say it mirrors, converts or fine-tunes the other model.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-046",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -large suffix marks a variant and does not say it mirrors, converts or fine-tunes the other model.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-047",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The -large suffix marks a variant and does not say it mirrors, converts or fine-tunes flair/ner-german.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-048",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The author compares YOLO11 with v8 when choosing an architecture and does not say this repository fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-049",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-050",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-051",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-052",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-053",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-054",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-055",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-056",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A weight file name containing y8n or y8m indicates the model family and size, without saying it fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-057",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Using the official ultralytics library to create and save models is not mirroring, converting or fine-tuning the Ultralytics/YOLOv8 repository.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-058",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The line says the weights are for ultralytics YOLO models under a YOLO World mirror heading, with nothing about Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-059",
+   "answer": "yes",
+   "deciding_words": "The model has been fine-tuned on a diverse dataset",
+   "reason": "The sentence says the model, which the card calls a YOLOv8s model, was fine-tuned, though it does not name the source repository.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-060",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "It describes the YOLOv8s architecture and states no mirroring, converting or fine-tuning.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-061",
+   "answer": "yes",
+   "deciding_words": "The model has been fine-tuned on a vast dataset",
+   "reason": "The sentence says the model, which the card calls a YOLOv8s model, was fine-tuned, though it does not name the source repository.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-062",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "This is a performance comparison with YOLO-Worldv2 and states no derivation.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-063",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Building the code base with YOLO-World is about software, not mirroring, converting or fine-tuning the mirror repository.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-064",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Surpassing YOLO-Worldv2-S is a benchmark comparison, not a statement of derivation.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-065",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The gains over YOLOv8-L are a comparison and do not say YOLOE fine-tunes Ultralytics/YOLOv8.",
+   "confidence": "high",
+   "wording_unclear": false
+  }
+ ]
+}

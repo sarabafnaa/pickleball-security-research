@@ -282,7 +282,25 @@ DECISION_HEADER = CANDIDATE_HEADER + (
 )
 
 
+# Amendment 2: the same file when two AI passes, not two people, rated the statements.
+AI_HEADER = CANDIDATE_HEADER + ("rating_ai_1", "rating_ai_2", "final_decision", "resolution")
 UNRESOLVED = "unresolved"
+
+
+def rated_by_ai(decisions):
+    return any("rating_ai_1" in row for row in decisions)
+
+
+def read_decisions(path):
+    """rule4_decisions.csv with the columns for two labellers, or for two AI passes."""
+    if path.exists():
+        with open(path, newline="", encoding="utf-8") as handle:
+            if tuple(next(csv.reader(handle), ())) == AI_HEADER:
+                return [
+                    {**row, "decision_labeller_1": row["rating_ai_1"], "decision_labeller_2": row["rating_ai_2"]}
+                    for row in read_csv(path, AI_HEADER)
+                ]
+    return read_csv(path, DECISION_HEADER)
 
 
 def rule4_links(decisions, candidates, selected, snapshot):
@@ -303,7 +321,8 @@ def rule4_links(decisions, candidates, selected, snapshot):
         first, second, final = (row[c] for c in DECISION_HEADER[5:8])
         if not {first, second} <= {"yes", "no"} or final not in ("yes", "no", UNRESOLVED):
             raise Stop(f"Rule 4 needs yes or no from both labellers and a final decision: {a}, {b}")
-        if first == second != final:
+        by_rule = rated_by_ai([row]) and final == UNRESOLVED and row["resolution"].strip()
+        if first == second != final and not by_rule:
             raise Stop(f"Rule 4 final decision for {a} and {b} contradicts both labellers")
         if first != second and not row["resolution"].strip():
             raise Stop(f"Rule 4 disagreement on {a} and {b} has no recorded resolution")
@@ -872,6 +891,8 @@ def summary(analyses, snapshot, data, test_data, labels, p4_files, scenarios):
         "| Test case | Repositories | Groups | Cov(P1) | Cov(P4) | Headroom | Learned gain | Newly covered | H1 |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
+    ai = rated_by_ai(data["decisions"])
+
     def differs(case, analysis):
         """Whether the H1 rule gives another outcome here than in the main analysis."""
         outcomes = [analyses[case, name]["verdict"].split(" (")[0] for name in (MAIN, analysis)]
@@ -881,6 +902,8 @@ def summary(analyses, snapshot, data, test_data, labels, p4_files, scenarios):
     for case, r in main:
         changed = [name for c, name in analyses if c == case and differs(case, name)]
         note = f"; differs under: {', '.join(changed)}" if changed else ""
+        if ai and case != SETTINGS_CASE:
+            note += "; exploratory, see below"
         size = f"| {case} | {r['repositories']} | {r['groups']} |"
         if not r["splits"][PRIMARY]:
             out.append(f"{size} n/a | n/a | n/a | n/a | n/a | {r['verdict']} |")
@@ -897,6 +920,9 @@ def summary(analyses, snapshot, data, test_data, labels, p4_files, scenarios):
     out += [
         "", "The Transformers settings case holds settings files, not models. Its verdict applies to settings files only.",
     ]
+    if ai:
+        out += ["", "**Link rule 4 was rated by two AI passes, not by two people as registered (Amendment 2). H1 outcomes"
+                " of the model cases are therefore exploratory. The Transformers settings case does not use rule 4.**"]
     out += reading_notes(main)
     if scenarios:
         out += ["", "Hypothetical links are a separate, secondary analysis (section below). "
@@ -963,7 +989,8 @@ def summary(analyses, snapshot, data, test_data, labels, p4_files, scenarios):
         shown = [", ".join(f"{c} {n[c]}" for c in CAUSES if n[c]) for n in (by_pair, by_file)]
         out.append(f"{row} | {percent(observed)} ({observed * len(own)} of {len(own)})"
                    f" | {'undefined' if kappa is None else f'{float(kappa):.2f}'} | {shown[0]} | {shown[1]} |")
-    out += ["", "## Repository pairs the labellers could not agree on (link rule 4)", ""]
+    out += ["", "## Repository pairs left unresolved by the AI ratings (link rule 4)" if ai
+            else "## Repository pairs the labellers could not agree on (link rule 4)", ""]
     pairs = unresolved_pairs(data["decisions"], data["links"], data["groups"])
     if pairs:
         out += [
@@ -1006,7 +1033,9 @@ def summary(analyses, snapshot, data, test_data, labels, p4_files, scenarios):
         f"- Model card could not be read for {len(cards)} repositories" + (": " + ", ".join(cards) if cards else "") + ".",
         f"- No SHA-256 for an eligible file in {len(unhashed)} repositories"
         + (": " + ", ".join(unhashed) if unhashed else "") + ".",
-        f"- Link rule 4: {len(data['decisions'])} statements judged by two labellers, who first disagreed on {differed}.",
+        f"- Link rule 4: {len(data['decisions'])} statements "
+        + (f"rated by two AI passes, not by people. They differed on {differed}." if ai
+           else f"judged by two labellers, who first disagreed on {differed}."),
         "- Possible missing traces are in `possible_missing_traces.csv`. They do not change any figure above.",
         "- The trace file holds no builtins or invocations, so coverage may be overstated.",
         "- Sample compared with section 3 of the preregistration: "
@@ -1084,7 +1113,7 @@ def main(arguments=None):
     snapshot_hash, snapshot = load_snapshot(pilot / "data/hf_snapshot")
     if args.approved_run:
         check_frozen_inputs(trace, snapshot_hash)
-    decisions = read_csv(pilot / "data/rule4_decisions.csv", DECISION_HEADER)
+    decisions = read_decisions(pilot / "data/rule4_decisions.csv")
     log = pilot / "data/unreadable_rows.csv"
     try:
         prepared, data = prepared_files(trace, snapshot, decisions)

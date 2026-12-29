@@ -1,0 +1,20 @@
+{
+  "status": "final",
+  "policy_sha256": "d7b1d8ce2c0bae26b69d9e64bc5666a7421198cb784c0182e7f6e0420e12a1cf",
+  "source": "torch._weights_only_unpickler._get_allowed_globals()",
+  "entries_from_pytorch": 128,
+  "entries_from_pytorch_sha256": "461c6dd8b2f9b2bc0922fd91303833412bed99642b8e057a6cfd1d0b9e7c2b8d",
+  "added_spellings": [
+    "__builtin__.bytearray",
+    "__builtin__.complex",
+    "__builtin__.set"
+  ],
+  "entries_total": 131,
+  "torch_version": "2.6.0",
+  "wheel": "torch-2.6.0-cp311-none-macosx_11_0_arm64.whl",
+  "wheel_sha256": "94fc63b3b4bedd327af588696559f68c264440e2503cc9e6954019473d74ae21",
+  "python": "3.11.15",
+  "operating_system": "macOS-27.2.1-arm64-arm-64bit",
+  "processor": "arm64",
+  "exported_at": "2026-12-29T12:40:23+00:00"
+}

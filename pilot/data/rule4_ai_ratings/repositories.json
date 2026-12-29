@@ -1,0 +1,206 @@
+[
+ {
+  "test_case": "flair",
+  "repository": "flair/chunk-english",
+  "base_model_field": null,
+  "card_file": "cards/flair__chunk-english.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-dutch-large",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-dutch-large.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english-fast",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english-fast.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english-large",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english-large.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english-ontonotes",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english-ontonotes.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english-ontonotes-fast",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english-ontonotes-fast.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-english-ontonotes-large",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-english-ontonotes-large.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-french",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-french.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-german",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-german.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-german-large",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-german-large.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/ner-spanish-large",
+  "base_model_field": null,
+  "card_file": "cards/flair__ner-spanish-large.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/pos-english",
+  "base_model_field": null,
+  "card_file": "cards/flair__pos-english.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "flair/upos-english",
+  "base_model_field": null,
+  "card_file": "cards/flair__upos-english.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "hunflair/hunflair2-ner",
+  "base_model_field": null,
+  "card_file": "cards/hunflair__hunflair2-ner.md"
+ },
+ {
+  "test_case": "flair",
+  "repository": "PooryaPiroozfar/Flair-Persian-NER",
+  "base_model_field": null,
+  "card_file": "cards/PooryaPiroozfar__Flair-Persian-NER.md"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "pyannote/brouhaha",
+  "base_model_field": null,
+  "card_file": "no card text available"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "pyannote/embedding",
+  "base_model_field": null,
+  "card_file": "no card text available"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "pyannote/segmentation",
+  "base_model_field": null,
+  "card_file": "no card text available"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "pyannote/segmentation-3.0",
+  "base_model_field": null,
+  "card_file": "no card text available"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "pyannote/wespeaker-voxceleb-resnet34-LM",
+  "base_model_field": null,
+  "card_file": "cards/pyannote__wespeaker-voxceleb-resnet34-LM.md"
+ },
+ {
+  "test_case": "pyannote",
+  "repository": "Revai/pyannote-wespeaker-voxceleb-resnet34-LM",
+  "base_model_field": null,
+  "card_file": "cards/Revai__pyannote-wespeaker-voxceleb-resnet34-LM.md"
+ },
+ {
+  "test_case": "yolov5",
+  "repository": "keremberke/yolov5m-license-plate",
+  "base_model_field": null,
+  "card_file": "cards/keremberke__yolov5m-license-plate.md"
+ },
+ {
+  "test_case": "yolov5",
+  "repository": "keremberke/yolov5n-license-plate",
+  "base_model_field": null,
+  "card_file": "cards/keremberke__yolov5n-license-plate.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "Anzhc/Anzhcs_YOLOs",
+  "base_model_field": "Ultralytics/YOLO11; Ultralytics/YOLOv8",
+  "card_file": "cards/Anzhc__Anzhcs_YOLOs.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "Bingsu/adetailer",
+  "base_model_field": null,
+  "card_file": "cards/Bingsu__adetailer.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "Bingsu/yolo-world-mirror",
+  "base_model_field": null,
+  "card_file": "cards/Bingsu__yolo-world-mirror.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "foduucom/stockmarket-pattern-detection-yolov8",
+  "base_model_field": null,
+  "card_file": "cards/foduucom__stockmarket-pattern-detection-yolov8.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "foduucom/table-detection-and-extraction",
+  "base_model_field": null,
+  "card_file": "cards/foduucom__table-detection-and-extraction.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "jameslahm/yoloe",
+  "base_model_field": null,
+  "card_file": "cards/jameslahm__yoloe.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "keremberke/yolov8m-table-extraction",
+  "base_model_field": null,
+  "card_file": "cards/keremberke__yolov8m-table-extraction.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "lewiswatson/yolov8x-tuned-hand-gestures",
+  "base_model_field": "Ultralytics/YOLOv8",
+  "card_file": "cards/lewiswatson__yolov8x-tuned-hand-gestures.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "Ultralytics/YOLOv8",
+  "base_model_field": null,
+  "card_file": "cards/Ultralytics__YOLOv8.md"
+ },
+ {
+  "test_case": "ultralytics",
+  "repository": "ultralyticsplus/yolov8s",
+  "base_model_field": null,
+  "card_file": "cards/ultralyticsplus__yolov8s.md"
+ }
+]

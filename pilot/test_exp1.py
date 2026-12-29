@@ -1455,6 +1455,43 @@ class FullRun(unittest.TestCase):
         self.assertIn("| ultralytics | unresolved pairs linked | 4 | 6.2% (1 of 10) | 50.0% (5 of 10) | +43.8 points"
                       " | No verdict (below minimum size) | **YES** |", summary)
 
+    def test_ai_ratings_are_never_reported_as_labellers(self):
+        """Amendment 2: other column names and wording, the same figures."""
+        def summary():
+            self.main("prepare")
+            self.main("run")
+            return self.results()
+        self.main("prepare")
+        self.decide("no")
+        people = summary()
+        path = self.pilot / "data/rule4_decisions.csv"
+        path.write_text(path.read_text().replace("decision_labeller_", "rating_ai_"))
+        machine = summary()
+        text = machine.pop("summary.md").decode()
+        self.assertNotIn("abeller", text)
+        self.assertIn("1 statements rated by two AI passes, not by people. They differed on 1.", text)
+        self.assertIn("Supported; exploratory, see below |", text)
+        self.assertNotIn("AI", people.pop("summary.md").decode())
+        self.assertEqual(people, machine)
+
+    def test_ai_ratings_may_stay_unresolved_although_equal(self):
+        self.main("prepare")
+        self.decide("yes")
+        path = self.pilot / "data/rule4_decisions.csv"
+        text = path.read_text().replace("yes,yes,yes,", "yes,yes,unresolved,wording unclear")
+        path.write_text(text)
+        with self.assertRaisesRegex(exp1.Stop, "contradicts both"):
+            self.main("prepare")
+        path.write_text(text.replace("decision_labeller_", "rating_ai_"))
+        self.main("prepare")
+        self.main("run")
+        summary = self.results()["summary.md"].decode()
+        self.assertIn("## Repository pairs left unresolved by the AI ratings", summary)
+        self.assertIn(exp1.PAIRS_LINKED, summary)
+        path.write_text(text.replace("decision_labeller_", "rating_ai_").replace("wording unclear", ""))
+        with self.assertRaisesRegex(exp1.Stop, "contradicts both"):
+            self.main("prepare")
+
     def test_changed_group_table_stops(self):
         self.main("prepare")
         self.decide("no")

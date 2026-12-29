@@ -1,0 +1,495 @@
+{
+ "known_before": "No answers or results. The session context I was started in, besides this folder, told me that the study has a G5 labelling stage before an 'Experiment 1', that it was planned with two human labellers, that earlier AI assessments of these 40 statements exist, and that this AI-assisted rating is a proposed replacement which the study wants to finish quickly. I did not see any earlier answer, explanation or group result. I also have general knowledge of these public model families from training.",
+ "ratings": [
+  {
+   "statement_id": "R4-001",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The only mention is the output folder 'resources/taggers/ner-english' in a training script that builds a new tagger from GloVe and fast Flair embeddings. It does not say that flair/ner-english is mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-002",
+   "answer": "yes",
+   "deciding_words": "pyannote-wespeaker-voxceleb-resnet34-LM",
+   "reason": "The name repeats the owner and the complete name of repository B, joined by a hyphen, which reads as a copy of B under another owner. No verb such as 'mirror' is used and the card is empty, so the reading rests on the name alone.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-003",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "These are citations of the WeSpeaker and pyannote.audio papers. 'embedding' is an ordinary word in a paper title, not repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-004",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The card states a wrapper relationship, but to the WeSpeaker model, not to pyannote/embedding. 'speaker embedding model' describes the type of model.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-005",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Usage code in which 'embedding' is a variable name. Repository B is not mentioned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-006",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Usage code in which 'embeddings' is a variable name. Repository B is not mentioned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-007",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'Adetailer extension' is the inpainting tool the model is meant to be used with. Nothing says the model comes from the Bingsu/adetailer models.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-008",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "This is a compatibility note about the Adetailer software and the Ultralytics library version, not about the origin of the models.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-009",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The fork described is a fork of the Adetailer software on GitHub, not a copy or fine-tune of the model repository Bingsu/adetailer.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-010",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "It explains a dataset choice made for better use with the Adetailer tool. No derivation from repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-011",
+   "answer": "no",
+   "deciding_words": "Ultralytics/YOLOv8",
+   "reason": "The field names repository B exactly, but the rule treats this as a signal for review only. The card says the models are 'trained' on the author's datasets and never says that they fine-tune, convert or mirror YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-012",
+   "answer": "no",
+   "deciding_words": "YOLOs in this repo are trained with datasets that i have annotated myself",
+   "reason": "The text says 'trained', with a YOLOv8 tag and the base_model entry beside it. It does not say that YOLOv8 weights were fine-tuned, and the rule does not say whether 'trained' together with a base_model entry is enough.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-013",
+   "answer": "no",
+   "deciding_words": "YOLOv8 Detection Model",
+   "reason": "The heading and file names give the model family, and the card lists training datasets. It does not say that Ultralytics/YOLOv8 was fine-tuned, converted or mirrored.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-014",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The table lists Ultralytics' own YOLOv8s file and its benchmark values. It does not mention the ultralyticsplus repository or say that A derives from it.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-015",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'# Load YOLOv8 model' is a code comment for loading the repository's own model.pt. It gives the model type, not a derivation from repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-016",
+   "answer": "no",
+   "deciding_words": "based on the YOLO (You Only Look Once) framework",
+   "reason": "The text says the model is based on the YOLO framework and calls it YOLOv8s. The next card sentence says it was fine-tuned on a dataset but does not say from which model, so no relationship to repository B is stated.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-017",
+   "answer": "no",
+   "deciding_words": "yolov8",
+   "reason": "The name ends with the model family. It has no word for mirroring, converting or fine-tuning, so it only shows the architecture.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-018",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "Installation and usage code for the model itself. 'YOLOv8s' is part of the model's title and ultralyticsplus/yolov8s is not mentioned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-019",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "'YOLOv8s' is part of the model's own title in a description of what it does. No derivation from repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-020",
+   "answer": "no",
+   "deciding_words": "based on the YOLO (You Only Look Once) framework",
+   "reason": "'ultralyticsplus' is a library tag and 'YOLOv8s' is the size of the model. The text names a framework, not the repository ultralyticsplus/yolov8s, as the basis.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-021",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A citation entry with the title of the model itself. No relationship to repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-022",
+   "answer": "no",
+   "deciding_words": "based on the YOLO (You Only Look Once) framework",
+   "reason": "The text says the model is based on the YOLO framework and calls it YOLOv8s. The card later says it was fine-tuned on a dataset but does not name the starting model, so no relationship to repository B is stated.",
+   "confidence": "low",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-023",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A statement about limitations that uses the model's own title. No relationship to repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-024",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The code installs and imports the ultralyticsplus library and loads repository A itself. It does not load or mention ultralyticsplus/yolov8s.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-025",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A description of the model's purpose that uses its own title. No relationship to repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-026",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A description of direct use. 'YOLOv8s' is part of the model's own title.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-027",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "It describes the YOLOv8s architecture. Sharing an architecture is not a statement that repository B was mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-028",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A description of the model's use with its own title. No relationship to repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-029",
+   "answer": "no",
+   "deciding_words": "based on the YOLO (You Only Look Once) framework",
+   "reason": "'ultralyticsplus' is a library tag and 'YOLOv8s' is the size of the model. The text names a framework, not the repository ultralyticsplus/yolov8s, as the basis.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-030",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "A citation entry with the title of the model itself. No relationship to repository B is stated.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-031",
+   "answer": "no",
+   "deciding_words": "can be exported into the identical format as YOLOv8 / YOLO11",
+   "reason": "It says that YOLOE's own export has the same format as YOLOv8. The conversion is of YOLOE, not of repository B.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-032",
+   "answer": "no",
+   "deciding_words": "can be re-parameterized into the same architecture as YOLOv8 / YOLO11",
+   "reason": "It says YOLOE can take the same architecture as YOLOv8 after its own pretraining. It does not say that YOLOv8 weights are mirrored, converted or fine-tuned.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-033",
+   "answer": "no",
+   "deciding_words": "YOLOE-v8 / YOLOE-11 is **exactly the same** as YOLOv8 / YOLO11",
+   "reason": "Read with the rest of the card, 'exactly the same' refers to the network structure during transfer. The card describes YOLOE's own pretraining and does not say it copies or fine-tunes YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-034",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The tags give the library and model family, and the rest is usage code for the model itself. The card never says it was fine-tuned from YOLOv8.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-035",
+   "answer": "no",
+   "deciding_words": "yolov8m",
+   "reason": "The name gives the model size and the task. It has no word for mirroring, converting or fine-tuning.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-036",
+   "answer": "yes",
+   "deciding_words": "Ultralytics/YOLOv8",
+   "reason": "The field names repository B exactly, and the card supplies the evidence the rule requires: 'Yolo v8x Finetuned on the' hand gestures dataset. The field alone would not be enough.",
+   "confidence": "medium",
+   "wording_unclear": true
+  },
+  {
+   "statement_id": "R4-037",
+   "answer": "yes",
+   "deciding_words": "Yolo v8x Finetuned on the",
+   "reason": "The card says in words that YOLOv8x was fine-tuned, and names Ultralytics/YOLOv8 as the base model. The YOLOv8 card lists YOLOv8x among its models.",
+   "confidence": "high",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-038",
+   "answer": "yes",
+   "deciding_words": "yolov8x-tuned",
+   "reason": "The name says that yolov8x was tuned for hand gestures, and YOLOv8x is one of the models of repository B. The name does not give B's owner, so it is less explicit than the card.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-039",
+   "answer": "no",
+   "deciding_words": "",
+   "reason": "The card gives tags, labels, one metric and usage code. It never says where the weights come from or that they mirror or convert Ultralytics/YOLOv8.",
+   "confidence": "medium",
+   "wording_unclear": false
+  },
+  {
+   "statement_id": "R4-040",
+   "answer": "no",
+   "deciding_words": "yolov8s",
+   "reason": "The name is the plain name of a YOLOv8 size under another owner, which suggests a re-upload. It does not say so, and it does not repeat repository B's name, which is YOLOv8.",
+   "confidence": "low",
+   "wording_unclear": true
+  }
+ ],
+ "missed": [
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-ontonotes-fast",
+   "repository_b": "flair/ner-english-ontonotes",
+   "source": "card",
+   "evidence": "This is the fast version of the 18-class NER model for English that ships with [Flair](https://github.com/flairNLP/flair/)."
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-fast",
+   "repository_b": "flair/ner-english",
+   "source": "name",
+   "evidence": "flair/ner-english-fast"
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-large",
+   "repository_b": "flair/ner-english",
+   "source": "name",
+   "evidence": "flair/ner-english-large"
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-ontonotes",
+   "repository_b": "flair/ner-english",
+   "source": "name",
+   "evidence": "flair/ner-english-ontonotes"
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-ontonotes-fast",
+   "repository_b": "flair/ner-english-ontonotes",
+   "source": "name",
+   "evidence": "flair/ner-english-ontonotes-fast"
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-english-ontonotes-large",
+   "repository_b": "flair/ner-english-ontonotes",
+   "source": "name",
+   "evidence": "flair/ner-english-ontonotes-large"
+  },
+  {
+   "test_case": "flair",
+   "repository_a": "flair/ner-german-large",
+   "repository_b": "flair/ner-german",
+   "source": "name",
+   "evidence": "flair/ner-german-large"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Also starting from v3, im moving to yolo11 models, as they seem to be direct upgrade over v8."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc Face seg 640 v2 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc Face seg 768 v2 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc Face seg 768MS v2 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc Face seg 1024 v2 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhcs ManFace v02 1024 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhcs WomanFace v05 1024 y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc HeadHair seg y8n.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Anzhc/Anzhcs_YOLOs",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "Anzhc HeadHair seg y8m.pt"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "Bingsu/yolo-world-mirror",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "model weights for ultralytics yolo models"
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "foduucom/stockmarket-pattern-detection-yolov8",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "The model has been fine-tuned on a diverse dataset and achieves high accuracy in detecting and classifying stock market patterns in live trading scenarios."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "foduucom/table-detection-and-extraction",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "The model has been fine-tuned on a vast dataset and achieved high accuracy in detecting tables and distinguishing between bordered and borderless ones."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "foduucom/table-detection-and-extraction",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "The YOLOv8s architecture employs a modified CSPDarknet53 as its backbone, along with self-attention mechanisms and feature pyramid networks."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "jameslahm/yoloe",
+   "repository_b": "Ultralytics/YOLOv8",
+   "source": "card",
+   "evidence": "When transferring to COCO, YOLOE-v8-L achieves 0.6 $AP^b$ and 0.4 $AP^m$ gains over closed-set YOLOv8-L with nearly $4\\times$ less training time."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "jameslahm/yoloe",
+   "repository_b": "Bingsu/yolo-world-mirror",
+   "source": "card",
+   "evidence": "Comparison of performance, training cost, and inference efficiency between YOLOE (Ours) and YOLO-Worldv2 in terms of open text prompts."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "jameslahm/yoloe",
+   "repository_b": "Bingsu/yolo-world-mirror",
+   "source": "card",
+   "evidence": "YOLOE-v8-S surpasses YOLO-Worldv2-S by 3.5 AP."
+  },
+  {
+   "test_case": "ultralytics",
+   "repository_a": "jameslahm/yoloe",
+   "repository_b": "Bingsu/yolo-world-mirror",
+   "source": "card",
+   "evidence": "The code base is built with [ultralytics](https://github.com/ultralytics/ultralytics), [YOLO-World](https://github.com/AILab-CVC/YOLO-World)"
+  }
+ ]
+}
