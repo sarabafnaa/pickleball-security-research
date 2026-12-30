@@ -145,9 +145,31 @@ class Combining(unittest.TestCase):
         self.assertEqual(links[0][:4], ("flair", "a/one", "org/base", "4"))
 
     def test_counts(self):
-        found = lab.counts(ROWS, {1: answers("yes", wording_unclear=True), 2: answers("no")})
+        found = lab.counts(ROWS, {1: answers("yes", wording_unclear=True), 2: answers("no", shared_no={"box": "E2-001", "size": 2})})
         self.assertEqual(found, {"statements": 2, "both_yes": 0, "both_no": 1, "first_answers_differ": 1, "wording_unclear": 1,
+                                 "no_answers": {
+                                     "labeller_1": {"single": 1, "by_one_confirmation_for_a_box": 0, "boxes_with_such_a_no": 0, "largest_of_them": 0},
+                                     "labeller_2": {"single": 1, "by_one_confirmation_for_a_box": 1, "boxes_with_such_a_no": 1, "largest_of_them": 2}},
+                                 "no_by_one_confirmation": {"labeller_1": [], "labeller_2": [{"statement": "E2-001", "box": "E2-001", "size": 2}]},
+                                 "no_by_one_confirmation_on_both_sides": 0, "no_by_one_confirmation_against_a_yes": 1,
                                  "decided_by_labeller_3_instead_of_1": []})
+
+
+    def test_marks_of_shared_no_answers_are_checked_on_receipt(self):
+        rows = [("flair", "a/one", f"{x}/base", "card", "From base.") for x in "bcd"] + [("flair", "a/one", "b/base", "card", "Other.")]
+        mark, statements = {"shared_no": {"box": "E2-001", "size": 3}}, lab.numbered(rows)
+        good = {"E2-001": {"decision": "no", **mark}, "E2-002": {"decision": "yes"}, "E2-003": {"decision": "no", **mark}, "E2-004": {"decision": "no"}}
+        wrong = [{"E2-001": {"decision": "no"}}, {"E2-002": {"decision": "yes", **mark}}, {"E2-004": {"decision": "no", **mark}},
+                 {"E2-003": {"decision": "no", "shared_no": {"box": "E2-001", "size": 2}}}, {"E2-003": {"decision": "no", "shared_no": {"box": "E2-002", "size": 3}}}]
+        with tempfile.TemporaryDirectory() as folder:
+            file, kept = Path(folder) / "a.txt", Path(folder) / "kept"
+            for change in wrong:
+                file.write_bytes(lab.encode(saved(1, {**good, **change}, rows=rows)))
+                with self.assertRaisesRegex(Stop, "Nothing was kept", msg=str(change)):
+                    lab.receive(file, kept, lab.listing_hash(rows), 1, "main", statements=statements)
+                self.assertFalse(kept.exists())
+            file.write_bytes(lab.encode(saved(1, good, rows=rows)))
+            self.assertTrue(lab.receive(file, kept, lab.listing_hash(rows), 1, "main", statements=statements)["accepted"])
 
 
 class Independence(unittest.TestCase):
@@ -253,6 +275,16 @@ class Independence(unittest.TestCase):
         for change in ({"read_project": ""}, {"knows_other": "no"}):
             with self.assertRaises(Stop, msg=str(change)):
                 lab.check_independence([saved(1, author="yes"), saved(2, **change)])
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_a_quotation_is_shown_once_for_each_model_page(self):
+        script = lab.SHELL[lab.SHELL.index("const GROUPS=[]"):lab.SHELL.index("function open()")]
+        rows = [("flair", "a/one", f"{x}/base", "card", "From base.") for x in "bcd"] + [
+            ("flair", "e/two", "b/base", "card", "From base."), ("flair", "a/one", "b/base", "name", "From base."), ("flair", "a/one", "b/base", "card", "Other.")]
+        for talk, expected in (("false", [["E2-001", "E2-002", "E2-003"], ["E2-004"], ["E2-005"], ["E2-006"]]), ("true", [[f"E2-00{i}"] for i in range(1, 7)])):
+            run = subprocess.run(["node", "-e", f"const TALK={talk},D=" + json.dumps({"statements": lab.numbered(rows)}) + ";" + script
+                                  + "console.log(JSON.stringify(GROUPS.map(g=>g.map(s=>s.id))))"], capture_output=True, text=True)
+            self.assertEqual(json.loads(run.stdout), expected, run.stderr)
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_code_of_the_page_is_sha256(self):

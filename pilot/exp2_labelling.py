@@ -91,13 +91,13 @@ INSTRUCTIONS = """<h1>Do these model pages say that one model comes from another
 <ul><li><b>Mirrors</b>: A is a copy of B.</li><li><b>Converts</b>: A holds B in another file format.</li><li><b>Fine-tunes</b>: A was made by training B further.</li></ul>
 <ol>
 <li>Read the quoted words. Open the card of A if you need the context.</li>
-<li>Choose yes or no, copy the deciding words, and write one short reason. If the words do not settle it, choose the better supported answer and tick “wording unclear”.</li>
+<li>Choose yes or no, copy the deciding words, and write one short reason. If the words do not settle it, choose the better supported answer and tick “wording unclear”. If a quotation could be about several models, tick yes for each one that fits, and then confirm no for the others.</li>
 @@MISSED@@<li>Answer the short questions about yourself at the end.</li>
 <li>Press <b>Save my answers</b>. The page asks once more and then locks your answers: you cannot change them any more. Saving sends nothing. The page then shows a code that belongs to exactly these answers.</li>
 <li>@@SEND@@</li>
 </ol>
 <p><b>Please work alone and without AI.</b> Do not look the models up on the web, because pages change. Judge what the words say, not what you know. Naming a model family, such as “YOLOv8”, is not by itself the same as naming one particular model page.</p>
-<p>Your answers stay in this browser. Nothing is sent anywhere. You can stop and go on later on the same computer. To go on elsewhere, press “Download unfinished copy”, and open that file there with the button at the top.</p>"""
+<p>Your answers stay in this browser. Nothing is sent anywhere. You can stop and go on later on the same computer. If the page ever comes up empty, reload it before you type anything. Do not open other websites in the same tab. To go on elsewhere, press “Download unfinished copy”, and open that file there with the button at the top.</p>"""
 SEND = {  # the author can open the project folder, so the others wait
     1: "Press <b>Download the file to hand in</b>, and hand it in in the project chat together with the code. It is kept unchanged from then on.",
     2: "Send the code to Sara Bafna straight away. It shows nothing about your answers. Then press <b>Download the file to hand in</b> and keep that file to yourself. Send it only when Sara Bafna tells you that the first file has been handed in. Until then, please show it to nobody and do not say what you answered.",
@@ -110,7 +110,7 @@ header{position:sticky;top:0;z-index:1;background:Canvas;border-bottom:1px solid
 h1{font-size:1.5rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}h3{font-size:1rem;margin:0}article{border:1px solid GrayText;border-radius:.5rem;padding:1rem;margin:1rem 0}article.open{border-left:.4rem solid #b45309}
 blockquote,pre{white-space:pre-wrap;overflow-wrap:anywhere;background:color-mix(in srgb,CanvasText 7%,Canvas);padding:.7rem;border-radius:.3rem;margin:.5rem 0}
 pre{max-height:26rem;overflow:auto;font-size:.85rem}label{margin-right:1rem}label.w{display:block;margin:.6rem 0 0}p{overflow-wrap:anywhere}
-input[type=text],textarea,select{width:100%;font:inherit;box-sizing:border-box;margin:.2rem 0 .3rem}button{font:inherit;padding:.4rem .9rem}.q{font-weight:600}#locked,#ineligible{margin:0}code{overflow-wrap:anywhere}[hidden]{display:none!important}
+input[type=text],textarea,select{width:100%;font:inherit;box-sizing:border-box;margin:.2rem 0 .3rem}button{font:inherit;padding:.4rem .9rem}.q{font-weight:600}.row{margin:.2rem 0}#locked,#ineligible{margin:0}code{overflow-wrap:anywhere}[hidden]{display:none!important}
 #test{background:#b45309;color:#fff;padding:.4rem;font-weight:700}[role=alert]{color:#b45309;font-weight:600}"""
 
 SHELL = """<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -126,17 +126,22 @@ SHELL = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <script>
 const D=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob("@@DATA@@"),c=>c.charCodeAt(0))));
 const MARK=@@MARK@@,KEY="rule4-"+D.listing+"-"+D.labeller+"-"+D.kind;let S={answers:{},missed:[],declaration:{}};
-const stored=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}};S={...S,...stored()};
+// Chrome sometimes gives a local page an empty localStorage after a reload. window.name keeps a copy for this tab.
+const disk=()=>{try{return localStorage.getItem(KEY)||""}catch(e){return""}};
+const stored=()=>{try{return JSON.parse(disk()||(window.name.startsWith(KEY)?window.name.slice(KEY.length):"{}"))}catch(e){return{}}};S={...S,...stored()};
 const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const n=document.createElement(t);for(const[a,v]of Object.entries(p))a==="on"?n.addEventListener(v[0],v[1]):a in n?n[a]=v:n.setAttribute(a,v);n.append(...k);return n};
-const filled=v=>!!(v&&v.trim()),keep=()=>{if(lockedElsewhere())return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}count()};
+const filled=v=>!!(v&&v.trim()),keep=()=>{if(lockedElsewhere())return;window.name=KEY+JSON.stringify(S);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}count()};
 // Locked answers stay as they are, also after a reload and in a second tab. What counts in the end is the file kept by "receive".
 const lockedElsewhere=()=>{const o=stored();if(!o.locked||S.locked)return false;S=o;draw();return true};
 const TALK=D.kind==="discussion",OPTIONS=TALK?["yes","no","unresolved"]:["yes","no"];
 const done=a=>a&&OPTIONS.includes(a.decision)&&filled(a.reason)&&(TALK||filled(a.deciding_words));
 const answered=q=>q[0]==="read_before"&&S.declaration.read_project==="yes"&&/^\\s*none\\W*$/i.test(S.declaration.read_before||"")?false:q[2]?q[2].includes(S.declaration[q[0]]):filled(S.declaration[q[0]]);
-function open(){return[...D.statements.filter(s=>!done(S.answers[s.id])).map(s=>s.id),...D.declaration.filter(q=>!answered(q)).map(q=>"about-"+q[0])]}
+// A quotation is shown once for each model A, with every model B that it could be about. Each statement keeps its own answer.
+const put=(a,v,shared)=>{delete a.shared_no;if(v)a.decision=v;else delete a.decision;if(shared)a.shared_no={box:shared[0].id,size:shared.length}}; // shared_no: this no came from the one confirmation for a whole box
+const GROUPS=[];{const at={};for(const s of D.statements){const k=TALK?s.id:JSON.stringify([s.test_case,s.repository_a,s.source,s.evidence]);if(at[k])at[k].push(s);else GROUPS.push(at[k]=[s])}}
+function open(){return[...GROUPS.filter(g=>g.some(s=>!done(S.answers[s.id]))).map(g=>g[0].id),...D.declaration.filter(q=>!answered(q)).map(q=>"about-"+q[0])]}
 const ineligible=()=>Object.entries(D.ineligible_if).some(([k,v])=>S.declaration[k]===v);
-function count(){$("ineligible").hidden=!ineligible();const o=open(),n=D.statements.length+D.declaration.length;for(const s of D.statements)$(s.id).className=o.includes(s.id)?"open":"";for(const q of D.declaration)$("about-"+q[0]).className=o.includes("about-"+q[0])?"open":"";
+function count(){$("ineligible").hidden=!ineligible();const o=open(),n=GROUPS.length+D.declaration.length;for(const[s]of GROUPS)$(s.id).className=o.includes(s.id)?"open":"";for(const q of D.declaration)$("about-"+q[0]).className=o.includes("about-"+q[0])?"open":"";
  $("count").textContent=S.locked?"Locked":(n-o.length)+" of "+n+" done"+(S.missed.length?", "+S.missed.length+" added":"")}
 const card=r=>{const t=D.cards[r];return el("details",{},el("summary",{},"Card of "+r),el("pre",{},t==null?"This model has no card.":t))};
 const text=(name,label,get,set)=>el("label",{class:"w"},label,el("input",{type:"text",value:get()||"",on:["input",e=>{set(e.target.value);keep()}]}));
@@ -147,16 +152,19 @@ function missed(){const x=$("extra");x.replaceChildren(el("h2",{},"Statements th
  const place=s.value==="name"?A[1]:s.value==="card"?(D.cards[A[1]]||"").split(/\\s+/).join(" "):(D.base_models[A[1]]||[]).join(" ");
  m.textContent=A[1]===B[1]||A[0]!==B[0]?"A and B must be different models of the same library.":!e||!place.includes(e)?"These words are not in that place. Please copy them exactly.":"";if(m.textContent)return;
  S.missed.push({test_case:A[0],repository_a:A[1],repository_b:B[1],source:s.value,evidence:e});keep();missed()}]},"Add statement"))),el("h2",{},"All cards"),...D.repositories.map(r=>card(r[1])))}
-function draw(){$("list").replaceChildren(el("h2",{},D.statements.length+" statements"),...D.statements.map(s=>{const a=S.answers[s.id]||(S.answers[s.id]={});const box=el("article",{id:s.id},el("h3",{},s.id+" · "+s.test_case+" · from the "+(s.source==="base_model"?"base_model field":s.source)),
- el("p",{},"A: ",el("strong",{},s.repository_a),el("br"),"B: ",el("strong",{},s.repository_b)),el("blockquote",{},s.evidence),card(s.repository_a));
+function draw(){$("list").replaceChildren(el("h2",{},GROUPS.length+(GROUPS.length<D.statements.length?" quotations with "+D.statements.length:"")+" statements"),...GROUPS.map(g=>{const s=g[0],all=g.map(x=>S.answers[x.id]||(S.answers[x.id]={})),a=all[0];const box=el("article",{id:s.id},el("h3",{},g.map(x=>x.id).filter((x,i)=>!i||i===g.length-1).join(" to ")+(g.length>2?", "+g.length+" statements":"")+" · "+s.test_case+" · from the "+(s.source==="base_model"?"base_model field":s.source)),
+ el("p",{},"A: ",el("strong",{},s.repository_a),el("br"),...(g.length>1?["B: one of the "+g.length+" models below"]:["B: ",el("strong",{},s.repository_b)])),el("blockquote",{},s.evidence),card(s.repository_a));
  for(const f of s.first||[])box.append(el("p",{},"Labeller "+f.labeller+": ",el("strong",{},f.decision),". “"+f.deciding_words+"”. "+f.reason));
- box.append(...choice(s.id,OPTIONS,()=>a.decision,v=>a.decision=v));
- if(!TALK)box.append(el("label",{},el("input",{type:"checkbox",checked:!!a.wording_unclear,on:["change",e=>{a.wording_unclear=e.target.checked;keep()}]})," wording unclear"),text(s.id,"Deciding words (for a no, “none” is enough)",()=>a.deciding_words,v=>a.deciding_words=v));
- box.append(text(s.id,TALK?"How you reached this, in one sentence":"Reason, one short sentence",()=>a.reason,v=>a.reason=v));return box}));
+ const unclear=a=>el("label",{},el("input",{type:"checkbox",checked:!!a.wording_unclear,on:["change",e=>{a.wording_unclear=e.target.checked;keep()}]})," wording unclear");
+ if(g.length>1){const rest=el("input",{type:"checkbox",class:"rest",checked:all.every(a=>a.decision)&&all.some(a=>a.decision==="no"),on:["change",e=>{for(const a of all)if(a.decision!=="yes")e.target.checked?put(a,"no",g):put(a);keep()}]});
+  box.append(el("p",{class:"q"},"Tick every model B for which the answer is yes."),...g.map((x,i)=>el("p",{class:"row"},el("label",{},el("input",{type:"checkbox",class:"yes",checked:all[i].decision==="yes",on:["change",e=>{if(e.target.checked)put(all[i],"yes");else if(rest.checked)put(all[i],"no",g);else put(all[i]);keep()}]})," yes: "+x.repository_b),unclear(all[i]))),el("label",{class:"w"},rest," I have looked at all "+g.length+" models in this list. The answer is no for each one that is not ticked."))}
+ else{box.append(...choice(s.id,OPTIONS,()=>a.decision,v=>a.decision=v));if(!TALK)box.append(unclear(a))}
+ if(!TALK)box.append(text(s.id,"Deciding words (for a no, “none” is enough)",()=>a.deciding_words,v=>all.forEach(a=>a.deciding_words=v)));
+ box.append(text(s.id,TALK?"How you reached this, in one sentence":"Reason, one short sentence",()=>a.reason,v=>all.forEach(a=>a.reason=v)));return box}));
  if(D.kind==="main")missed();
  if(D.declaration.length)$("about").replaceChildren(el("h2",{},"About you"),...D.declaration.map(q=>el("article",{id:"about-"+q[0]},...(q[2]?[el("p",{},q[1]),...choice("d-"+q[0],q[2],()=>S.declaration[q[0]],v=>S.declaration[q[0]]=v)]:[text(q[0],q[1],()=>S.declaration[q[0]],v=>S.declaration[q[0]]=v)]))));
  $("ask").hidden=true;$("export").textContent=S.locked?"Download the file to hand in":"Download unfinished copy";$("locked").hidden=!S.locked;
- if(S.locked){$("locked").querySelector("code").textContent=sha(content());$("locked").querySelector("span").textContent=stored().locked?"":"This browser cannot remember the lock. Download the file now, before you close the page."}
+ if(S.locked){$("locked").querySelector("code").textContent=sha(content());$("locked").querySelector("span").textContent=disk().includes('"locked"')?"":"This browser cannot remember the lock. Download the file now, before you close the page."}
  if(S.locked)for(const x of document.querySelectorAll("#save,main input,#extra input,#extra select,#extra textarea,#extra button,#about input,#load"))x.disabled=true;
  count()}
 const code=o=>{let b="";for(const c of new TextEncoder().encode(JSON.stringify(o)))b+=String.fromCharCode(c);return btoa(b)};
@@ -275,10 +283,28 @@ def lost_on_second_page(log):
     return "main-3.txt" in names and any(n.startswith("NOT-ELIGIBLE-follow-up-3-") for n in names)
 
 
-def receive(path, folder, listing, who, kind, author_due=True, code=None):
+def boxes(statements):
+    """{id: (first id of its box, number of statements in it)}, grouped as on the page (GROUPS)."""
+    found = {}
+    for s in statements:
+        found.setdefault((s["test_case"], s["repository_a"], s["source"], s["evidence"]), []).append(s["id"])
+    return {i: (ids[0], len(ids)) for ids in found.values() for i in ids}
+
+
+def check_marks(answers, statements, name):
+    """Every no in a box of several statements came from its one confirmation and says so, and nothing else does."""
+    shown = {} if answers["kind"] == "discussion" else boxes(statements)
+    for i, a in answers["answers"].items():
+        box, size = shown.get(i, ("", 1))
+        if a.get("shared_no") != ({"box": box, "size": size} if a.get("decision") == "no" and size > 1 else None):
+            raise Stop(f"{name}: {i} does not show correctly whether its no came from a confirmation for several models. Nothing was kept")
+
+
+def receive(path, folder, listing, who, kind, author_due=True, code=None, statements=None):
     """Keep a saved file as it came. Later files of the same labeller and page are refused.
     author_due: labeller 1 has a page of this kind too, and it must come first.
-    code: what the page showed when the answers were locked, if the labeller sent it before the file."""
+    code: what the page showed when the answers were locked, if the labeller sent it before the file.
+    statements: those on this page, to check the marks of shared no answers."""
     log_file = folder / "received.json"
     log = json.loads(log_file.read_text(encoding="utf-8")) if log_file.exists() else []
     answers = read_answer_file(path, listing, who, kind)
@@ -292,6 +318,8 @@ def receive(path, folder, listing, who, kind, author_due=True, code=None):
     refused = is_ineligible(answers)
     if lost_on_second_page(log) and not refused:
         raise Stop(FROM_THEN_ON)
+    if statements is not None and not refused:
+        check_marks(answers, statements, path.name)
     folder.mkdir(parents=True, exist_ok=True)
     data = path.read_bytes()
     if refused:  # kept as a record under a name that combine never reads, so that another person can still hand in
@@ -394,10 +422,22 @@ def combine(rows, given, settled, rated=frozenset()):
 def counts(rows, given, rated=frozenset()):
     """What the report states about the first answers. No agreement coefficient."""
     both = [[given[who][s["id"]] for who in deciders(s, rated)] for s in numbered(rows)]
+    no_answers, listed = {}, {}
+    for who in PEOPLE:
+        no = {i: a.get("shared_no") for i, a in sorted(given.get(who, {}).items()) if a["decision"] == "no"}
+        marks = {i: m for i, m in no.items() if m}
+        if no:
+            no_answers[f"labeller_{who}"] = {
+                "single": len(no) - len(marks), "by_one_confirmation_for_a_box": len(marks),
+                "boxes_with_such_a_no": len({m["box"] for m in marks.values()}), "largest_of_them": max((m["size"] for m in marks.values()), default=0)}
+            listed[f"labeller_{who}"] = [{"statement": i, **m} for i, m in marks.items()]
     pairs = [(a["decision"], b["decision"]) for a, b in both]
     return {"statements": len(pairs), "both_yes": pairs.count(("yes", "yes")), "both_no": pairs.count(("no", "no")),
             "first_answers_differ": sum(a != b for a, b in pairs),
             "wording_unclear": sum(any(a.get("wording_unclear") for a in x) for x in both),
+            "no_answers": no_answers, "no_by_one_confirmation": listed,
+            "no_by_one_confirmation_on_both_sides": sum(all(a.get("shared_no") for a in x) for x in both),
+            "no_by_one_confirmation_against_a_yes": sum(any(a.get("shared_no") for a in x) and any(a["decision"] == "yes" for a in x) for x in both),
             "decided_by_labeller_3_instead_of_1": [s["id"] for s in numbered(rows) if is_for(3, s, rated)]}
 
 
@@ -447,8 +487,9 @@ def main(arguments=None):
         everything = rows + added
         if args.command == "receive":
             own = {"main": rows, "follow-up": added, "discussion": everything}[args.kind]
+            shown = [s for s in numbered(own, len(rows) + 1 if args.kind == "follow-up" else 1) if is_for(args.labeller, s, rated)]
             entry = receive(args.file, args.received, listing_hash(own), args.labeller, args.kind,
-                            args.kind == "main" or 1 in people(own), args.code)
+                            args.kind == "main" or 1 in people(own), args.code, shown)
             print(f"{entry['sha256']}  {entry['file']}, received {entry['received_at']}")
             return
         if args.command == "follow-up":
