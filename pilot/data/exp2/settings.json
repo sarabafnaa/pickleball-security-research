@@ -1,0 +1,57 @@
+{
+  "status": "final",
+  "settings": {
+    "libraries": {
+      "value": "original-four",
+      "amendment": null
+    },
+    "listing": {
+      "value": "fixed-queries",
+      "amendment": 4
+    },
+    "incomplete_traces": {
+      "value": "exclude-repository",
+      "amendment": 4
+    },
+    "suspicious_files": {
+      "value": "keep",
+      "amendment": null
+    },
+    "rule4_raters": {
+      "value": "two-people",
+      "amendment": null
+    },
+    "rule4_reuse": {
+      "value": "decide-again",
+      "amendment": null
+    },
+    "missing_policy": {
+      "value": "rule-out-little",
+      "amendment": 4
+    },
+    "too_narrow": {
+      "value": "every-reading",
+      "amendment": 4
+    },
+    "seen_before": {
+      "value": "decide-twice",
+      "amendment": 4
+    },
+    "pickleball_commit": {
+      "value": "9f69c87af77806421350bccf26bf8152852ae3b9",
+      "amendment": 4
+    },
+    "file_limit": {
+      "value": "10-gb",
+      "amendment": 4
+    },
+    "settings_policy": {
+      "value": "training-arguments",
+      "amendment": 4
+    },
+    "settings_data": {
+      "value": "experiment-1-revisions",
+      "amendment": 4
+    }
+  }
+}
