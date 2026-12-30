@@ -9,9 +9,11 @@ Only people decide. The scripts write no answer, and exp2.py refuses a file with
              Labeller 2 gets all of them. Labeller 1, the author, gets those about pairs that AI
              did not rate in Experiment 1. Labeller 3 gets the others (Amendment 4, D.2).
              Each is one offline page with instructions, statements, cards and declaration.
-             It holds no suggested answer. The labeller answers, presses one button and sends
-             the saved file.
-  receive    Keep one saved file unchanged, with its SHA-256 and the time. Shows no answer. The
+             It holds no suggested answer. "Save my answers" locks the answers and shows their
+             SHA-256 as a code. A second button downloads the file to hand in, always the same one.
+  receive    Keep one saved file unchanged, with its SHA-256 and the time. Shows no answer. With --code
+             it refuses a file that differs from the code sent when the answers were locked. A file of a
+             labeller 3 who is not eligible is kept as a record, but not accepted. The
              author's file (labeller 1) must come first: the author can open the project folder,
              so the others hand in theirs only afterwards. A received file is never replaced.
   follow-up  Only if somebody added a statement that the list had missed: two short pages with
@@ -40,6 +42,7 @@ import exp1
 from repro import Stop, csv_bytes, json_bytes, sha256, write_file
 
 ANSWERS = ("yes", "no")
+KNOWS = ("I do not know who it is", "I have guessed who it is", "I know who it is")
 PEOPLE = (1, 2, 3)
 TALKS = {12: (1, 2), 23: (3, 2)}  # discussion pages, each for the two people who decided the statements
 MARK = "SAVED ANSWERS, LINK RULE 4, EXPERIMENT 2. Please do not open or change this file, only send it.\n"
@@ -52,17 +55,35 @@ RULE = [  # section 4, word for word
 # (key, question, answers offered or None for free text, the answer that stops the comparison)
 DECLARATION = [
     ("name", "Your name", None, None),
-    ("relationship", "Your relationship to Sara Bafna, the author, and to the other labeller", None, None),
+    ("relationship", "Your relationship to Sara Bafna, the author, and, if you know who it is, to the other labeller", None, None),
     ("author", "Are you an author of this study?", ANSWERS, None),
-    ("read_before", "Which other files or messages of this project had you read before finishing? If none, write none", None, None),
-    ("experiment_1", "Had you seen results or publisher groups of Experiment 1?", ANSWERS, None),
+    ("read_project", "Had you read any GitHub page or project file of this study before finishing, apart from this page and its instructions?", ANSWERS, None),
+    ("read_before", "Name every GitHub page, project file or project message that you had read. If none, write none", None, None),
+    ("experiment_1", "Had you seen results or groupings (publisher groups) of Experiment 1, the earlier part of this study?", ANSWERS, None),
     ("saw_ai", "Had you ever seen an AI answer about any of these pairs of models, also in an earlier part of the study?", ANSWERS, "yes"),
     ("used_ai", "Did you use AI for your answers?", ANSWERS, "yes"),
     ("saw_other", "Had you seen the other person's answers, or discussed a statement with anyone?", ANSWERS, "yes"),
-    ("saw_data", "Had you seen imports, publisher groups or coverage of the Experiment 2 models?", ANSWERS, "yes"),
+    ("knows_other", "Do you know who the other labeller is, or have you guessed?", KNOWS, None),
+    ("saw_data", "Had you seen groupings (publisher groups), data (imports) or results (coverage) of the models of Experiment 2, the current part of this study?", ANSWERS, "yes"),
     ("publish", "May your name and role be published with the study?", ANSWERS, None),
     ("details", "Details on any yes above, or anything else we should know. If nothing, write none", None, None),
 ]
+
+# Set by the author for labeller 3 only, beyond Amendment 4, D.3 (Script Correction 3). For labellers 1 and 2 the answer is
+# recorded without a stop.
+ONLY_LABELLER_3 = {"read_project": "yes"}
+
+
+def stop_answer(who, question):
+    """The answer to this question that ends the comparison for this labeller, or None."""
+    return question[3] or (ONLY_LABELLER_3.get(question[0]) if who == 3 else None)
+
+
+def is_ineligible(answers):
+    """Labeller 3 said that they had read this study's GitHub pages or project files."""
+    return answers["labeller"] == 3 and (bool(answers.get("ineligible")) or any(
+        answers["declaration"].get(key) == value for key, value in ONLY_LABELLER_3.items()))
+
 
 INSTRUCTIONS = """<h1>Do these model pages say that one model comes from another?</h1>
 <p>For a study by Sara Bafna on how safely AI model files can be opened. You are labeller @@WHO@@. Each question is also answered by another person, separately.</p>
@@ -72,13 +93,14 @@ INSTRUCTIONS = """<h1>Do these model pages say that one model comes from another
 <li>Read the quoted words. Open the card of A if you need the context.</li>
 <li>Choose yes or no, copy the deciding words, and write one short reason. If the words do not settle it, choose the better supported answer and tick “wording unclear”.</li>
 @@MISSED@@<li>Answer the short questions about yourself at the end.</li>
-<li>Press <b>Save my answers</b>. @@SEND@@</li>
+<li>Press <b>Save my answers</b>. The page asks once more and then locks your answers: you cannot change them any more. Saving sends nothing. The page then shows a code that belongs to exactly these answers.</li>
+<li>@@SEND@@</li>
 </ol>
 <p><b>Please work alone and without AI.</b> Do not look the models up on the web, because pages change. Judge what the words say, not what you know. Naming a model family, such as “YOLOv8”, is not by itself the same as naming one particular model page.</p>
-<p>Your answers stay in this browser until you save. Nothing is sent anywhere. You can stop and go on later on the same computer. To go on elsewhere, save, and open the saved file there with the button at the top.</p>"""
+<p>Your answers stay in this browser. Nothing is sent anywhere. You can stop and go on later on the same computer. To go on elsewhere, press “Download unfinished copy”, and open that file there with the button at the top.</p>"""
 SEND = {  # the author can open the project folder, so the others wait
-    1: "Hand in the saved file in the project chat. It is kept unchanged from then on.",
-    2: "Keep the saved file to yourself. Send it only when Sara Bafna tells you that the first file has been handed in. Until then, please show it to nobody and do not say what you answered.",
+    1: "Press <b>Download the file to hand in</b>, and hand it in in the project chat together with the code. It is kept unchanged from then on.",
+    2: "Send the code to Sara Bafna straight away. It shows nothing about your answers. Then press <b>Download the file to hand in</b> and keep that file to yourself. Send it only when Sara Bafna tells you that the first file has been handed in. Until then, please show it to nobody and do not say what you answered.",
 }
 MISSED_STEP = """<li>Then look through “All cards” below. If a name or card says something about another model in the list, and it is missing above, add it there. Do not answer it yet. You may get a short second page with added statements.</li>
 """
@@ -88,29 +110,34 @@ header{position:sticky;top:0;z-index:1;background:Canvas;border-bottom:1px solid
 h1{font-size:1.5rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}h3{font-size:1rem;margin:0}article{border:1px solid GrayText;border-radius:.5rem;padding:1rem;margin:1rem 0}article.open{border-left:.4rem solid #b45309}
 blockquote,pre{white-space:pre-wrap;overflow-wrap:anywhere;background:color-mix(in srgb,CanvasText 7%,Canvas);padding:.7rem;border-radius:.3rem;margin:.5rem 0}
 pre{max-height:26rem;overflow:auto;font-size:.85rem}label{margin-right:1rem}label.w{display:block;margin:.6rem 0 0}p{overflow-wrap:anywhere}
-input[type=text],textarea,select{width:100%;font:inherit;box-sizing:border-box;margin:.2rem 0 .3rem}button{font:inherit;padding:.4rem .9rem}.q{font-weight:600}
+input[type=text],textarea,select{width:100%;font:inherit;box-sizing:border-box;margin:.2rem 0 .3rem}button{font:inherit;padding:.4rem .9rem}.q{font-weight:600}#locked,#ineligible{margin:0}code{overflow-wrap:anywhere}[hidden]{display:none!important}
 #test{background:#b45309;color:#fff;padding:.4rem;font-weight:700}[role=alert]{color:#b45309;font-weight:600}"""
 
 SHELL = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width"><title>@@TITLE@@</title><style>@@STYLE@@</style></head><body>
-<header><strong>@@TITLE@@</strong><span id="count" aria-live="polite"></span><button id="save">Save my answers</button>
-<label>Go on from a saved file <input type="file" id="load"></label></header>@@TEST@@
+<header><strong>@@TITLE@@</strong><span id="count" aria-live="polite"></span><button id="save">Save my answers</button><button id="export"></button>
+<label>Go on from a saved file <input type="file" id="load"></label><span id="ask" role="alert" hidden>After this you cannot change your answers. <button id="lock">Save and lock</button> <button id="back">Go back</button></span>
+<p id="ineligible" role="alert" hidden>NOT ELIGIBLE. You answered that you had read a GitHub page or project file of this study. Your answers will not be used in the comparison. Please leave that answer as it is if it is true, and tell Sara Bafna. You do not need to go on.</p>
+<p id="locked" hidden>Your answers are saved and locked. Nothing has been sent. The code of your answers: <code></code> <span></span></p></header>@@TEST@@
 @@INTRO@@
 <main id="list"></main><section id="extra"></section><section id="about"></section>
 <details><summary>The registered rule, word for word</summary>@@RULE@@</details>
 <script>
 const D=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob("@@DATA@@"),c=>c.charCodeAt(0))));
 const MARK=@@MARK@@,KEY="rule4-"+D.listing+"-"+D.labeller+"-"+D.kind;let S={answers:{},missed:[],declaration:{}};
-try{S={...S,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch(e){}
+const stored=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}};S={...S,...stored()};
 const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const n=document.createElement(t);for(const[a,v]of Object.entries(p))a==="on"?n.addEventListener(v[0],v[1]):a in n?n[a]=v:n.setAttribute(a,v);n.append(...k);return n};
-const filled=v=>!!(v&&v.trim()),keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}count()};
+const filled=v=>!!(v&&v.trim()),keep=()=>{if(lockedElsewhere())return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}count()};
+// Locked answers stay as they are, also after a reload and in a second tab. What counts in the end is the file kept by "receive".
+const lockedElsewhere=()=>{const o=stored();if(!o.locked||S.locked)return false;S=o;draw();return true};
 const TALK=D.kind==="discussion",OPTIONS=TALK?["yes","no","unresolved"]:["yes","no"];
 const done=a=>a&&OPTIONS.includes(a.decision)&&filled(a.reason)&&(TALK||filled(a.deciding_words));
-const answered=q=>q[2]?q[2].includes(S.declaration[q[0]]):filled(S.declaration[q[0]]);
+const answered=q=>q[0]==="read_before"&&S.declaration.read_project==="yes"&&/^\\s*none\\W*$/i.test(S.declaration.read_before||"")?false:q[2]?q[2].includes(S.declaration[q[0]]):filled(S.declaration[q[0]]);
 function open(){return[...D.statements.filter(s=>!done(S.answers[s.id])).map(s=>s.id),...D.declaration.filter(q=>!answered(q)).map(q=>"about-"+q[0])]}
-function count(){const o=open(),n=D.statements.length+D.declaration.length;for(const s of D.statements)$(s.id).className=o.includes(s.id)?"open":"";for(const q of D.declaration)$("about-"+q[0]).className=o.includes("about-"+q[0])?"open":"";
- $("count").textContent=(n-o.length)+" of "+n+" done"+(S.missed.length?", "+S.missed.length+" added":"")}
+const ineligible=()=>Object.entries(D.ineligible_if).some(([k,v])=>S.declaration[k]===v);
+function count(){$("ineligible").hidden=!ineligible();const o=open(),n=D.statements.length+D.declaration.length;for(const s of D.statements)$(s.id).className=o.includes(s.id)?"open":"";for(const q of D.declaration)$("about-"+q[0]).className=o.includes("about-"+q[0])?"open":"";
+ $("count").textContent=S.locked?"Locked":(n-o.length)+" of "+n+" done"+(S.missed.length?", "+S.missed.length+" added":"")}
 const card=r=>{const t=D.cards[r];return el("details",{},el("summary",{},"Card of "+r),el("pre",{},t==null?"This model has no card.":t))};
 const text=(name,label,get,set)=>el("label",{class:"w"},label,el("input",{type:"text",value:get()||"",on:["input",e=>{set(e.target.value);keep()}]}));
 const choice=(group,values,get,set)=>values.map(v=>el("label",{},el("input",{type:"radio",name:group,value:v,checked:get()===v,on:["change",()=>{set(v);keep()}]})," "+v));
@@ -128,14 +155,29 @@ function draw(){$("list").replaceChildren(el("h2",{},D.statements.length+" state
  box.append(text(s.id,TALK?"How you reached this, in one sentence":"Reason, one short sentence",()=>a.reason,v=>a.reason=v));return box}));
  if(D.kind==="main")missed();
  if(D.declaration.length)$("about").replaceChildren(el("h2",{},"About you"),...D.declaration.map(q=>el("article",{id:"about-"+q[0]},...(q[2]?[el("p",{},q[1]),...choice("d-"+q[0],q[2],()=>S.declaration[q[0]],v=>S.declaration[q[0]]=v)]:[text(q[0],q[1],()=>S.declaration[q[0]],v=>S.declaration[q[0]]=v)]))));
+ $("ask").hidden=true;$("export").textContent=S.locked?"Download the file to hand in":"Download unfinished copy";$("locked").hidden=!S.locked;
+ if(S.locked){$("locked").querySelector("code").textContent=sha(content());$("locked").querySelector("span").textContent=stored().locked?"":"This browser cannot remember the lock. Download the file now, before you close the page."}
+ if(S.locked)for(const x of document.querySelectorAll("#save,main input,#extra input,#extra select,#extra textarea,#extra button,#about input,#load"))x.disabled=true;
  count()}
 const code=o=>{let b="";for(const c of new TextEncoder().encode(JSON.stringify(o)))b+=String.fromCharCode(c);return btoa(b)};
-$("save").addEventListener("click",()=>{const o=open();if(o.length)$(o[0]).scrollIntoView();
- const out={listing:D.listing,labeller:D.labeller,kind:D.kind,finished:!o.length,...S};
- const u=URL.createObjectURL(new Blob([MARK+code(out)],{type:"text/plain"}));const l=el("a",{href:u,download:(o.length?"UNFINISHED-":"FINISHED-")+D.file+".txt"});document.body.append(l);l.click();l.remove();
- $("count").textContent=o.length?o.length+" still open. Your unfinished work was saved.":"Finished and saved. See the last step above."});
+const content=()=>MARK+code({listing:D.listing,labeller:D.labeller,kind:D.kind,finished:!!S.locked,...(ineligible()?{ineligible:true}:{}),...S});
+function sha(t){ // SHA-256, FIPS 180-4, written out because not every browser offers it to a local file
+ const p=[],H=[],K=[];for(let n=2;K.length<64;n++)if(p.every(q=>n%q)){p.push(n);const f=x=>(x-Math.floor(x))*2**32|0;if(H.length<8)H.push(f(n**.5));K.push(f(Math.cbrt(n)))}
+ const m=[...new TextEncoder().encode(t)],l=m.length*8,r=(x,n)=>x>>>n|x<<32-n;m.push(128);while(m.length%64!==56)m.push(0);for(let i=7;i>=0;i--)m.push(Math.floor(l/2**(8*i))%256);
+ for(let o=0;o<m.length;o+=64){const w=[];let[a,b,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){const x=w[i-15],y=w[i-2];
+  w[i]=i<16?m[o+4*i]<<24|m[o+4*i+1]<<16|m[o+4*i+2]<<8|m[o+4*i+3]:w[i-16]+(r(x,7)^r(x,18)^x>>>3)+w[i-7]+(r(y,17)^r(y,19)^y>>>10)|0;
+  const u=h+(r(e,6)^r(e,11)^r(e,25))+(e&f^~e&g)+K[i]+w[i]|0,v=(r(a,2)^r(a,13)^r(a,22))+(a&b^a&c^b&c)|0;h=g;g=f;f=e;e=d+u|0;d=c;c=b;b=a;a=u+v|0}
+  [a,b,c,d,e,f,g,h].forEach((v,i)=>H[i]=H[i]+v|0)}
+ return H.map(x=>(x>>>0).toString(16).padStart(8,"0")).join("")}
+$("save").addEventListener("click",()=>{if(lockedElsewhere())return;const o=open();if(!o.length){$("ask").hidden=false;return}
+ $(o[0]).scrollIntoView();$("count").textContent=o.length+" still open. Not saved as final yet."});
+$("back").addEventListener("click",()=>{$("ask").hidden=true});
+$("lock").addEventListener("click",()=>{if(lockedElsewhere())return;if(open().length){$("ask").hidden=true;count();return}S.locked=new Date().toISOString();keep();draw()});
+$("export").addEventListener("click",()=>{lockedElsewhere();const u=URL.createObjectURL(new Blob([content()],{type:"text/plain"}));
+ const l=el("a",{href:u,download:(ineligible()?"NOT-ELIGIBLE-":"")+(S.locked?"FINISHED-":"UNFINISHED-")+D.file+".txt"});document.body.append(l);l.click();l.remove()});
+addEventListener("storage",lockedElsewhere);
 $("load").addEventListener("change",async e=>{try{const t=await e.target.files[0].text();const o=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(MARK.length)),c=>c.charCodeAt(0))));
- if(o.listing!==D.listing||o.labeller!==D.labeller||o.kind!==D.kind)throw 0;S={answers:o.answers,missed:o.missed,declaration:o.declaration};draw();keep()}catch(x){$("count").textContent="This is not a saved file of this page."}});
+ if(o.listing!==D.listing||o.labeller!==D.labeller||o.kind!==D.kind)throw 0;if(lockedElsewhere()||S.locked)return;S={answers:o.answers,missed:o.missed,declaration:o.declaration,...(o.locked?{locked:o.locked}:{})};draw();keep()}catch(x){$("count").textContent="This is not a saved file of this page."}});
 draw();
 </script></body></html>"""
 
@@ -188,13 +230,14 @@ def page(rows, repositories, snapshot, who, kind="main", cards=None, start=1, fi
         "file": f"discussion-{who}" if kind == "discussion" else f"labeller-{who}" + ("-second-page" if kind == "follow-up" else ""),
         "repositories": repositories if kind == "main" else [], "cards": {n: cards.get(n) for n in wanted},
         "base_models": {n: exp1.base_models(snapshot.get(n, {})) for n in wanted},
-        "declaration": [] if kind == "discussion" else [q[:3] for q in DECLARATION if kind == "main" or new or q[3]],
+        "declaration": [] if kind == "discussion" else [q[:3] for q in DECLARATION if kind == "main" or new or stop_answer(who, q)],
+        "ineligible_if": ONLY_LABELLER_3 if who == 3 else {},
     }
     intro = INSTRUCTIONS.replace("@@WHO@@", str(who)).replace("@@MISSED@@", MISSED_STEP if kind == "main" else "").replace("@@SEND@@", SEND[min(who, 2)])
     if kind == "discussion":
         intro = ("<h1>Statements on which two of you differ</h1><p>This page is only for labellers " + " and ".join(map(str, sorted(TALKS[who]))) + ". Please go through them together, without AI. Choose the answer that"
                  " you both agree on, and say in one sentence how you reached it. If you still disagree, choose “unresolved”; no"
-                 " link is made then. Your first answers stay on record. Then press Save my answers and send the file.</p>")
+                 " link is made then. Your first answers stay on record. Then press Save my answers, which locks this page, download the file and send it with the code.</p>")
     title = f"Discussion {who}" if kind == "discussion" else f"Labeller {who}" + (", second page" if kind == "follow-up" else "")
     paragraphs = "".join("<p>" + re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(p, quote=False)) + "</p>" for p in RULE)
     fields = {
@@ -221,34 +264,62 @@ def read_answer_file(path, listing, who, kind):
     return answers
 
 
-def receive(path, folder, listing, who, kind, author_due=True):
+FROM_THEN_ON = ("NOT ELIGIBLE: labeller 3 stated only on the second page that they had read GitHub pages or project files of this "
+                "study. Their first page is already in and is never replaced, so nobody can take over here. Nothing is compared. "
+                "Linking waits until two independent people are available (Amendment 4, D)")
+
+
+def lost_on_second_page(log):
+    """Labeller 3's first page was accepted, and then the second page was refused."""
+    names = {e["file"] for e in log}
+    return "main-3.txt" in names and any(n.startswith("NOT-ELIGIBLE-follow-up-3-") for n in names)
+
+
+def receive(path, folder, listing, who, kind, author_due=True, code=None):
     """Keep a saved file as it came. Later files of the same labeller and page are refused.
-    author_due: labeller 1 has a page of this kind too, and it must come first."""
+    author_due: labeller 1 has a page of this kind too, and it must come first.
+    code: what the page showed when the answers were locked, if the labeller sent it before the file."""
     log_file = folder / "received.json"
     log = json.loads(log_file.read_text(encoding="utf-8")) if log_file.exists() else []
-    read_answer_file(path, listing, who, kind)
+    answers = read_answer_file(path, listing, who, kind)
+    if code is not None and "".join(code.split()).lower() != sha256(path.read_bytes()):
+        raise Stop(f"{path.name} does not match the code that was sent after locking. It was changed, or saved again. Nothing was kept")
     name = f"{kind}-{who}.txt"
     if name in {e["file"] for e in log}:
         raise Stop(f"{name} was already received. It is never replaced")
     if who in (2, 3) and author_due and f"{kind}-1.txt" not in {e["file"] for e in log}:
         raise Stop("The file of labeller 1 must be in first, so that its author cannot see another person's answers")
+    refused = is_ineligible(answers)
+    if lost_on_second_page(log) and not refused:
+        raise Stop(FROM_THEN_ON)
     folder.mkdir(parents=True, exist_ok=True)
     data = path.read_bytes()
+    if refused:  # kept as a record under a name that combine never reads, so that another person can still hand in
+        name = f"NOT-ELIGIBLE-{kind}-{who}-{sha256(data)}.txt"
     if (folder / name).exists():  # stored, but the computer stopped before it was noted
         if (folder / name).read_bytes() != data:
             raise Stop(f"{name} is already there and differs. It is never replaced")
     else:
         write_file(folder / name, data)
         (folder / name).chmod(0o444)
-    log.append({"file": name, "sha256": sha256(data), "received_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
-    write_file(log_file, json_bytes(log))
+    if name not in {e["file"] for e in log}:
+        log.append({"file": name, "accepted": not refused, "sha256": sha256(data), "matches_code_sent_before": code is not None,
+                    "received_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
+        write_file(log_file, json_bytes(log))
+    if refused and lost_on_second_page(log):
+        raise Stop(f"{FROM_THEN_ON}. The file is kept as a record ({sha256(data)})")
+    if refused:
+        raise Stop(f"NOT ELIGIBLE: labeller {who} had read GitHub pages or project files of this study. The file is kept as a record "
+                   f"({sha256(data)}) and is never compared. Another person can still hand in as labeller {who}")
     return log[-1]
 
 
 def received(folder, listing, people, kind):
     """The kept files, unchanged since they came. Stops while one is missing."""
-    log = {e["file"]: e["sha256"] for e in json.loads((folder / "received.json").read_text(encoding="utf-8"))} \
-        if (folder / "received.json").exists() else {}
+    entries = json.loads((folder / "received.json").read_text(encoding="utf-8")) if (folder / "received.json").exists() else []
+    if lost_on_second_page(entries):
+        raise Stop(FROM_THEN_ON)
+    log = {e["file"]: e["sha256"] for e in entries}
     missing = [w for w in people if f"{kind}-{w}.txt" not in log]
     if missing:
         what = {"main": "file", "follow-up": "second page", "discussion": "discussion page"}[kind]
@@ -265,7 +336,8 @@ def check_independence(files):
     author never decides a pair that AI rated before."""
     had_first_page = {a["labeller"] for a in files if a["kind"] == "main"}
     for answers in files:
-        for key, question, offered, stops in DECLARATION:
+        for entry in DECLARATION:
+            (key, question, offered, _), stops = entry, stop_answer(answers["labeller"], entry)
             if answers["kind"] != "main" and not stops and answers["labeller"] in had_first_page:
                 continue  # a second page asks again only what can end the comparison
             given = answers["declaration"].get(key, "")
@@ -336,6 +408,7 @@ def main(arguments=None):
     parser.add_argument("--out", type=Path, help="make, follow-up, combine: new folder for the results")
     parser.add_argument("--received", type=Path, help="receive, follow-up, combine: the folder of received files, outside the repository")
     parser.add_argument("--file", type=Path, help="receive: the saved file")
+    parser.add_argument("--code", help="receive: the code that the labeller sent after locking, before the file")
     parser.add_argument("--labeller", type=int, choices=(*PEOPLE, *TALKS), help="receive: 12 or 23 for a discussion page")
     parser.add_argument("--kind", choices=("main", "follow-up", "discussion"), default="main", help="receive")
     args = parser.parse_args(arguments)
@@ -375,7 +448,7 @@ def main(arguments=None):
         if args.command == "receive":
             own = {"main": rows, "follow-up": added, "discussion": everything}[args.kind]
             entry = receive(args.file, args.received, listing_hash(own), args.labeller, args.kind,
-                            args.kind == "main" or 1 in people(own))
+                            args.kind == "main" or 1 in people(own), args.code)
             print(f"{entry['sha256']}  {entry['file']}, received {entry['received_at']}")
             return
         if args.command == "follow-up":
@@ -386,6 +459,10 @@ def main(arguments=None):
         else:
             later = received(args.received, listing_hash(added), people(added), "follow-up") if added else []
             check_independence([*given, *later])
+            for a in (*given, *later):
+                for key in ("read_project", "knows_other"):
+                    if a["declaration"].get(key) in ("yes", *KNOWS[1:]):
+                        print(f"NOTE: labeller {a['labeller']}, {key}: {a['declaration'][key]}. This is recorded and does not stop the comparison")
             answers, settled = {}, {}
             for a in (*given, *later):
                 answers.setdefault(a["labeller"], {}).update(a["answers"])

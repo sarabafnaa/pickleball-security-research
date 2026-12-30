@@ -235,3 +235,18 @@ As registered, an `unresolved` pair is not linked in the primary analysis and is
 8. Limit to report: if an official repository is left out because it needs an account or cannot be traced, its fine-tunes cannot be linked through it. The number of publisher groups and P4 coverage can then be too high.
 
 **What this amendment does not authorize.** Collecting the listing, tracing files and running Experiment 2 each need a separate go-ahead.
+
+## Script Correction 3 — Labelling page for link rule 4
+
+- **Date:** 30 December 2026
+- **Recorded by:** Sara Bafna
+- **Scripts corrected:** `exp2_labelling.py`, with its tests and `EXPERIMENT-2.md`.
+- **Reason:** saved answers could still be edited on the page and saved again. The declaration had no question of its own about this study's GitHub pages and project files, or about knowing who the other labeller is. This was found in a check of the page for a third labeller.
+- **Corrections:**
+  1. "Save my answers" locks the answers and shows their SHA-256 as a code. The file to hand in is downloaded with a second button and is the same every time. `receive --code` refuses a file that does not match a code sent before.
+  2. Two declaration questions are added: whether a labeller had read this study's GitHub pages or project files, and whether they know or have guessed who the other labeller is. The answers are recorded.
+  3. Added condition for labeller 3 only: a person who had read this study's GitHub pages or project files is not eligible. The page says so, the saved file keeps it, and `receive` does not accept the file. It is kept as a record and never compared, and another person can take the place. If this is first stated on the second page, after a first page of the same person was accepted, the comparison stops. Sara Bafna set this condition on 30 December 2026. It goes further than Amendment 4, D.3, because AI answers are public in these places. For labellers 1 and 2 the answer is recorded without a stop: labeller 1 is the author, and labeller 2 had reviewed earlier preparation work (Deviation Note 1, D). The stops of D.3 apply to all three as before.
+  4. The questions say that Experiment 1 is the earlier part and Experiment 2 the current part.
+- **Scope:** apart from the added condition for labeller 3, nothing in section 4 or Amendment 4 changes. What is decided, who decides which pair, how answers are compared and how differences are settled stay the same. Having seen Experiment 1 results is still only declared.
+- **What was known:** no real labelling page had been made, and no third labeller had been chosen. The Experiment 1 results were known and were not used for the correction. The one public listing had been read on 30 December 2026, with its numbers of repositories and publishers. It was also known that some pairs rated by AI in Experiment 1 appear again, so that a third labeller is needed. That is why the page was checked. No pair or statement was used for the correction. No labelling answer, trace, coverage or other result of Experiment 2 existed, so there are no results before and after it to compare.
+- **Validation:** made-up data only. 265 tests passed before the correction and 270 after it.

@@ -48,14 +48,14 @@ Python 3.9 or later, and nothing else, except for tracing (Docker) and the polic
 
    ```
    python3 pilot/exp2_labelling.py make --out WORK/pages
-   python3 pilot/exp2_labelling.py receive --received WORK/received --labeller 1 --file SAVED_FILE
+   python3 pilot/exp2_labelling.py receive --received WORK/received --labeller 1 --file SAVED_FILE --code CODE
    python3 pilot/exp2_labelling.py follow-up --received WORK/received --out WORK/second
    python3 pilot/exp2_labelling.py combine --received WORK/received --out WORK/decided
    ```
 
    If first answers differ, `combine` writes `discussion-12.html` for labellers 1 and 2, and `discussion-23.html` for 2 and 3. Each is received with `--kind discussion --labeller 12` or `23`, then `combine` is repeated with a new folder.
 
-   Labeller 1 is the author and hands in first. Received files are never replaced. Copy `rule4_decisions.csv` to `pilot/data/exp2/` and `first-answers.json` to `pilot/data/exp2/labelling_counts.json`. `PRIVATE-answers.json` is not published. Then repeat `prepare`.
+   `CODE` is what the page showed when the answers were locked, and is sent before the file. Labeller 1 is the author and hands in first. Received files are never replaced. Copy `rule4_decisions.csv` to `pilot/data/exp2/` and `first-answers.json` to `pilot/data/exp2/labelling_counts.json`. `PRIVATE-answers.json` is not published. Then repeat `prepare`.
 5. **Commit** all inputs. The run refuses to start otherwise.
 6. **Run**, then repeat steps 6 and 7 in a second clean copy of the same commit.
 

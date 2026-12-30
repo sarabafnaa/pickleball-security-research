@@ -24,7 +24,7 @@ SNAPSHOT = {"a/one": {"card_text": " ".join(CARD.split())}, "b/two": {"card_text
 
 
 RATED = {("b/two", "org/base")}
-ABOUT = {"name": "Person 1", "relationship": "none", "author": "no", "read_before": "none", "experiment_1": "no", "saw_ai": "no",
+ABOUT = {"name": "Person 1", "relationship": "none", "author": "no", "read_before": "none", "read_project": "no", "knows_other": lab.KNOWS[0], "experiment_1": "no", "saw_ai": "no",
          "used_ai": "no", "saw_other": "no", "saw_data": "no", "publish": "no", "details": "none"}
 
 
@@ -172,13 +172,94 @@ class Independence(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
             (folder / "in.txt").write_bytes(b"x")
-            with mock.patch.object(lab, "read_answer_file"):
+            with mock.patch.object(lab, "read_answer_file", return_value=saved(1)):
                 with mock.patch.object(lab, "json_bytes", side_effect=KeyboardInterrupt), self.assertRaises(KeyboardInterrupt):
                     lab.receive(folder / "in.txt", folder / "kept", "l", 1, "main")
                 (folder / "other.txt").write_bytes(b"y")
                 with self.assertRaisesRegex(Stop, "never replaced"):
                     lab.receive(folder / "other.txt", folder / "kept", "l", 1, "main")
                 self.assertEqual(lab.receive(folder / "in.txt", folder / "kept", "l", 1, "main")["sha256"], lab.sha256(b"x"))
+
+    def test_the_code_sent_before_must_match(self):
+        with tempfile.TemporaryDirectory() as folder:
+            folder, listing = Path(folder), lab.listing_hash(ROWS)
+            path = folder / "a.txt"
+            path.write_bytes(lab.encode(saved(1)))
+            code = lab.sha256(path.read_bytes())
+            path.write_bytes(lab.encode(saved(1, {"E2-001": {"decision": "yes"}})))
+            with self.assertRaisesRegex(Stop, "does not match the code"):
+                lab.receive(path, folder / "kept", listing, 1, "main", code=code)
+            self.assertFalse((folder / "kept").exists())
+            path.write_bytes(lab.encode(saved(1)))
+            self.assertIs(lab.receive(path, folder / "kept", listing, 1, "main", code=f" {code[:8]} {code[8:].upper()}\n")["matches_code_sent_before"], True)
+
+    def test_a_third_person_who_read_the_project_is_refused(self):
+        read = {"read_project": "yes", "read_before": "README"}
+        with tempfile.TemporaryDirectory() as folder:
+            folder, listing = Path(folder), lab.listing_hash(ROWS)
+            path, kept = folder / "a.txt", folder / "kept"
+
+            def hand_in(who, **about):
+                path.write_bytes(lab.encode(saved(who, **about)))
+                return lab.receive(path, kept, listing, who, "main")
+
+            for who in (1, 2):  # recorded only
+                self.assertIs(hand_in(who, **read)["accepted"], True)
+            for _ in range(2):
+                with self.assertRaisesRegex(Stop, "NOT ELIGIBLE"):
+                    hand_in(3, **read)
+            refused = lab.sha256(path.read_bytes())
+            with self.assertRaisesRegex(Stop, "Nothing was compared"):
+                lab.received(kept, listing, [1, 2, 3], "main")
+            self.assertIs(hand_in(3, name="Person 4", experiment_1="yes")["accepted"], True)
+            with self.assertRaisesRegex(Stop, "never replaced"):
+                hand_in(3, name="Person 5")
+            log = json.loads((kept / "received.json").read_text())
+            self.assertEqual([e["accepted"] for e in log], [True, True, False, True])
+            self.assertEqual(lab.sha256((kept / log[2]["file"]).read_bytes()), refused)
+            self.assertEqual([a["declaration"]["name"] for a in lab.received(kept, listing, [1, 2, 3], "main")], ["Person 1", "Person 2", "Person 4"])
+        with self.assertRaises(Stop):  # also if such a file ever got in
+            lab.check_independence([saved(1, author="yes"), saved(2), saved(3, **read)])
+
+    def test_a_third_person_who_read_the_project_before_the_second_page(self):
+        """X hands in the first page as eligible and the second as not eligible. Y cannot take over X's first page."""
+        read = {"read_project": "yes", "read_before": "README"}
+        for first_page in (True, False):
+            with self.subTest(first_page=first_page), tempfile.TemporaryDirectory() as folder:
+                folder, listing = Path(folder), lab.listing_hash(ROWS)
+                path, kept = folder / "a.txt", folder / "kept"
+
+                def hand_in(who, kind="main", **about):
+                    path.write_bytes(lab.encode(saved(who, kind=kind, **about)))
+                    return lab.receive(path, kept, listing, who, kind, author_due=kind == "main")
+
+                for who in (1, 2, 3)[:3 if first_page else 2]:
+                    hand_in(who)
+                with self.assertRaisesRegex(Stop, "nobody can take over" if first_page else "Another person can still"):
+                    hand_in(3, "follow-up", **read)
+                if first_page:
+                    for kind in ("main", "follow-up"):
+                        with self.assertRaisesRegex(Stop, "never replaced|nobody can take over"):
+                            hand_in(3, kind, name="Person 4")
+                    for people, kind in (([1, 2, 3], "main"), ([2, 3], "follow-up")):
+                        with self.assertRaisesRegex(Stop, "nobody can take over"):
+                            lab.received(kept, listing, people, kind)
+                else:  # no first page of this person is in, so another person does the whole part
+                    self.assertIs(hand_in(3, "follow-up", name="Person 4")["accepted"], True)
+                    lab.received(kept, listing, [1, 2], "main")
+
+    def test_known_reading_and_identity_are_recorded_only(self):
+        lab.check_independence([saved(1, author="yes"), saved(2, read_project="yes", read_before="README", knows_other=lab.KNOWS[2])])
+        for change in ({"read_project": ""}, {"knows_other": "no"}):
+            with self.assertRaises(Stop, msg=str(change)):
+                lab.check_independence([saved(1, author="yes"), saved(2, **change)])
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_code_of_the_page_is_sha256(self):
+        script = lab.SHELL[lab.SHELL.index("function sha(t)"):lab.SHELL.index('$("save").add')]
+        for text in ("", "abc", "é“x”" * 40, "a" * 55, "a" * 56, "a" * 64, "b" * 5000):
+            run = subprocess.run(["node", "-e", script + ";console.log(sha(" + json.dumps(text) + "))"], capture_output=True, text=True)
+            self.assertEqual(run.stdout.strip(), lab.sha256(text.encode("utf-8")), run.stderr)
 
     def test_files_are_checked(self):
         with tempfile.TemporaryDirectory() as folder:

@@ -300,7 +300,7 @@ class Chain:
         people = [1, 2, 3]
         assert sorted(p.name for p in (out / "pages").iterdir()) == [f"labeller-{w}.html" for w in people]
         about = lambda who: {"name": f"Made-up person {who}", "relationship": "none", "author": "yes" if who == 1 else "no",
-                             "read_before": "none", "experiment_1": "no", "saw_ai": "no", "used_ai": "no", "saw_other": "no",
+                             "read_before": "none", "read_project": "no", "knows_other": lab.KNOWS[0], "experiment_1": "no", "saw_ai": "no", "used_ai": "no", "saw_other": "no",
                              "saw_data": "no", "publish": "no", "details": "none"}
 
         def save(rows, who, kind, decide, start=1, missed=()):
