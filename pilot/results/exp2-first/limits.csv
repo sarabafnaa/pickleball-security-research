@@ -1,0 +1,379 @@
+analysis,test_case,part,repositories,row,in_every_case,at_most,publishers_in_every_case,publishers_at_most
+main,flair,all,154,P1,7,7,6,6
+main,flair,all,154,P2,30,30,16,16
+main,flair,all,154,P3,30,30,16,16
+main,flair,all,154,P4,128,142,61,71
+main,flair,all,154,P5,19,19,13,13
+main,flair,all,154,P6,137,142,69,71
+main,flair,all,154,C1,138,144,69,71
+main,flair,all,154,rescue by P6,0,14,0,11
+main,flair,all,154,rescue by C1,1,16,1,11
+main,flair,in Experiment 1,15,P1,0,0,0,0
+main,flair,in Experiment 1,15,P2,8,8,1,1
+main,flair,in Experiment 1,15,P3,8,8,1,1
+main,flair,in Experiment 1,15,P4,15,15,2,2
+main,flair,in Experiment 1,15,P5,5,5,1,1
+main,flair,in Experiment 1,15,P6,15,15,2,2
+main,flair,in Experiment 1,15,C1,15,15,2,2
+main,flair,in Experiment 1,15,rescue by P6,0,0,0,0
+main,flair,in Experiment 1,15,rescue by C1,0,0,0,0
+main,flair,not in Experiment 1,139,P1,7,7,6,6
+main,flair,not in Experiment 1,139,P2,22,22,16,16
+main,flair,not in Experiment 1,139,P3,22,22,16,16
+main,flair,not in Experiment 1,139,P4,113,127,60,70
+main,flair,not in Experiment 1,139,P5,14,14,13,13
+main,flair,not in Experiment 1,139,P6,122,127,68,70
+main,flair,not in Experiment 1,139,C1,123,129,68,70
+main,flair,not in Experiment 1,139,rescue by P6,0,14,0,11
+main,flair,not in Experiment 1,139,rescue by C1,1,16,1,11
+main,pyannote,all,93,P1,11,11,7,7
+main,pyannote,all,93,P2,78,78,57,57
+main,pyannote,all,93,P3,78,78,57,57
+main,pyannote,all,93,P4,11,89,7,64
+main,pyannote,all,93,P5,78,78,57,57
+main,pyannote,all,93,P6,78,89,57,64
+main,pyannote,all,93,C1,35,89,30,64
+main,pyannote,all,93,rescue by P6,0,78,0,57
+main,pyannote,all,93,rescue by C1,0,78,0,57
+main,pyannote,in Experiment 1,2,P1,0,0,0,0
+main,pyannote,in Experiment 1,2,P2,2,2,2,2
+main,pyannote,in Experiment 1,2,P3,2,2,2,2
+main,pyannote,in Experiment 1,2,P4,0,2,0,2
+main,pyannote,in Experiment 1,2,P5,2,2,2,2
+main,pyannote,in Experiment 1,2,P6,2,2,2,2
+main,pyannote,in Experiment 1,2,C1,0,2,0,2
+main,pyannote,in Experiment 1,2,rescue by P6,0,2,0,2
+main,pyannote,in Experiment 1,2,rescue by C1,0,2,0,2
+main,pyannote,not in Experiment 1,91,P1,11,11,7,7
+main,pyannote,not in Experiment 1,91,P2,76,76,56,56
+main,pyannote,not in Experiment 1,91,P3,76,76,56,56
+main,pyannote,not in Experiment 1,91,P4,11,87,7,63
+main,pyannote,not in Experiment 1,91,P5,76,76,56,56
+main,pyannote,not in Experiment 1,91,P6,76,87,56,63
+main,pyannote,not in Experiment 1,91,C1,35,87,30,63
+main,pyannote,not in Experiment 1,91,rescue by P6,0,76,0,56
+main,pyannote,not in Experiment 1,91,rescue by C1,0,76,0,56
+main,yolov5,all,48,P1,1,1,1,1
+main,yolov5,all,48,P2,11,11,6,6
+main,yolov5,all,48,P3,11,11,6,6
+main,yolov5,all,48,P4,28,37,22,29
+main,yolov5,all,48,P5,1,1,1,1
+main,yolov5,all,48,P6,28,37,22,29
+main,yolov5,all,48,C1,28,37,22,29
+main,yolov5,all,48,rescue by P6,0,9,0,9
+main,yolov5,all,48,rescue by C1,0,9,0,9
+main,yolov5,in Experiment 1,0,P1,0,0,0,0
+main,yolov5,in Experiment 1,0,P2,0,0,0,0
+main,yolov5,in Experiment 1,0,P3,0,0,0,0
+main,yolov5,in Experiment 1,0,P4,0,0,0,0
+main,yolov5,in Experiment 1,0,P5,0,0,0,0
+main,yolov5,in Experiment 1,0,P6,0,0,0,0
+main,yolov5,in Experiment 1,0,C1,0,0,0,0
+main,yolov5,in Experiment 1,0,rescue by P6,0,0,0,0
+main,yolov5,in Experiment 1,0,rescue by C1,0,0,0,0
+main,yolov5,not in Experiment 1,48,P1,1,1,1,1
+main,yolov5,not in Experiment 1,48,P2,11,11,6,6
+main,yolov5,not in Experiment 1,48,P3,11,11,6,6
+main,yolov5,not in Experiment 1,48,P4,28,37,22,29
+main,yolov5,not in Experiment 1,48,P5,1,1,1,1
+main,yolov5,not in Experiment 1,48,P6,28,37,22,29
+main,yolov5,not in Experiment 1,48,C1,28,37,22,29
+main,yolov5,not in Experiment 1,48,rescue by P6,0,9,0,9
+main,yolov5,not in Experiment 1,48,rescue by C1,0,9,0,9
+main,ultralytics,all,131,P1,0,0,0,0
+main,ultralytics,all,131,P2,91,91,69,69
+main,ultralytics,all,131,P3,91,91,69,69
+main,ultralytics,all,131,P4,88,117,69,88
+main,ultralytics,all,131,P5,0,0,0,0
+main,ultralytics,all,131,P6,104,117,81,88
+main,ultralytics,all,131,C1,105,118,82,89
+main,ultralytics,all,131,rescue by P6,0,29,0,23
+main,ultralytics,all,131,rescue by C1,1,30,1,24
+main,ultralytics,in Experiment 1,2,P1,0,0,0,0
+main,ultralytics,in Experiment 1,2,P2,0,0,0,0
+main,ultralytics,in Experiment 1,2,P3,0,0,0,0
+main,ultralytics,in Experiment 1,2,P4,0,2,0,2
+main,ultralytics,in Experiment 1,2,P5,0,0,0,0
+main,ultralytics,in Experiment 1,2,P6,0,2,0,2
+main,ultralytics,in Experiment 1,2,C1,0,2,0,2
+main,ultralytics,in Experiment 1,2,rescue by P6,0,2,0,2
+main,ultralytics,in Experiment 1,2,rescue by C1,0,2,0,2
+main,ultralytics,not in Experiment 1,129,P1,0,0,0,0
+main,ultralytics,not in Experiment 1,129,P2,91,91,69,69
+main,ultralytics,not in Experiment 1,129,P3,91,91,69,69
+main,ultralytics,not in Experiment 1,129,P4,88,115,69,87
+main,ultralytics,not in Experiment 1,129,P5,0,0,0,0
+main,ultralytics,not in Experiment 1,129,P6,104,115,81,87
+main,ultralytics,not in Experiment 1,129,C1,105,116,82,88
+main,ultralytics,not in Experiment 1,129,rescue by P6,0,27,0,22
+main,ultralytics,not in Experiment 1,129,rescue by C1,1,28,1,23
+main,transformers_settings,all,149,P1,0,0,0,0
+main,transformers_settings,all,149,P2,,,,
+main,transformers_settings,all,149,P3,,,,
+main,transformers_settings,all,149,P4,136,136,102,102
+main,transformers_settings,all,149,P5,,,,
+main,transformers_settings,all,149,P6,,,,
+main,transformers_settings,all,149,C1,136,136,102,102
+main,transformers_settings,all,149,rescue by P6,,,,
+main,transformers_settings,all,149,rescue by C1,0,0,0,0
+main,transformers_settings,in Experiment 1,149,P1,0,0,0,0
+main,transformers_settings,in Experiment 1,149,P2,,,,
+main,transformers_settings,in Experiment 1,149,P3,,,,
+main,transformers_settings,in Experiment 1,149,P4,136,136,102,102
+main,transformers_settings,in Experiment 1,149,P5,,,,
+main,transformers_settings,in Experiment 1,149,P6,,,,
+main,transformers_settings,in Experiment 1,149,C1,136,136,102,102
+main,transformers_settings,in Experiment 1,149,rescue by P6,,,,
+main,transformers_settings,in Experiment 1,149,rescue by C1,0,0,0,0
+main,transformers_settings,not in Experiment 1,0,P1,0,0,0,0
+main,transformers_settings,not in Experiment 1,0,P2,,,,
+main,transformers_settings,not in Experiment 1,0,P3,,,,
+main,transformers_settings,not in Experiment 1,0,P4,0,0,0,0
+main,transformers_settings,not in Experiment 1,0,P5,,,,
+main,transformers_settings,not in Experiment 1,0,P6,,,,
+main,transformers_settings,not in Experiment 1,0,C1,0,0,0,0
+main,transformers_settings,not in Experiment 1,0,rescue by P6,,,,
+main,transformers_settings,not in Experiment 1,0,rescue by C1,0,0,0,0
+59-entry core,flair,all,154,P1,7,7,6,6
+59-entry core,flair,all,154,P2,30,30,16,16
+59-entry core,flair,all,154,P3,30,30,16,16
+59-entry core,flair,all,154,P4,128,140,61,70
+59-entry core,flair,all,154,P5,19,19,13,13
+59-entry core,flair,all,154,P6,137,140,69,70
+59-entry core,flair,all,154,C1,138,141,69,70
+59-entry core,flair,all,154,rescue by P6,0,12,0,10
+59-entry core,flair,all,154,rescue by C1,1,13,1,10
+59-entry core,flair,in Experiment 1,15,P1,0,0,0,0
+59-entry core,flair,in Experiment 1,15,P2,8,8,1,1
+59-entry core,flair,in Experiment 1,15,P3,8,8,1,1
+59-entry core,flair,in Experiment 1,15,P4,15,15,2,2
+59-entry core,flair,in Experiment 1,15,P5,5,5,1,1
+59-entry core,flair,in Experiment 1,15,P6,15,15,2,2
+59-entry core,flair,in Experiment 1,15,C1,15,15,2,2
+59-entry core,flair,in Experiment 1,15,rescue by P6,0,0,0,0
+59-entry core,flair,in Experiment 1,15,rescue by C1,0,0,0,0
+59-entry core,flair,not in Experiment 1,139,P1,7,7,6,6
+59-entry core,flair,not in Experiment 1,139,P2,22,22,16,16
+59-entry core,flair,not in Experiment 1,139,P3,22,22,16,16
+59-entry core,flair,not in Experiment 1,139,P4,113,125,60,69
+59-entry core,flair,not in Experiment 1,139,P5,14,14,13,13
+59-entry core,flair,not in Experiment 1,139,P6,122,125,68,69
+59-entry core,flair,not in Experiment 1,139,C1,123,126,68,69
+59-entry core,flair,not in Experiment 1,139,rescue by P6,0,12,0,10
+59-entry core,flair,not in Experiment 1,139,rescue by C1,1,13,1,10
+59-entry core,pyannote,all,93,P1,11,11,7,7
+59-entry core,pyannote,all,93,P2,78,78,57,57
+59-entry core,pyannote,all,93,P3,78,78,57,57
+59-entry core,pyannote,all,93,P4,11,89,7,64
+59-entry core,pyannote,all,93,P5,78,78,57,57
+59-entry core,pyannote,all,93,P6,78,89,57,64
+59-entry core,pyannote,all,93,C1,35,89,30,64
+59-entry core,pyannote,all,93,rescue by P6,0,78,0,57
+59-entry core,pyannote,all,93,rescue by C1,0,78,0,57
+59-entry core,pyannote,in Experiment 1,2,P1,0,0,0,0
+59-entry core,pyannote,in Experiment 1,2,P2,2,2,2,2
+59-entry core,pyannote,in Experiment 1,2,P3,2,2,2,2
+59-entry core,pyannote,in Experiment 1,2,P4,0,2,0,2
+59-entry core,pyannote,in Experiment 1,2,P5,2,2,2,2
+59-entry core,pyannote,in Experiment 1,2,P6,2,2,2,2
+59-entry core,pyannote,in Experiment 1,2,C1,0,2,0,2
+59-entry core,pyannote,in Experiment 1,2,rescue by P6,0,2,0,2
+59-entry core,pyannote,in Experiment 1,2,rescue by C1,0,2,0,2
+59-entry core,pyannote,not in Experiment 1,91,P1,11,11,7,7
+59-entry core,pyannote,not in Experiment 1,91,P2,76,76,56,56
+59-entry core,pyannote,not in Experiment 1,91,P3,76,76,56,56
+59-entry core,pyannote,not in Experiment 1,91,P4,11,87,7,63
+59-entry core,pyannote,not in Experiment 1,91,P5,76,76,56,56
+59-entry core,pyannote,not in Experiment 1,91,P6,76,87,56,63
+59-entry core,pyannote,not in Experiment 1,91,C1,35,87,30,63
+59-entry core,pyannote,not in Experiment 1,91,rescue by P6,0,76,0,56
+59-entry core,pyannote,not in Experiment 1,91,rescue by C1,0,76,0,56
+59-entry core,yolov5,all,48,P1,1,1,1,1
+59-entry core,yolov5,all,48,P2,11,11,6,6
+59-entry core,yolov5,all,48,P3,11,11,6,6
+59-entry core,yolov5,all,48,P4,28,37,22,29
+59-entry core,yolov5,all,48,P5,1,1,1,1
+59-entry core,yolov5,all,48,P6,28,37,22,29
+59-entry core,yolov5,all,48,C1,28,37,22,29
+59-entry core,yolov5,all,48,rescue by P6,0,9,0,9
+59-entry core,yolov5,all,48,rescue by C1,0,9,0,9
+59-entry core,yolov5,in Experiment 1,0,P1,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,P2,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,P3,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,P4,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,P5,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,P6,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,C1,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,rescue by P6,0,0,0,0
+59-entry core,yolov5,in Experiment 1,0,rescue by C1,0,0,0,0
+59-entry core,yolov5,not in Experiment 1,48,P1,1,1,1,1
+59-entry core,yolov5,not in Experiment 1,48,P2,11,11,6,6
+59-entry core,yolov5,not in Experiment 1,48,P3,11,11,6,6
+59-entry core,yolov5,not in Experiment 1,48,P4,28,37,22,29
+59-entry core,yolov5,not in Experiment 1,48,P5,1,1,1,1
+59-entry core,yolov5,not in Experiment 1,48,P6,28,37,22,29
+59-entry core,yolov5,not in Experiment 1,48,C1,28,37,22,29
+59-entry core,yolov5,not in Experiment 1,48,rescue by P6,0,9,0,9
+59-entry core,yolov5,not in Experiment 1,48,rescue by C1,0,9,0,9
+59-entry core,ultralytics,all,131,P1,0,0,0,0
+59-entry core,ultralytics,all,131,P2,91,91,69,69
+59-entry core,ultralytics,all,131,P3,91,91,69,69
+59-entry core,ultralytics,all,131,P4,88,117,69,88
+59-entry core,ultralytics,all,131,P5,0,0,0,0
+59-entry core,ultralytics,all,131,P6,104,117,81,88
+59-entry core,ultralytics,all,131,C1,105,118,82,89
+59-entry core,ultralytics,all,131,rescue by P6,0,29,0,23
+59-entry core,ultralytics,all,131,rescue by C1,1,30,1,24
+59-entry core,ultralytics,in Experiment 1,2,P1,0,0,0,0
+59-entry core,ultralytics,in Experiment 1,2,P2,0,0,0,0
+59-entry core,ultralytics,in Experiment 1,2,P3,0,0,0,0
+59-entry core,ultralytics,in Experiment 1,2,P4,0,2,0,2
+59-entry core,ultralytics,in Experiment 1,2,P5,0,0,0,0
+59-entry core,ultralytics,in Experiment 1,2,P6,0,2,0,2
+59-entry core,ultralytics,in Experiment 1,2,C1,0,2,0,2
+59-entry core,ultralytics,in Experiment 1,2,rescue by P6,0,2,0,2
+59-entry core,ultralytics,in Experiment 1,2,rescue by C1,0,2,0,2
+59-entry core,ultralytics,not in Experiment 1,129,P1,0,0,0,0
+59-entry core,ultralytics,not in Experiment 1,129,P2,91,91,69,69
+59-entry core,ultralytics,not in Experiment 1,129,P3,91,91,69,69
+59-entry core,ultralytics,not in Experiment 1,129,P4,88,115,69,87
+59-entry core,ultralytics,not in Experiment 1,129,P5,0,0,0,0
+59-entry core,ultralytics,not in Experiment 1,129,P6,104,115,81,87
+59-entry core,ultralytics,not in Experiment 1,129,C1,105,116,82,88
+59-entry core,ultralytics,not in Experiment 1,129,rescue by P6,0,27,0,22
+59-entry core,ultralytics,not in Experiment 1,129,rescue by C1,1,28,1,23
+59-entry core,transformers_settings,all,149,P1,0,0,0,0
+59-entry core,transformers_settings,all,149,P2,,,,
+59-entry core,transformers_settings,all,149,P3,,,,
+59-entry core,transformers_settings,all,149,P4,136,136,102,102
+59-entry core,transformers_settings,all,149,P5,,,,
+59-entry core,transformers_settings,all,149,P6,,,,
+59-entry core,transformers_settings,all,149,C1,136,136,102,102
+59-entry core,transformers_settings,all,149,rescue by P6,,,,
+59-entry core,transformers_settings,all,149,rescue by C1,0,0,0,0
+59-entry core,transformers_settings,in Experiment 1,149,P1,0,0,0,0
+59-entry core,transformers_settings,in Experiment 1,149,P2,,,,
+59-entry core,transformers_settings,in Experiment 1,149,P3,,,,
+59-entry core,transformers_settings,in Experiment 1,149,P4,136,136,102,102
+59-entry core,transformers_settings,in Experiment 1,149,P5,,,,
+59-entry core,transformers_settings,in Experiment 1,149,P6,,,,
+59-entry core,transformers_settings,in Experiment 1,149,C1,136,136,102,102
+59-entry core,transformers_settings,in Experiment 1,149,rescue by P6,,,,
+59-entry core,transformers_settings,in Experiment 1,149,rescue by C1,0,0,0,0
+59-entry core,transformers_settings,not in Experiment 1,0,P1,0,0,0,0
+59-entry core,transformers_settings,not in Experiment 1,0,P2,,,,
+59-entry core,transformers_settings,not in Experiment 1,0,P3,,,,
+59-entry core,transformers_settings,not in Experiment 1,0,P4,0,0,0,0
+59-entry core,transformers_settings,not in Experiment 1,0,P5,,,,
+59-entry core,transformers_settings,not in Experiment 1,0,P6,,,,
+59-entry core,transformers_settings,not in Experiment 1,0,C1,0,0,0,0
+59-entry core,transformers_settings,not in Experiment 1,0,rescue by P6,,,,
+59-entry core,transformers_settings,not in Experiment 1,0,rescue by C1,0,0,0,0
+without the yolov5 prefix,flair,all,154,P1,7,7,6,6
+without the yolov5 prefix,flair,all,154,P2,30,30,16,16
+without the yolov5 prefix,flair,all,154,P3,30,30,16,16
+without the yolov5 prefix,flair,all,154,P4,128,142,61,71
+without the yolov5 prefix,flair,all,154,P5,19,19,13,13
+without the yolov5 prefix,flair,all,154,P6,137,142,69,71
+without the yolov5 prefix,flair,all,154,C1,138,144,69,71
+without the yolov5 prefix,flair,all,154,rescue by P6,0,14,0,11
+without the yolov5 prefix,flair,all,154,rescue by C1,1,16,1,11
+without the yolov5 prefix,flair,in Experiment 1,15,P1,0,0,0,0
+without the yolov5 prefix,flair,in Experiment 1,15,P2,8,8,1,1
+without the yolov5 prefix,flair,in Experiment 1,15,P3,8,8,1,1
+without the yolov5 prefix,flair,in Experiment 1,15,P4,15,15,2,2
+without the yolov5 prefix,flair,in Experiment 1,15,P5,5,5,1,1
+without the yolov5 prefix,flair,in Experiment 1,15,P6,15,15,2,2
+without the yolov5 prefix,flair,in Experiment 1,15,C1,15,15,2,2
+without the yolov5 prefix,flair,in Experiment 1,15,rescue by P6,0,0,0,0
+without the yolov5 prefix,flair,in Experiment 1,15,rescue by C1,0,0,0,0
+without the yolov5 prefix,flair,not in Experiment 1,139,P1,7,7,6,6
+without the yolov5 prefix,flair,not in Experiment 1,139,P2,22,22,16,16
+without the yolov5 prefix,flair,not in Experiment 1,139,P3,22,22,16,16
+without the yolov5 prefix,flair,not in Experiment 1,139,P4,113,127,60,70
+without the yolov5 prefix,flair,not in Experiment 1,139,P5,14,14,13,13
+without the yolov5 prefix,flair,not in Experiment 1,139,P6,122,127,68,70
+without the yolov5 prefix,flair,not in Experiment 1,139,C1,123,129,68,70
+without the yolov5 prefix,flair,not in Experiment 1,139,rescue by P6,0,14,0,11
+without the yolov5 prefix,flair,not in Experiment 1,139,rescue by C1,1,16,1,11
+without the yolov5 prefix,pyannote,all,93,P1,11,11,7,7
+without the yolov5 prefix,pyannote,all,93,P2,78,78,57,57
+without the yolov5 prefix,pyannote,all,93,P3,78,78,57,57
+without the yolov5 prefix,pyannote,all,93,P4,11,89,7,64
+without the yolov5 prefix,pyannote,all,93,P5,78,78,57,57
+without the yolov5 prefix,pyannote,all,93,P6,78,89,57,64
+without the yolov5 prefix,pyannote,all,93,C1,35,89,30,64
+without the yolov5 prefix,pyannote,all,93,rescue by P6,0,78,0,57
+without the yolov5 prefix,pyannote,all,93,rescue by C1,0,78,0,57
+without the yolov5 prefix,pyannote,in Experiment 1,2,P1,0,0,0,0
+without the yolov5 prefix,pyannote,in Experiment 1,2,P2,2,2,2,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,P3,2,2,2,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,P4,0,2,0,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,P5,2,2,2,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,P6,2,2,2,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,C1,0,2,0,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,rescue by P6,0,2,0,2
+without the yolov5 prefix,pyannote,in Experiment 1,2,rescue by C1,0,2,0,2
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P1,11,11,7,7
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P2,76,76,56,56
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P3,76,76,56,56
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P4,11,87,7,63
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P5,76,76,56,56
+without the yolov5 prefix,pyannote,not in Experiment 1,91,P6,76,87,56,63
+without the yolov5 prefix,pyannote,not in Experiment 1,91,C1,35,87,30,63
+without the yolov5 prefix,pyannote,not in Experiment 1,91,rescue by P6,0,76,0,56
+without the yolov5 prefix,pyannote,not in Experiment 1,91,rescue by C1,0,76,0,56
+without the yolov5 prefix,yolov5,all,48,P1,1,1,1,1
+without the yolov5 prefix,yolov5,all,48,P2,22,22,17,17
+without the yolov5 prefix,yolov5,all,48,P3,22,22,17,17
+without the yolov5 prefix,yolov5,all,48,P4,28,37,22,29
+without the yolov5 prefix,yolov5,all,48,P5,1,1,1,1
+without the yolov5 prefix,yolov5,all,48,P6,31,37,24,29
+without the yolov5 prefix,yolov5,all,48,C1,31,37,24,29
+without the yolov5 prefix,yolov5,all,48,rescue by P6,0,9,0,9
+without the yolov5 prefix,yolov5,all,48,rescue by C1,0,9,0,9
+without the yolov5 prefix,yolov5,in Experiment 1,0,P1,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,P2,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,P3,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,P4,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,P5,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,P6,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,C1,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,rescue by P6,0,0,0,0
+without the yolov5 prefix,yolov5,in Experiment 1,0,rescue by C1,0,0,0,0
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P1,1,1,1,1
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P2,22,22,17,17
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P3,22,22,17,17
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P4,28,37,22,29
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P5,1,1,1,1
+without the yolov5 prefix,yolov5,not in Experiment 1,48,P6,31,37,24,29
+without the yolov5 prefix,yolov5,not in Experiment 1,48,C1,31,37,24,29
+without the yolov5 prefix,yolov5,not in Experiment 1,48,rescue by P6,0,9,0,9
+without the yolov5 prefix,yolov5,not in Experiment 1,48,rescue by C1,0,9,0,9
+without the yolov5 prefix,ultralytics,all,131,P1,0,0,0,0
+without the yolov5 prefix,ultralytics,all,131,P2,91,91,69,69
+without the yolov5 prefix,ultralytics,all,131,P3,91,91,69,69
+without the yolov5 prefix,ultralytics,all,131,P4,88,117,69,88
+without the yolov5 prefix,ultralytics,all,131,P5,0,0,0,0
+without the yolov5 prefix,ultralytics,all,131,P6,104,117,81,88
+without the yolov5 prefix,ultralytics,all,131,C1,105,118,82,89
+without the yolov5 prefix,ultralytics,all,131,rescue by P6,0,29,0,23
+without the yolov5 prefix,ultralytics,all,131,rescue by C1,1,30,1,24
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P1,0,0,0,0
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P2,0,0,0,0
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P3,0,0,0,0
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P4,0,2,0,2
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P5,0,0,0,0
+without the yolov5 prefix,ultralytics,in Experiment 1,2,P6,0,2,0,2
+without the yolov5 prefix,ultralytics,in Experiment 1,2,C1,0,2,0,2
+without the yolov5 prefix,ultralytics,in Experiment 1,2,rescue by P6,0,2,0,2
+without the yolov5 prefix,ultralytics,in Experiment 1,2,rescue by C1,0,2,0,2
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P1,0,0,0,0
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P2,91,91,69,69
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P3,91,91,69,69
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P4,88,115,69,87
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P5,0,0,0,0
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,P6,104,115,81,87
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,C1,105,116,82,88
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,rescue by P6,0,27,0,22
+without the yolov5 prefix,ultralytics,not in Experiment 1,129,rescue by C1,1,28,1,23

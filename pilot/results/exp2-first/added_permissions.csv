@@ -1,0 +1,57 @@
+analysis,test_case,calculation,kind,fewest_in_a_fold,most_in_a_fold
+main,flair,fewest links,global,437,440
+main,flair,fewest links,invocation,0,0
+main,flair,most links,global,437,442
+main,flair,most links,invocation,0,0
+main,pyannote,fewest links,global,341,342
+main,pyannote,fewest links,invocation,0,0
+main,pyannote,most links,global,349,349
+main,pyannote,most links,invocation,2,2
+main,yolov5,fewest links,global,172,173
+main,yolov5,fewest links,invocation,0,0
+main,yolov5,most links,global,172,173
+main,yolov5,most links,invocation,0,0
+main,ultralytics,fewest links,global,1025,1027
+main,ultralytics,fewest links,invocation,0,0
+main,ultralytics,most links,global,1025,1039
+main,ultralytics,most links,invocation,0,0
+main,transformers_settings,fewest links,global,,
+main,transformers_settings,fewest links,invocation,,
+main,transformers_settings,most links,global,,
+main,transformers_settings,most links,invocation,,
+59-entry core,flair,fewest links,global,437,440
+59-entry core,flair,fewest links,invocation,0,0
+59-entry core,flair,most links,global,437,442
+59-entry core,flair,most links,invocation,0,0
+59-entry core,pyannote,fewest links,global,341,342
+59-entry core,pyannote,fewest links,invocation,0,0
+59-entry core,pyannote,most links,global,349,349
+59-entry core,pyannote,most links,invocation,2,2
+59-entry core,yolov5,fewest links,global,172,173
+59-entry core,yolov5,fewest links,invocation,0,0
+59-entry core,yolov5,most links,global,172,173
+59-entry core,yolov5,most links,invocation,0,0
+59-entry core,ultralytics,fewest links,global,1025,1027
+59-entry core,ultralytics,fewest links,invocation,0,0
+59-entry core,ultralytics,most links,global,1025,1039
+59-entry core,ultralytics,most links,invocation,0,0
+59-entry core,transformers_settings,fewest links,global,,
+59-entry core,transformers_settings,fewest links,invocation,,
+59-entry core,transformers_settings,most links,global,,
+59-entry core,transformers_settings,most links,invocation,,
+without the yolov5 prefix,flair,fewest links,global,437,440
+without the yolov5 prefix,flair,fewest links,invocation,0,0
+without the yolov5 prefix,flair,most links,global,437,442
+without the yolov5 prefix,flair,most links,invocation,0,0
+without the yolov5 prefix,pyannote,fewest links,global,341,342
+without the yolov5 prefix,pyannote,fewest links,invocation,0,0
+without the yolov5 prefix,pyannote,most links,global,349,349
+without the yolov5 prefix,pyannote,most links,invocation,2,2
+without the yolov5 prefix,yolov5,fewest links,global,164,167
+without the yolov5 prefix,yolov5,fewest links,invocation,0,0
+without the yolov5 prefix,yolov5,most links,global,164,173
+without the yolov5 prefix,yolov5,most links,invocation,0,0
+without the yolov5 prefix,ultralytics,fewest links,global,1025,1027
+without the yolov5 prefix,ultralytics,fewest links,invocation,0,0
+without the yolov5 prefix,ultralytics,most links,global,1025,1039
+without the yolov5 prefix,ultralytics,most links,invocation,0,0

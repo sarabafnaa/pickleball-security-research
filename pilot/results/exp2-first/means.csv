@@ -1,0 +1,253 @@
+analysis,test_case,calculation,publisher_groups,row,mean_over_groups
+main,flair,fewest links,59,P1,0.096045
+main,flair,fewest links,59,P2,0.136723
+main,flair,fewest links,59,P3,0.136723
+main,flair,fewest links,59,P4,0.913983
+main,flair,fewest links,59,P5,0.124859
+main,flair,fewest links,59,P6,0.913983
+main,flair,fewest links,59,C1,0.920056
+main,flair,fewest links,59,rescue by P6,0.000000
+main,flair,fewest links,59,rescue by C1,0.006073
+main,flair,most links,30,P1,0.089953
+main,flair,most links,30,P2,0.130733
+main,flair,most links,30,P3,0.130733
+main,flair,most links,30,P4,0.936288
+main,flair,most links,30,P5,0.126832
+main,flair,most links,30,P6,0.939480
+main,flair,most links,30,C1,0.939835
+main,flair,most links,30,rescue by P6,0.003191
+main,flair,most links,30,rescue by C1,0.003546
+main,pyannote,fewest links,22,P1,0.272727
+main,pyannote,fewest links,22,P2,0.810606
+main,pyannote,fewest links,22,P3,0.810606
+main,pyannote,fewest links,22,P4,0.863636
+main,pyannote,fewest links,22,P5,0.810606
+main,pyannote,fewest links,22,P6,0.863636
+main,pyannote,fewest links,22,C1,0.863636
+main,pyannote,fewest links,22,rescue by P6,0.000000
+main,pyannote,fewest links,22,rescue by C1,0.000000
+main,pyannote,most links,1,P1,0.118280
+main,pyannote,most links,1,P2,0.838710
+main,pyannote,most links,1,P3,0.838710
+main,pyannote,most links,1,P4,0.118280
+main,pyannote,most links,1,P5,0.838710
+main,pyannote,most links,1,P6,0.838710
+main,pyannote,most links,1,C1,0.376344
+main,pyannote,most links,1,rescue by P6,0.720430
+main,pyannote,most links,1,rescue by C1,0.258065
+main,yolov5,fewest links,31,P1,0.032258
+main,yolov5,fewest links,31,P2,0.161290
+main,yolov5,fewest links,31,P3,0.161290
+main,yolov5,fewest links,31,P4,0.798387
+main,yolov5,fewest links,31,P5,0.032258
+main,yolov5,fewest links,31,P6,0.798387
+main,yolov5,fewest links,31,C1,0.798387
+main,yolov5,fewest links,31,rescue by P6,0.000000
+main,yolov5,fewest links,31,rescue by C1,0.000000
+main,yolov5,most links,4,P1,0.005814
+main,yolov5,most links,4,P2,0.296512
+main,yolov5,most links,4,P3,0.296512
+main,yolov5,most links,4,P4,0.883721
+main,yolov5,most links,4,P5,0.005814
+main,yolov5,most links,4,P6,0.883721
+main,yolov5,most links,4,C1,0.883721
+main,yolov5,most links,4,rescue by P6,0.000000
+main,yolov5,most links,4,rescue by C1,0.000000
+main,ultralytics,fewest links,87,P1,0.000000
+main,ultralytics,fewest links,87,P2,0.718870
+main,ultralytics,fewest links,87,P3,0.718870
+main,ultralytics,fewest links,87,P4,0.908046
+main,ultralytics,fewest links,87,P5,0.000000
+main,ultralytics,fewest links,87,P6,0.908046
+main,ultralytics,fewest links,87,C1,0.919540
+main,ultralytics,fewest links,87,rescue by P6,0.000000
+main,ultralytics,fewest links,87,rescue by C1,0.011494
+main,ultralytics,most links,23,P1,0.000000
+main,ultralytics,most links,23,P2,0.681856
+main,ultralytics,most links,23,P3,0.681856
+main,ultralytics,most links,23,P4,0.895903
+main,ultralytics,most links,23,P5,0.000000
+main,ultralytics,most links,23,P6,0.902592
+main,ultralytics,most links,23,C1,0.903010
+main,ultralytics,most links,23,rescue by P6,0.006689
+main,ultralytics,most links,23,rescue by C1,0.007107
+main,transformers_settings,fewest links,113,P1,0.000000
+main,transformers_settings,fewest links,113,P2,
+main,transformers_settings,fewest links,113,P3,
+main,transformers_settings,fewest links,113,P4,0.900442
+main,transformers_settings,fewest links,113,P5,
+main,transformers_settings,fewest links,113,P6,
+main,transformers_settings,fewest links,113,C1,0.900442
+main,transformers_settings,fewest links,113,rescue by P6,
+main,transformers_settings,fewest links,113,rescue by C1,0.000000
+main,transformers_settings,most links,113,P1,0.000000
+main,transformers_settings,most links,113,P2,
+main,transformers_settings,most links,113,P3,
+main,transformers_settings,most links,113,P4,0.900442
+main,transformers_settings,most links,113,P5,
+main,transformers_settings,most links,113,P6,
+main,transformers_settings,most links,113,C1,0.900442
+main,transformers_settings,most links,113,rescue by P6,
+main,transformers_settings,most links,113,rescue by C1,0.000000
+59-entry core,flair,fewest links,59,P1,0.096045
+59-entry core,flair,fewest links,59,P2,0.136723
+59-entry core,flair,fewest links,59,P3,0.136723
+59-entry core,flair,fewest links,59,P4,0.902684
+59-entry core,flair,fewest links,59,P5,0.124859
+59-entry core,flair,fewest links,59,P6,0.902684
+59-entry core,flair,fewest links,59,C1,0.903107
+59-entry core,flair,fewest links,59,rescue by P6,0.000000
+59-entry core,flair,fewest links,59,rescue by C1,0.000424
+59-entry core,flair,most links,30,P1,0.089953
+59-entry core,flair,most links,30,P2,0.130733
+59-entry core,flair,most links,30,P3,0.130733
+59-entry core,flair,most links,30,P4,0.936288
+59-entry core,flair,most links,30,P5,0.126832
+59-entry core,flair,most links,30,P6,0.939480
+59-entry core,flair,most links,30,C1,0.939835
+59-entry core,flair,most links,30,rescue by P6,0.003191
+59-entry core,flair,most links,30,rescue by C1,0.003546
+59-entry core,pyannote,fewest links,22,P1,0.272727
+59-entry core,pyannote,fewest links,22,P2,0.810606
+59-entry core,pyannote,fewest links,22,P3,0.810606
+59-entry core,pyannote,fewest links,22,P4,0.863636
+59-entry core,pyannote,fewest links,22,P5,0.810606
+59-entry core,pyannote,fewest links,22,P6,0.863636
+59-entry core,pyannote,fewest links,22,C1,0.863636
+59-entry core,pyannote,fewest links,22,rescue by P6,0.000000
+59-entry core,pyannote,fewest links,22,rescue by C1,0.000000
+59-entry core,pyannote,most links,1,P1,0.118280
+59-entry core,pyannote,most links,1,P2,0.838710
+59-entry core,pyannote,most links,1,P3,0.838710
+59-entry core,pyannote,most links,1,P4,0.118280
+59-entry core,pyannote,most links,1,P5,0.838710
+59-entry core,pyannote,most links,1,P6,0.838710
+59-entry core,pyannote,most links,1,C1,0.376344
+59-entry core,pyannote,most links,1,rescue by P6,0.720430
+59-entry core,pyannote,most links,1,rescue by C1,0.258065
+59-entry core,yolov5,fewest links,31,P1,0.032258
+59-entry core,yolov5,fewest links,31,P2,0.161290
+59-entry core,yolov5,fewest links,31,P3,0.161290
+59-entry core,yolov5,fewest links,31,P4,0.798387
+59-entry core,yolov5,fewest links,31,P5,0.032258
+59-entry core,yolov5,fewest links,31,P6,0.798387
+59-entry core,yolov5,fewest links,31,C1,0.798387
+59-entry core,yolov5,fewest links,31,rescue by P6,0.000000
+59-entry core,yolov5,fewest links,31,rescue by C1,0.000000
+59-entry core,yolov5,most links,4,P1,0.005814
+59-entry core,yolov5,most links,4,P2,0.296512
+59-entry core,yolov5,most links,4,P3,0.296512
+59-entry core,yolov5,most links,4,P4,0.883721
+59-entry core,yolov5,most links,4,P5,0.005814
+59-entry core,yolov5,most links,4,P6,0.883721
+59-entry core,yolov5,most links,4,C1,0.883721
+59-entry core,yolov5,most links,4,rescue by P6,0.000000
+59-entry core,yolov5,most links,4,rescue by C1,0.000000
+59-entry core,ultralytics,fewest links,87,P1,0.000000
+59-entry core,ultralytics,fewest links,87,P2,0.718870
+59-entry core,ultralytics,fewest links,87,P3,0.718870
+59-entry core,ultralytics,fewest links,87,P4,0.908046
+59-entry core,ultralytics,fewest links,87,P5,0.000000
+59-entry core,ultralytics,fewest links,87,P6,0.908046
+59-entry core,ultralytics,fewest links,87,C1,0.919540
+59-entry core,ultralytics,fewest links,87,rescue by P6,0.000000
+59-entry core,ultralytics,fewest links,87,rescue by C1,0.011494
+59-entry core,ultralytics,most links,23,P1,0.000000
+59-entry core,ultralytics,most links,23,P2,0.681856
+59-entry core,ultralytics,most links,23,P3,0.681856
+59-entry core,ultralytics,most links,23,P4,0.895903
+59-entry core,ultralytics,most links,23,P5,0.000000
+59-entry core,ultralytics,most links,23,P6,0.902592
+59-entry core,ultralytics,most links,23,C1,0.903010
+59-entry core,ultralytics,most links,23,rescue by P6,0.006689
+59-entry core,ultralytics,most links,23,rescue by C1,0.007107
+59-entry core,transformers_settings,fewest links,113,P1,0.000000
+59-entry core,transformers_settings,fewest links,113,P2,
+59-entry core,transformers_settings,fewest links,113,P3,
+59-entry core,transformers_settings,fewest links,113,P4,0.900442
+59-entry core,transformers_settings,fewest links,113,P5,
+59-entry core,transformers_settings,fewest links,113,P6,
+59-entry core,transformers_settings,fewest links,113,C1,0.900442
+59-entry core,transformers_settings,fewest links,113,rescue by P6,
+59-entry core,transformers_settings,fewest links,113,rescue by C1,0.000000
+59-entry core,transformers_settings,most links,113,P1,0.000000
+59-entry core,transformers_settings,most links,113,P2,
+59-entry core,transformers_settings,most links,113,P3,
+59-entry core,transformers_settings,most links,113,P4,0.900442
+59-entry core,transformers_settings,most links,113,P5,
+59-entry core,transformers_settings,most links,113,P6,
+59-entry core,transformers_settings,most links,113,C1,0.900442
+59-entry core,transformers_settings,most links,113,rescue by P6,
+59-entry core,transformers_settings,most links,113,rescue by C1,0.000000
+without the yolov5 prefix,flair,fewest links,59,P1,0.096045
+without the yolov5 prefix,flair,fewest links,59,P2,0.136723
+without the yolov5 prefix,flair,fewest links,59,P3,0.136723
+without the yolov5 prefix,flair,fewest links,59,P4,0.913983
+without the yolov5 prefix,flair,fewest links,59,P5,0.124859
+without the yolov5 prefix,flair,fewest links,59,P6,0.913983
+without the yolov5 prefix,flair,fewest links,59,C1,0.920056
+without the yolov5 prefix,flair,fewest links,59,rescue by P6,0.000000
+without the yolov5 prefix,flair,fewest links,59,rescue by C1,0.006073
+without the yolov5 prefix,flair,most links,30,P1,0.089953
+without the yolov5 prefix,flair,most links,30,P2,0.130733
+without the yolov5 prefix,flair,most links,30,P3,0.130733
+without the yolov5 prefix,flair,most links,30,P4,0.936288
+without the yolov5 prefix,flair,most links,30,P5,0.126832
+without the yolov5 prefix,flair,most links,30,P6,0.939480
+without the yolov5 prefix,flair,most links,30,C1,0.939835
+without the yolov5 prefix,flair,most links,30,rescue by P6,0.003191
+without the yolov5 prefix,flair,most links,30,rescue by C1,0.003546
+without the yolov5 prefix,pyannote,fewest links,22,P1,0.272727
+without the yolov5 prefix,pyannote,fewest links,22,P2,0.810606
+without the yolov5 prefix,pyannote,fewest links,22,P3,0.810606
+without the yolov5 prefix,pyannote,fewest links,22,P4,0.863636
+without the yolov5 prefix,pyannote,fewest links,22,P5,0.810606
+without the yolov5 prefix,pyannote,fewest links,22,P6,0.863636
+without the yolov5 prefix,pyannote,fewest links,22,C1,0.863636
+without the yolov5 prefix,pyannote,fewest links,22,rescue by P6,0.000000
+without the yolov5 prefix,pyannote,fewest links,22,rescue by C1,0.000000
+without the yolov5 prefix,pyannote,most links,1,P1,0.118280
+without the yolov5 prefix,pyannote,most links,1,P2,0.838710
+without the yolov5 prefix,pyannote,most links,1,P3,0.838710
+without the yolov5 prefix,pyannote,most links,1,P4,0.118280
+without the yolov5 prefix,pyannote,most links,1,P5,0.838710
+without the yolov5 prefix,pyannote,most links,1,P6,0.838710
+without the yolov5 prefix,pyannote,most links,1,C1,0.376344
+without the yolov5 prefix,pyannote,most links,1,rescue by P6,0.720430
+without the yolov5 prefix,pyannote,most links,1,rescue by C1,0.258065
+without the yolov5 prefix,yolov5,fewest links,31,P1,0.032258
+without the yolov5 prefix,yolov5,fewest links,31,P2,0.446237
+without the yolov5 prefix,yolov5,fewest links,31,P3,0.446237
+without the yolov5 prefix,yolov5,fewest links,31,P4,0.798387
+without the yolov5 prefix,yolov5,fewest links,31,P5,0.032258
+without the yolov5 prefix,yolov5,fewest links,31,P6,0.798387
+without the yolov5 prefix,yolov5,fewest links,31,C1,0.798387
+without the yolov5 prefix,yolov5,fewest links,31,rescue by P6,0.000000
+without the yolov5 prefix,yolov5,fewest links,31,rescue by C1,0.000000
+without the yolov5 prefix,yolov5,most links,4,P1,0.005814
+without the yolov5 prefix,yolov5,most links,4,P2,0.360465
+without the yolov5 prefix,yolov5,most links,4,P3,0.360465
+without the yolov5 prefix,yolov5,most links,4,P4,0.883721
+without the yolov5 prefix,yolov5,most links,4,P5,0.005814
+without the yolov5 prefix,yolov5,most links,4,P6,0.901163
+without the yolov5 prefix,yolov5,most links,4,C1,0.901163
+without the yolov5 prefix,yolov5,most links,4,rescue by P6,0.017442
+without the yolov5 prefix,yolov5,most links,4,rescue by C1,0.017442
+without the yolov5 prefix,ultralytics,fewest links,87,P1,0.000000
+without the yolov5 prefix,ultralytics,fewest links,87,P2,0.718870
+without the yolov5 prefix,ultralytics,fewest links,87,P3,0.718870
+without the yolov5 prefix,ultralytics,fewest links,87,P4,0.908046
+without the yolov5 prefix,ultralytics,fewest links,87,P5,0.000000
+without the yolov5 prefix,ultralytics,fewest links,87,P6,0.908046
+without the yolov5 prefix,ultralytics,fewest links,87,C1,0.919540
+without the yolov5 prefix,ultralytics,fewest links,87,rescue by P6,0.000000
+without the yolov5 prefix,ultralytics,fewest links,87,rescue by C1,0.011494
+without the yolov5 prefix,ultralytics,most links,23,P1,0.000000
+without the yolov5 prefix,ultralytics,most links,23,P2,0.681856
+without the yolov5 prefix,ultralytics,most links,23,P3,0.681856
+without the yolov5 prefix,ultralytics,most links,23,P4,0.895903
+without the yolov5 prefix,ultralytics,most links,23,P5,0.000000
+without the yolov5 prefix,ultralytics,most links,23,P6,0.902592
+without the yolov5 prefix,ultralytics,most links,23,C1,0.903010
+without the yolov5 prefix,ultralytics,most links,23,rescue by P6,0.006689
+without the yolov5 prefix,ultralytics,most links,23,rescue by C1,0.007107
