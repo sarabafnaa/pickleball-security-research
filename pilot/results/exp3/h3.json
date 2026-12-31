@@ -1,0 +1,254 @@
+{
+  "exploratory": true,
+  "fixed": 45,
+  "infrastructure": [],
+  "limits_as_failed": {
+    "policies": {
+      "P4": {
+        "conservative_disagree": 20,
+        "conservative_n": 45,
+        "conservative_upper": null,
+        "disagree": 20,
+        "fisher_p": null,
+        "lower": null,
+        "n": 45,
+        "notes": [],
+        "registered_verdict": null,
+        "reversed": [],
+        "table": {
+          "covered_fails": 19,
+          "covered_loads": 24,
+          "uncovered_fails": 1,
+          "uncovered_loads": 1
+        },
+        "upper": null,
+        "verdict": "Exploratory, no verdict",
+        "visibility": {
+          "affected": {
+            "disagree": 20,
+            "groups": 0,
+            "n": 45,
+            "upper": null
+          },
+          "left_out": {
+            "disagree": 20,
+            "groups": 0,
+            "n": 45,
+            "upper": null
+          }
+        },
+        "with_stand_ins": 1
+      },
+      "P6": {
+        "conservative_disagree": 20,
+        "conservative_n": 45,
+        "conservative_upper": null,
+        "disagree": 20,
+        "fisher_p": null,
+        "lower": null,
+        "n": 45,
+        "notes": [],
+        "registered_verdict": null,
+        "reversed": [],
+        "table": {
+          "covered_fails": 19,
+          "covered_loads": 24,
+          "uncovered_fails": 1,
+          "uncovered_loads": 1
+        },
+        "upper": null,
+        "verdict": "Exploratory, no verdict",
+        "visibility": {
+          "affected": {
+            "disagree": 20,
+            "groups": 0,
+            "n": 45,
+            "upper": null
+          },
+          "left_out": {
+            "disagree": 20,
+            "groups": 0,
+            "n": 45,
+            "upper": null
+          }
+        },
+        "with_stand_ins": 1
+      }
+    },
+    "primary": [
+      "13fragments+aammari+alanakbik+aymurai+bavarian-nlp+bsc-lt+choluckyhexsexysuccubusqueen135age+clisi2000+darkmachine+dbmdz+dh-unibe+dkagramanyan+flair+flairbook+flairbook2+geor111y+hamedkhaledi+harsh13333+idoschw3+jecenia+jorgeortizfuentes+julien-c+kalawinka+kaliani+kevinger+lang-uk+lirondos+megantosh+menciusds+mschonhardt+nlp-tlp+noharm-ai+olgen+omnifact+osanseviero+philschmid+qanastek+syndi-models+tmagajna+usernamtadejm+yyjjtt",
+      "22f3003138+aabyzov+adamcodd+awais05+baskarmother+bitcrushedheart+boscochanam+canele452+cmahnke+corzent+courtref+darkdwine+dathuynh1108+deni1000+duartepcruz+eddyphyanqz+emperor2004+engjameso+ethan0502+garyfer+hajirabaloch488+harisanth+hyeoncheol1205+imageomics+iqsh007+jashwanthpeddisetty0712+jopn122+k4l1b3+kgeorgii+kjfk+kris-0918+ksafiul123+kylielee505+lanluz+leeyunjai+leoxs22+lew96123+lewiswatson+lojony+marco0antonio+mariamessam204+mudasir13cs+nexwayne+ordinad+osos3lom+parsavictor+pollen-robotics+poorvika4566+pulipakav-1+rfonod+roblabwhge+rociiu+rujutashashikanjoshi+sangramrout+sdoerrich97+shanexf+shubham12864+skriller0208+sunix2026+tahaugan+theblindmaster+threesixnine+tibetancodexaiteam+totorotibo84+ufikkkkk+ultralytics+uonco+uzbtrust+victorgoncalves+vineetsarpal+vvvvtrt+werea-co+wh1tel1ne+window7458",
+      "abid",
+      "aehrm",
+      "ahmedtaha012",
+      "aicbl+aliffatulmf+arthors+codyliu+crusnic+damarjati+darthregicid1+deprem-ml+duj626+engdarwish+fcakyon+fishingrov+hanzohuang+hugoschtr+ilessio-aiflowlab+jfhahn+kadirnar+keremberke+liflabuc+lowunderabove+mayershoc+mbari-org+moshabann+mrhacker7599+nakamura196+niki-stha+owesh12+prath0029+sheneman+soulsoft+turhancan97+yash0158+zjunlp",
+      "bagassdss",
+      "bbopen",
+      "beki",
+      "benevanoff",
+      "boxerab",
+      "clarin-knext",
+      "cpnlab",
+      "cpraschl",
+      "erlanliraa",
+      "gavin199502",
+      "guigel",
+      "hlouy",
+      "hmbert+hmbert-64k+hmbert-tiny+hmbyt5-preliminary+hmteams",
+      "iti121-26s2",
+      "joangog",
+      "johnatanvq",
+      "jojo-ai-mst",
+      "kagabo",
+      "lien-feng",
+      "lighthousefeed",
+      "lirou-0",
+      "lterriel",
+      "matijap",
+      "mohammadkhosravi+pooryapiroozfar",
+      "mpajas",
+      "nara-lab",
+      "nerton",
+      "onurkeles",
+      "pprokopidis",
+      "regel-corpus",
+      "saisam",
+      "scarletx99",
+      "skulick",
+      "small-models-for-glam",
+      "stefan-it",
+      "ugarit",
+      "uisikdag",
+      "vitala100",
+      "yudiwbs"
+    ],
+    "put_back": [],
+    "unprocessed": [],
+    "verdicts_differ": []
+  },
+  "policies": {
+    "P4": {
+      "conservative_disagree": 20,
+      "conservative_n": 45,
+      "conservative_upper": null,
+      "disagree": 20,
+      "fisher_p": null,
+      "lower": null,
+      "n": 45,
+      "notes": [],
+      "registered_verdict": null,
+      "reversed": [],
+      "table": {
+        "covered_fails": 19,
+        "covered_loads": 24,
+        "uncovered_fails": 1,
+        "uncovered_loads": 1
+      },
+      "upper": null,
+      "verdict": "Exploratory, no verdict",
+      "visibility": {
+        "affected": {
+          "disagree": 20,
+          "groups": 0,
+          "n": 45,
+          "upper": null
+        },
+        "left_out": {
+          "disagree": 20,
+          "groups": 0,
+          "n": 45,
+          "upper": null
+        }
+      },
+      "with_stand_ins": 1
+    },
+    "P6": {
+      "conservative_disagree": 20,
+      "conservative_n": 45,
+      "conservative_upper": null,
+      "disagree": 20,
+      "fisher_p": null,
+      "lower": null,
+      "n": 45,
+      "notes": [],
+      "registered_verdict": null,
+      "reversed": [],
+      "table": {
+        "covered_fails": 19,
+        "covered_loads": 24,
+        "uncovered_fails": 1,
+        "uncovered_loads": 1
+      },
+      "upper": null,
+      "verdict": "Exploratory, no verdict",
+      "visibility": {
+        "affected": {
+          "disagree": 20,
+          "groups": 0,
+          "n": 45,
+          "upper": null
+        },
+        "left_out": {
+          "disagree": 20,
+          "groups": 0,
+          "n": 45,
+          "upper": null
+        }
+      },
+      "with_stand_ins": 1
+    }
+  },
+  "primary": [
+    "13fragments+aammari+alanakbik+aymurai+bavarian-nlp+bsc-lt+choluckyhexsexysuccubusqueen135age+clisi2000+darkmachine+dbmdz+dh-unibe+dkagramanyan+flair+flairbook+flairbook2+geor111y+hamedkhaledi+harsh13333+idoschw3+jecenia+jorgeortizfuentes+julien-c+kalawinka+kaliani+kevinger+lang-uk+lirondos+megantosh+menciusds+mschonhardt+nlp-tlp+noharm-ai+olgen+omnifact+osanseviero+philschmid+qanastek+syndi-models+tmagajna+usernamtadejm+yyjjtt",
+    "22f3003138+aabyzov+adamcodd+awais05+baskarmother+bitcrushedheart+boscochanam+canele452+cmahnke+corzent+courtref+darkdwine+dathuynh1108+deni1000+duartepcruz+eddyphyanqz+emperor2004+engjameso+ethan0502+garyfer+hajirabaloch488+harisanth+hyeoncheol1205+imageomics+iqsh007+jashwanthpeddisetty0712+jopn122+k4l1b3+kgeorgii+kjfk+kris-0918+ksafiul123+kylielee505+lanluz+leeyunjai+leoxs22+lew96123+lewiswatson+lojony+marco0antonio+mariamessam204+mudasir13cs+nexwayne+ordinad+osos3lom+parsavictor+pollen-robotics+poorvika4566+pulipakav-1+rfonod+roblabwhge+rociiu+rujutashashikanjoshi+sangramrout+sdoerrich97+shanexf+shubham12864+skriller0208+sunix2026+tahaugan+theblindmaster+threesixnine+tibetancodexaiteam+totorotibo84+ufikkkkk+ultralytics+uonco+uzbtrust+victorgoncalves+vineetsarpal+vvvvtrt+werea-co+wh1tel1ne+window7458",
+    "abid",
+    "aehrm",
+    "ahmedtaha012",
+    "aicbl+aliffatulmf+arthors+codyliu+crusnic+damarjati+darthregicid1+deprem-ml+duj626+engdarwish+fcakyon+fishingrov+hanzohuang+hugoschtr+ilessio-aiflowlab+jfhahn+kadirnar+keremberke+liflabuc+lowunderabove+mayershoc+mbari-org+moshabann+mrhacker7599+nakamura196+niki-stha+owesh12+prath0029+sheneman+soulsoft+turhancan97+yash0158+zjunlp",
+    "bagassdss",
+    "bbopen",
+    "beki",
+    "benevanoff",
+    "boxerab",
+    "clarin-knext",
+    "cpnlab",
+    "cpraschl",
+    "erlanliraa",
+    "gavin199502",
+    "guigel",
+    "hlouy",
+    "hmbert+hmbert-64k+hmbert-tiny+hmbyt5-preliminary+hmteams",
+    "iti121-26s2",
+    "joangog",
+    "johnatanvq",
+    "jojo-ai-mst",
+    "kagabo",
+    "lien-feng",
+    "lighthousefeed",
+    "lirou-0",
+    "lterriel",
+    "matijap",
+    "mohammadkhosravi+pooryapiroozfar",
+    "mpajas",
+    "nara-lab",
+    "nerton",
+    "onurkeles",
+    "pprokopidis",
+    "regel-corpus",
+    "saisam",
+    "scarletx99",
+    "skulick",
+    "small-models-for-glam",
+    "stefan-it",
+    "ugarit",
+    "uisikdag",
+    "vitala100",
+    "yudiwbs"
+  ],
+  "unidentified": [],
+  "unprocessed": [],
+  "visibility": {
+    "affected": [],
+    "left_out": []
+  }
+}
