@@ -1,0 +1,189 @@
+{
+ "adapter": "ultralytics",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpn7bdh7x_/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/weights/Rsweep_r0.4/fold0/best.pt,target=/input/best.pt,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --mount type=bind,source=/tmp/run/pilot/policies/exp3/ultralytics_without_lien-feng-78260477/P2.json,target=/root/policies/policy.json,readonly --entrypoint python3 sha256:7c18b58d2ee03b72b86fffc08de6dbb1ddca08c7b8524735ac2ad33a6120c986 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T15:38:11.986409835Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T15:38:05.822293977Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "torch": "2.5.0",
+    "ultralytics": "8.3.98"
+   }
+  },
+  {
+   "event": "enforcer_created",
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_enter",
+   "matched": true,
+   "number": 1,
+   "phase": "open",
+   "source": "4a8cbf4bd93eb01e04b6202674b99ad121b8923da175d9efd857d0d68093980c"
+  },
+  {
+   "completed": true,
+   "event": "enforcer_exit",
+   "number": 1,
+   "phase": "open"
+  },
+  {
+   "event": "opened",
+   "phase": "open",
+   "seconds": 0.4308891539999422
+  },
+  {
+   "detail": "('/dev/null', None, 524290)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('file', ['file', '-b', '/usr/bin/python3.11'], None, {'PATH': '/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HOSTNAME': 'bcbcaaa481c0', 'HOME': '/root', 'TMPDIR': '/tmp', 'PYTHONDONTWRITEBYTECODE': '1', 'VIRTUAL_ENV': '/opt/venv', 'LC_CTYPE': 'C.UTF-8', 'OMP_NUM_THREADS': '1', 'LD_LIBRARY_PATH': '/opt/venv/lib/python3.11/site-packages/cv2/../../lib64:', 'NUMEXPR_MAX_THREADS': '3', 'TF_CPP_MIN_LOG_LEVEL': '3', 'TORCH_CPP_LOG_LEVEL': 'ERROR', 'KINETO_LOG_LEVEL': '5', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'LC_ALL': 'C'})",
+   "event": "activity",
+   "name": "subprocess.Popen",
+   "phase": "inference"
+  },
+  {
+   "detail": "(5, 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/bin/python3', ['/opt/venv/bin/python3', '/opt/venv/lib/python3.11/site-packages/cpuinfo/cpuinfo.py', '--json'], None, None)",
+   "event": "activity",
+   "name": "subprocess.Popen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/lib/python3.11/site-packages/torchvision/_C.so',)",
+   "event": "activity",
+   "name": "ctypes.dlopen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/lib/python3.11/site-packages/torchvision/image.so',)",
+   "event": "activity",
+   "name": "ctypes.dlopen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/hk26sgqz', None, 655554)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/hk26sgqz', -1)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/tmpysjzhd42/_remote_module_non_scriptable.py', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "event": "inference_passed",
+   "phase": "inference"
+  },
+  {
+   "event": "observer",
+   "intact": true,
+   "phase": "inference"
+  },
+  {
+   "event": "end",
+   "phase": "inference"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "85cae338b15ca964ac1fbe8a256c7c385d88ada9935e3201d057d382d0289d9e",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:7c18b58d2ee03b72b86fffc08de6dbb1ddca08c7b8524735ac2ad33a6120c986"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 18,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/matplotlib/fontlist-v390.json",
+    24399
+   ],
+   [
+    "/root/.config/Ultralytics/settings.json",
+    438
+   ],
+   [
+    "/root/.loader_used",
+    0
+   ]
+  ],
+  "files_written_count": 3,
+  "memory_kills": 0,
+  "memory_peak": 375193600,
+  "output_bytes": 91906,
+  "process_limit_hits": 0,
+  "seconds": 6.028,
+  "user": 10001
+ },
+ "key": "load/P2-acbbb742/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/attempt-1/file-64",
+ "library": "ultralytics",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": " 'ultralytics.utils.metrics.PoseMetrics.process', 'ultralytics.utils.metrics.SegmentMetrics', 'ultralytics.utils.metrics.SegmentMetrics.ap_class_index', 'ultralytics.utils.metrics.SegmentMetrics.class_result', 'ultralytics.utils.metrics.SegmentMetrics.curves', 'ultralytics.utils.metrics.SegmentMetrics.curves_results', 'ultralytics.utils.metrics.SegmentMetrics.fitness', 'ultralytics.utils.metrics.SegmentMetrics.keys', 'ultralytics.utils.metrics.SegmentMetrics.maps', 'ultralytics.utils.metrics.SegmentMetrics.mean_results', 'ultralytics.utils.metrics.SegmentMetrics.process', 'ultralytics.utils.metrics.SegmentMetrics.results_dict', 'ultralytics.utils.tal.RotatedTaskAlignedAssigner', 'ultralytics.utils.tal.RotatedTaskAlignedAssigner.iou_calculation', 'ultralytics.utils.tal.RotatedTaskAlignedAssigner.select_candidates_in_gts', 'ultralytics.utils.tal.TaskAlignedAssigner', 'ultralytics.utils.tal.TaskAlignedAssigner._forward', 'ultralytics.utils.tal.TaskAlignedAssigner.forward', 'ultralytics.utils.tal.TaskAlignedAssigner.get_box_metrics', 'ultralytics.utils.tal.TaskAlignedAssigner.get_pos_mask', 'ultralytics.utils.tal.TaskAlignedAssigner.get_targets', 'ultralytics.utils.tal.TaskAlignedAssigner.iou_calculation', 'ultralytics.utils.tal.TaskAlignedAssigner.select_candidates_in_gts', 'ultralytics.utils.tal.TaskAlignedAssigner.select_highest_overlaps', 'ultralytics.utils.tal.TaskAlignedAssigner.select_topk_candidates', 'ultralytics.utils.torch_utils.FXModel', 'ultralytics.utils.torch_utils.FXModel.forward', 'ultralytics.utils.torch_utils.ModelEMA', 'ultralytics.utils.torch_utils.ModelEMA.<lambda>2', 'ultralytics.utils.torch_utils.ModelEMA.update', 'ultralytics.utils.torch_utils.ModelEMA.update_attr', 'ultralytics.utils.torch_utils.fuse_conv_and_bn', 'ultralytics.utils.torch_utils.is_parallel.<operator>.conditional', 'ultralytics.utils.torch_utils.one_cycle', 'ultralytics.utils.torch_utils.select_device', 'ultralytics.utils.triton.TritonRemoteModel.create_execution_context', 'ultralytics.utils.triton.TritonRemoteModel.fuse.<returnValue>.create_execution_context', 'ultralytics/engine/model.Path', 'ultralytics/engine/model.callable', 'ultralytics/engine/model.defaultdict']\n['__builtin__.set', '_codecs.encode', 'builtins.bytearray', 'builtins.set', 'collections.Counter', 'collections.OrderedDict', 'torch.BFloat16Storage', 'torch.BoolStorage', 'torch.ByteStorage', 'torch.CharStorage', 'torch.ComplexDoubleStorage', 'torch.ComplexFloatStorage', 'torch.DoubleStorage', 'torch.FloatStorage', 'torch.HalfStorage', 'torch.IntStorage', 'torch.LongStorage', 'torch.QInt32Storage', 'torch.QInt8Storage', 'torch.QUInt2x4Storage', 'torch.QUInt4x2Storage', 'torch.QUInt8Storage', 'torch.ShortStorage', 'torch.Size', 'torch.Tensor', 'torch.TypedStorage', 'torch.UntypedStorage', 'torch._tensor._rebuild_from_type_v2', 'torch._utils._rebuild_device_tensor_from_cpu_tensor', 'torch._utils._rebuild_device_tensor_from_numpy', 'torch._utils._rebuild_meta_tensor_no_storage', 'torch._utils._rebuild_nested_tensor', 'torch._utils._rebuild_parameter', 'torch._utils._rebuild_parameter_with_state', 'torch._utils._rebuild_qtensor', 'torch._utils._rebuild_sparse_tensor', 'torch._utils._rebuild_tensor', 'torch._utils._rebuild_tensor_v2', 'torch._utils._rebuild_tensor_v3', 'torch._utils._rebuild_wrapper_subclass', 'torch.bits16', 'torch.bits1x8', 'torch.bits2x4', 'torch.bits4x2', 'torch.bits8', 'torch.complex32', 'torch.device', 'torch.float8_e4m3fn', 'torch.float8_e4m3fnuz', 'torch.float8_e5m2', 'torch.float8_e5m2fnuz', 'torch.nn.parameter.Parameter', 'torch.nn.serialization._get_layout', 'torch.per_channel_affine', 'torch.per_channel_affine_float_qparams', 'torch.per_channel_symmetric', 'torch.per_tensor_affine', 'torch.per_tensor_symmetric', 'torch.uint16', 'torch.uint32', 'torch.uint64']\nTotal stub object created: 0\n\nimage 1/1 /exp3/inputs/zidane.jpg: 288x512 (no detections), 55.8ms\nSpeed: 1.9ms preprocess, 55.8ms inference, 0.6ms postprocess per image at shape (1, 3, 288, 512)\n",
+ "planned": {
+  "adapter": "ultralytics",
+  "control_image": "exp3-ultralytics-control",
+  "enforcer_image": "exp3-ultralytics-enforcer",
+  "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+  "lockfile": "envs/exp3/ultralytics.lock",
+  "version_exception": null,
+  "versions": {
+   "torch": "2.5.0",
+   "ultralytics": "8.3.98"
+  }
+ },
+ "policy": "P2",
+ "policy_sha256": "ad1c3a9d270e824cbe1e25384657203ce0f902b7337afe5dc13873b18d0b918b",
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "P2",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

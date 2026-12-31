@@ -1,0 +1,153 @@
+{
+ "adapter": "flair",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmplktdrisz/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/MohammadKhosravi_Flair-Persian-NER-Finetuned-dace800f/pytorch_model.bin,target=/input/pytorch_model.bin,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --entrypoint python3 sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T10:49:59.506121373Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T10:49:52.085562797Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "flair": "0.14.0",
+    "torch": "2.5.0"
+   }
+  },
+  {
+   "detail": "('/tmp/t4e_w9ec', None, 655554)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/t4e_w9ec', -1)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmppx_rqwyz/tokenizer_config.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmppx_rqwyz/special_tokens_map.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmppx_rqwyz/tokenizer.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('tokenizer.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('special_tokens_map.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('tokenizer_config.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "event": "opened",
+   "phase": "open",
+   "seconds": 3.2143173109998315
+  },
+  {
+   "event": "inference_passed",
+   "phase": "inference"
+  },
+  {
+   "event": "end",
+   "phase": "inference"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "5d63c5eaf68c86c64053b7c7556f10ea7635cf506816738563bcff46f9928120",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 13,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/huggingface/hub/version.txt",
+    1
+   ]
+  ],
+  "files_written_count": 1,
+  "memory_kills": 0,
+  "memory_peak": 1693192192,
+  "output_bytes": 197,
+  "process_limit_hits": 0,
+  "seconds": 7.314,
+  "user": 10001
+ },
+ "key": "without-policy/flair-torch-2.5.0/MohammadKhosravi_Flair-Persian-NER-Finetuned-dace800f/attempt-1/file-1",
+ "library": "flair",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "2026-12-31 10:49:58,595 SequenceTagger predicts: Dictionary with 18 tags: O, B-LOC, I-LOC, B-ORG, I-ORG, B-DAT, I-DAT, B-PER, I-PER, B-MON, I-MON, B-PCT, I-PCT, B-TIM, I-TIM, \u062f\u0631, <START>, <STOP>\n",
+ "planned": {
+  "adapter": "flair",
+  "control_image": "exp3-flair-control",
+  "enforcer_image": "exp3-flair-enforcer",
+  "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+  "lockfile": "envs/exp3/flair.lock",
+  "version_exception": null,
+  "versions": {
+   "flair": "0.14.0",
+   "torch": "2.5.0"
+  }
+ },
+ "policy": null,
+ "policy_sha256": null,
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "none",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

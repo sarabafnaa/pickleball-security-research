@@ -1,0 +1,206 @@
+{
+ "adapter": "yolov5",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpns38go1q/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/lterriel_endp-yolov5x-35e-bs4-3773caee/best.pt,target=/input/best.pt,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --mount type=bind,source=/tmp/run/pilot/policies/exp3/yolov5_without_lterriel-d1c4eb6a/P2.json,target=/root/policies/policy.json,readonly --entrypoint python3 sha256:e8db99e29b334c5fe1185f1368e936221e4b8c828df9d199363aab5fe3f9f9e8 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T16:33:01.04709858Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T16:32:56.482821755Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/fcakyon/yolov5-pip@40a188792bca82b8285549edb2c318b9d73bcd47",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "torch": "2.5.0",
+    "yolov5": "7.0.14"
+   }
+  },
+  {
+   "event": "enforcer_created",
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_enter",
+   "matched": true,
+   "number": 1,
+   "phase": "open",
+   "source": "72f0eb39d5eef9df118810255374af3f3809f75db2a719927c4b13b6c2b95f59"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "numpy.core.multiarray._reconstruct",
+   "phase": "open"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "numpy.ndarray",
+   "phase": "open"
+  },
+  {
+   "detail": "__name__",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "numpy.core.multiarray._reconstruct",
+   "operation": "__getattr__",
+   "phase": "open"
+  },
+  {
+   "completed": false,
+   "event": "enforcer_exit",
+   "number": 1,
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_created",
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_enter",
+   "matched": true,
+   "number": 2,
+   "phase": "open",
+   "source": "72f0eb39d5eef9df118810255374af3f3809f75db2a719927c4b13b6c2b95f59"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "numpy.core.multiarray._reconstruct",
+   "phase": "open"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "numpy.ndarray",
+   "phase": "open"
+  },
+  {
+   "detail": "__name__",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "numpy.core.multiarray._reconstruct",
+   "operation": "__getattr__",
+   "phase": "open"
+  },
+  {
+   "completed": false,
+   "event": "enforcer_exit",
+   "number": 2,
+   "phase": "open"
+  },
+  {
+   "chain": [
+    {
+     "function": "__getattr__",
+     "link": "raised",
+     "message": "Tried to access __name__ attribute of numpy.core.multiarray._reconstruct",
+     "origin": "stand-in",
+     "possible_external_cause": false,
+     "type": "Exception"
+    },
+    {
+     "function": "__getattr__",
+     "link": "context",
+     "message": "Tried to access __name__ attribute of numpy.core.multiarray._reconstruct",
+     "origin": "stand-in",
+     "possible_external_cause": false,
+     "type": "Exception"
+    }
+   ],
+   "event": "error",
+   "phase": "open",
+   "trace": "Traceback (most recent call last):\n  File \"/opt/venv/lib/python3.11/site-packages/yolov5/helpers.py\", line 39, in load_model\n    model = DetectMultiBackend(\n            ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/yolov5/models/common.py\", line 351, in __init__\n    model = attempt_load(weights if isinstance(weights, list) else w, device=device, inplace=True, fuse=fuse)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/yolov5/models/experimental.py\", line 79, in attempt_load\n    ckpt = torch.load(attempt_download(w), map_location='cpu')  # load\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/utils/patches.py\", line 86, in torch_load\n    return _torch_load(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1360, in load\n    return _load(\n           ^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1848, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 1371, in load\n    dispatch[key[0]](self)\n  File \"/usr/lib/python3.11/pickle.py\", line 1867, in load_reduce\n    func_fullname = func.__module__ + \".\" + func.__name__\n                                            ^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 98, in __getattr__\n    raise Exception(\nException: Tried to access __name__ attribute of numpy.core.multiarray._reconstruct\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/exp3/exp3_worker.py\", line 270, in main\n    model = adapter.open_model(job[\"file\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/exp3/exp3_adapters.py\", line 48, in open_model\n    return self.library.load(path)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/yolov5/helpers.py\", line 60, in load_model\n    model = attempt_load(model_path, device=device, fuse=False)  # arbitrary model\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/yolov5/models/experimental.py\", line 79, in attempt_load\n    ckpt = torch.load(attempt_download(w), map_location='cpu')  # load\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/utils/patches.py\", line 86, in torch_load\n    return _torch_load(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1360, in load\n    return _load(\n           ^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1848, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 1371, in load\n    dispatch[key[0]](self)\n  File \"/usr/lib/python3.11/pickle.py\", line 1867, in load_reduce\n    func_fullname = func.__module__ + \".\" + func.__name__\n                                            ^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 98, in __getattr__\n    raise Exception(\nException: Tried to access __name__ attribute of numpy.core.multiarray._reconstruct\n"
+  },
+  {
+   "event": "observer",
+   "intact": true,
+   "phase": "open"
+  },
+  {
+   "event": "end",
+   "phase": "open"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "fb92cee19ae1c60cd65e2b6f24001eb2f1dc07ad14ae2c537265e266488411b5",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:e8db99e29b334c5fe1185f1368e936221e4b8c828df9d199363aab5fe3f9f9e8"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 17,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/matplotlib/fontlist-v390.json",
+    24399
+   ],
+   [
+    "/root/.config/Ultralytics/settings.json",
+    438
+   ],
+   [
+    "/root/.loader_used",
+    0
+   ]
+  ],
+  "files_written_count": 3,
+  "memory_kills": 0,
+  "memory_peak": 404733952,
+  "output_bytes": 86420,
+  "process_limit_hits": 0,
+  "seconds": 4.457,
+  "user": 10001
+ },
+ "key": "load/P2-acbbb742/lterriel_endp-yolov5x-35e-bs4-3773caee/attempt-1/file-1",
+ "library": "yolov5",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "tf.TFBN', 'yolov5.models.tf.TFConv', 'yolov5.models.tf.TFConv2d', 'yolov5.models.tf.TFProto', 'yolov5.models.tf.TFUpsample', 'yolov5.models.tf.TFUpsample.<lambda>1', 'yolov5.models.tf.parse_model.<returnValue>.<indexAccess>', 'yolov5.models.yolo.BaseModel', 'yolov5.models.yolo.BaseModel._apply', 'yolov5.models.yolo.BaseModel._forward_once', 'yolov5.models.yolo.BaseModel._profile_one_layer', 'yolov5.models.yolo.BaseModel.forward', 'yolov5.models.yolo.BaseModel.fuse', 'yolov5.models.yolo.BaseModel.info', 'yolov5.models.yolo.ClassificationModel', 'yolov5.models.yolo.ClassificationModel._from_detection_model', 'yolov5.models.yolo.ClassificationModel._from_yaml', 'yolov5.models.yolo.Detect', 'yolov5.models.yolo.Detect._make_grid', 'yolov5.models.yolo.Detect.forward', 'yolov5.models.yolo.DetectionModel', 'yolov5.models.yolo.DetectionModel._clip_augmented', 'yolov5.models.yolo.DetectionModel._descale_pred', 'yolov5.models.yolo.DetectionModel._forward_augment', 'yolov5.models.yolo.DetectionModel._initialize_biases', 'yolov5.models.yolo.DetectionModel.forward', 'yolov5.models.yolo.Segment', 'yolov5.models.yolo.Segment.forward', 'yolov5.models.yolo.SegmentationModel', 'yolov5.models.yolo.parse_model.<returnValue>.<indexAccess>', 'yolov5.models.yolo.parse_model.<returnValue>.<indexAccess>.model', 'yolov5.utils.activations.AconC', 'yolov5.utils.activations.AconC.forward', 'yolov5.utils.activations.FReLU', 'yolov5.utils.activations.FReLU.forward', 'yolov5.utils.activations.Hardswish', 'yolov5.utils.activations.Hardswish.forward', 'yolov5.utils.activations.MemoryEfficientMish', 'yolov5.utils.activations.MemoryEfficientMish.forward', 'yolov5.utils.activations.MetaAconC', 'yolov5.utils.activations.MetaAconC.forward', 'yolov5.utils.activations.Mish', 'yolov5.utils.activations.Mish.forward', 'yolov5.utils.activations.SiLU', 'yolov5.utils.activations.SiLU.forward', 'yolov5.utils.loss.BCEBlurWithLogitsLoss', 'yolov5.utils.loss.BCEBlurWithLogitsLoss.forward', 'yolov5.utils.loss.FocalLoss', 'yolov5.utils.loss.FocalLoss.forward', 'yolov5.utils.loss.QFocalLoss', 'yolov5.utils.loss.QFocalLoss.forward', 'yolov5.utils.torch_utils.fuse_conv_and_bn', 'yolov5.utils.triton.TritonRemoteModel.create_execution_context', 'yolov5.utils.triton.TritonRemoteModel.runtime.startswith']\n['__builtin__.set', '_codecs.encode', 'builtins.bytearray', 'builtins.set', 'collections.Counter', 'collections.OrderedDict', 'torch.BFloat16Storage', 'torch.BoolStorage', 'torch.ByteStorage', 'torch.CharStorage', 'torch.ComplexDoubleStorage', 'torch.ComplexFloatStorage', 'torch.DoubleStorage', 'torch.FloatStorage', 'torch.HalfStorage', 'torch.IntStorage', 'torch.LongStorage', 'torch.QInt32Storage', 'torch.QInt8Storage', 'torch.QUInt2x4Storage', 'torch.QUInt4x2Storage', 'torch.QUInt8Storage', 'torch.ShortStorage', 'torch.Size', 'torch.Tensor', 'torch.TypedStorage', 'torch.UntypedStorage', 'torch._tensor._rebuild_from_type_v2', 'torch._utils._rebuild_device_tensor_from_cpu_tensor', 'torch._utils._rebuild_device_tensor_from_numpy', 'torch._utils._rebuild_meta_tensor_no_storage', 'torch._utils._rebuild_nested_tensor', 'torch._utils._rebuild_parameter', 'torch._utils._rebuild_parameter_with_state', 'torch._utils._rebuild_qtensor', 'torch._utils._rebuild_sparse_tensor', 'torch._utils._rebuild_tensor', 'torch._utils._rebuild_tensor_v2', 'torch._utils._rebuild_tensor_v3', 'torch._utils._rebuild_wrapper_subclass', 'torch.bits16', 'torch.bits1x8', 'torch.bits2x4', 'torch.bits4x2', 'torch.bits8', 'torch.complex32', 'torch.device', 'torch.float8_e4m3fn', 'torch.float8_e4m3fnuz', 'torch.float8_e5m2', 'torch.float8_e5m2fnuz', 'torch.nn.parameter.Parameter', 'torch.nn.serialization._get_layout', 'torch.per_channel_affine', 'torch.per_channel_affine_float_qparams', 'torch.per_channel_symmetric', 'torch.per_tensor_affine', 'torch.per_tensor_symmetric', 'torch.uint16', 'torch.uint32', 'torch.uint64']\nCreating fake callable for numpy.core.multiarray._reconstruct\nCreating fake callable for numpy.ndarray\n",
+ "planned": {
+  "adapter": "yolov5",
+  "control_image": "exp3-yolov5-control",
+  "enforcer_image": "exp3-yolov5-enforcer",
+  "library_commit": "https://github.com/fcakyon/yolov5-pip@40a188792bca82b8285549edb2c318b9d73bcd47",
+  "lockfile": "envs/exp3/yolov5.lock",
+  "version_exception": null,
+  "versions": {
+   "torch": "2.5.0",
+   "yolov5": "7.0.14"
+  }
+ },
+ "policy": "P2",
+ "policy_sha256": "fcfede41830249be660fb65606c8be93a0c4b08d0d21f4305277a2256263017e",
+ "printed_stand_ins": 4,
+ "removed": true,
+ "row": "P2",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

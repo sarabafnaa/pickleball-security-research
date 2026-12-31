@@ -1,0 +1,111 @@
+{
+ "adapter": "flair",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmp2blzo02p/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/tadejmagajna_flair-sl-pos-e8d5489b/pytorch_model.bin,target=/input/pytorch_model.bin,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --entrypoint python3 sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T10:48:44.272103475Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T10:48:38.273331417Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "flair": "0.14.0",
+    "torch": "2.5.0"
+   }
+  },
+  {
+   "chain": [
+    {
+     "function": "find_class",
+     "link": "raised",
+     "message": "No module named 'gensim'",
+     "origin": "other",
+     "possible_external_cause": false,
+     "type": "ModuleNotFoundError"
+    }
+   ],
+   "event": "error",
+   "phase": "open",
+   "trace": "Traceback (most recent call last):\n  File \"/exp3/exp3_worker.py\", line 270, in main\n    model = adapter.open_model(job[\"file\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/exp3/exp3_adapters.py\", line 22, in open_model\n    return self.tagger.load(path)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/models/sequence_tagger_model.py\", line 925, in load\n    return cast(\"SequenceTagger\", super().load(model_path=model_path))\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/nn/model.py\", line 570, in load\n    return cast(\"Classifier\", super().load(model_path=model_path))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/nn/model.py\", line 191, in load\n    state = load_torch_state(model_file)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/file_utils.py\", line 384, in load_torch_state\n    return torch.load(f, map_location=\"cpu\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1360, in load\n    return _load(\n           ^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1848, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1837, in find_class\n    return super().find_class(mod_name, name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'gensim'\n"
+  },
+  {
+   "event": "end",
+   "phase": "open"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "b4e593581c7c2521aef501153b8084a83081d6d269d7fa26e5a8539374359b3b",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 4,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/huggingface/hub/version.txt",
+    1
+   ]
+  ],
+  "files_written_count": 1,
+  "memory_kills": 0,
+  "memory_peak": 1354960896,
+  "output_bytes": 0,
+  "process_limit_hits": 0,
+  "seconds": 5.881,
+  "user": 10001
+ },
+ "key": "without-policy/flair-torch-2.5.0/tadejmagajna_flair-sl-pos-e8d5489b/attempt-1/file-1",
+ "library": "flair",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "",
+ "planned": {
+  "adapter": "flair",
+  "control_image": "exp3-flair-control",
+  "enforcer_image": "exp3-flair-enforcer",
+  "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+  "lockfile": "envs/exp3/flair.lock",
+  "version_exception": null,
+  "versions": {
+   "flair": "0.14.0",
+   "torch": "2.5.0"
+  }
+ },
+ "policy": null,
+ "policy_sha256": null,
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "none",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

@@ -1,0 +1,163 @@
+{
+ "adapter": "ultralytics",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpzqkmp5lv/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/weights/Exp3_2p5D_Loose/fold1/best.pt,target=/input/best.pt,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --mount type=bind,source=/tmp/run/pilot/policies/exp3/ultralytics_without_lien-feng-78260477/P5.json,target=/root/policies/policy.json,readonly --entrypoint python3 sha256:7c18b58d2ee03b72b86fffc08de6dbb1ddca08c7b8524735ac2ad33a6120c986 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T16:13:12.801467892Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T16:13:09.368588504Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "torch": "2.5.0",
+    "ultralytics": "8.3.98"
+   }
+  },
+  {
+   "event": "enforcer_created",
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_enter",
+   "matched": true,
+   "number": 1,
+   "phase": "open",
+   "source": "4cb97cbcf37334bcc8b93fc055ed16f3414c6123ed2e92bfcf0cc0559e719b7b"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "torch.nn.modules.upsampling.Upsample",
+   "phase": "open"
+  },
+  {
+   "detail": "",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "torch.nn.modules.upsampling.Upsample",
+   "operation": "__new__",
+   "phase": "open"
+  },
+  {
+   "detail": "__setstate__",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "torch.nn.modules.upsampling.Upsample",
+   "operation": "__getattr__",
+   "phase": "open"
+  },
+  {
+   "completed": false,
+   "event": "enforcer_exit",
+   "number": 1,
+   "phase": "open"
+  },
+  {
+   "chain": [
+    {
+     "function": "__getattr__",
+     "link": "raised",
+     "message": "Tried to access __setstate__ attribute of torch.nn.modules.upsampling.Upsample",
+     "origin": "stand-in",
+     "possible_external_cause": false,
+     "type": "Exception"
+    }
+   ],
+   "event": "error",
+   "phase": "open",
+   "trace": "Traceback (most recent call last):\n  File \"/exp3/exp3_worker.py\", line 270, in main\n    model = adapter.open_model(job[\"file\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/exp3/exp3_adapters.py\", line 60, in open_model\n    return self.library.YOLO(path)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/models/yolo/model.py\", line 23, in __init__\n    super().__init__(model=model, task=task, verbose=verbose)\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/engine/model.py\", line 148, in __init__\n    self._load(model, task=task)\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/engine/model.py\", line 290, in _load\n    self.model, self.ckpt = attempt_load_one_weight(weights)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/nn/tasks.py\", line 1039, in attempt_load_one_weight\n    ckpt, weight = torch_safe_load(weight)  # load ckpt\n                   ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/nn/tasks.py\", line 944, in torch_safe_load\n    ckpt = torch.load(file, map_location=\"cpu\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/utils/patches.py\", line 86, in torch_load\n    return _torch_load(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1360, in load\n    return _load(\n           ^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1848, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 1371, in load\n    dispatch[key[0]](self)\n  File \"/usr/lib/python3.11/pickle.py\", line 2012, in load_build\n    setstate = getattr(inst, \"__setstate__\", None)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 98, in __getattr__\n    raise Exception(\nException: Tried to access __setstate__ attribute of torch.nn.modules.upsampling.Upsample\n"
+  },
+  {
+   "event": "observer",
+   "intact": true,
+   "phase": "open"
+  },
+  {
+   "event": "end",
+   "phase": "open"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "a2a17c132efc5d83f8416d4d20888382029ed58e4bbe75b8d2778630e8ba41a6",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:7c18b58d2ee03b72b86fffc08de6dbb1ddca08c7b8524735ac2ad33a6120c986"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 11,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/matplotlib/fontlist-v390.json",
+    24399
+   ],
+   [
+    "/root/.config/Ultralytics/settings.json",
+    438
+   ],
+   [
+    "/root/.loader_used",
+    0
+   ]
+  ],
+  "files_written_count": 3,
+  "memory_kills": 0,
+  "memory_peak": 305975296,
+  "output_bytes": 62730,
+  "process_limit_hits": 0,
+  "seconds": 3.304,
+  "user": 10001
+ },
+ "key": "load/P5-1c5e95f6/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/attempt-1/file-22",
+ "library": "ultralytics",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "tils.torch_utils.ModelEMA.<lambda>2', 'ultralytics.utils.torch_utils.ModelEMA.update', 'ultralytics.utils.torch_utils.ModelEMA.update_attr', 'ultralytics.utils.torch_utils.fuse_conv_and_bn', 'ultralytics.utils.torch_utils.is_parallel.<operator>.conditional', 'ultralytics.utils.torch_utils.one_cycle', 'ultralytics.utils.torch_utils.select_device', 'ultralytics.utils.triton.TritonRemoteModel.create_execution_context', 'ultralytics.utils.triton.TritonRemoteModel.fuse.<returnValue>.create_execution_context', 'ultralytics/engine/model.Path', 'ultralytics/engine/model.callable', 'ultralytics/engine/model.defaultdict']\n['__builtin__.bytearray', '__builtin__.complex', '__builtin__.set', '_codecs.encode', 'builtins.bytearray', 'builtins.complex', 'builtins.set', 'collections.Counter', 'collections.OrderedDict', 'torch.BFloat16Storage', 'torch.BFloat16Tensor', 'torch.BoolStorage', 'torch.BoolTensor', 'torch.ByteStorage', 'torch.ByteTensor', 'torch.CharStorage', 'torch.CharTensor', 'torch.ComplexDoubleStorage', 'torch.ComplexFloatStorage', 'torch.DoubleStorage', 'torch.DoubleTensor', 'torch.FloatStorage', 'torch.FloatTensor', 'torch.HalfStorage', 'torch.HalfTensor', 'torch.IntStorage', 'torch.IntTensor', 'torch.LongStorage', 'torch.LongTensor', 'torch.QInt32Storage', 'torch.QInt8Storage', 'torch.QUInt2x4Storage', 'torch.QUInt4x2Storage', 'torch.QUInt8Storage', 'torch.ShortStorage', 'torch.ShortTensor', 'torch.Size', 'torch.Tensor', 'torch._tensor._rebuild_from_type_v2', 'torch._utils._rebuild_device_tensor_from_cpu_tensor', 'torch._utils._rebuild_device_tensor_from_numpy', 'torch._utils._rebuild_meta_tensor_no_storage', 'torch._utils._rebuild_nested_tensor', 'torch._utils._rebuild_parameter', 'torch._utils._rebuild_parameter_with_state', 'torch._utils._rebuild_qtensor', 'torch._utils._rebuild_sparse_tensor', 'torch._utils._rebuild_tensor', 'torch._utils._rebuild_tensor_v2', 'torch._utils._rebuild_tensor_v3', 'torch._utils._rebuild_wrapper_subclass', 'torch.bfloat16', 'torch.bits16', 'torch.bits1x8', 'torch.bits2x4', 'torch.bits4x2', 'torch.bits8', 'torch.bool', 'torch.complex128', 'torch.complex32', 'torch.complex64', 'torch.cuda.BFloat16Storage', 'torch.cuda.BFloat16Tensor', 'torch.cuda.BoolStorage', 'torch.cuda.BoolTensor', 'torch.cuda.ByteStorage', 'torch.cuda.ByteTensor', 'torch.cuda.CharStorage', 'torch.cuda.CharTensor', 'torch.cuda.ComplexDoubleStorage', 'torch.cuda.ComplexFloatStorage', 'torch.cuda.DoubleStorage', 'torch.cuda.DoubleTensor', 'torch.cuda.FloatStorage', 'torch.cuda.FloatTensor', 'torch.cuda.HalfStorage', 'torch.cuda.HalfTensor', 'torch.cuda.IntStorage', 'torch.cuda.IntTensor', 'torch.cuda.LongStorage', 'torch.cuda.LongTensor', 'torch.cuda.ShortStorage', 'torch.cuda.ShortTensor', 'torch.cuda.sparse.BFloat16Tensor', 'torch.cuda.sparse.ByteTensor', 'torch.cuda.sparse.CharTensor', 'torch.cuda.sparse.DoubleTensor', 'torch.cuda.sparse.FloatTensor', 'torch.cuda.sparse.HalfTensor', 'torch.cuda.sparse.IntTensor', 'torch.cuda.sparse.LongTensor', 'torch.cuda.sparse.ShortTensor', 'torch.device', 'torch.float16', 'torch.float32', 'torch.float64', 'torch.float8_e4m3fn', 'torch.float8_e4m3fnuz', 'torch.float8_e5m2', 'torch.float8_e5m2fnuz', 'torch.int16', 'torch.int32', 'torch.int64', 'torch.int8', 'torch.nn.parameter.Parameter', 'torch.per_channel_affine', 'torch.per_channel_affine_float_qparams', 'torch.per_channel_symmetric', 'torch.per_tensor_affine', 'torch.per_tensor_symmetric', 'torch.qint32', 'torch.qint8', 'torch.quint2x4', 'torch.quint4x2', 'torch.quint8', 'torch.serialization._get_layout', 'torch.sparse.BFloat16Tensor', 'torch.sparse.ByteTensor', 'torch.sparse.CharTensor', 'torch.sparse.DoubleTensor', 'torch.sparse.FloatTensor', 'torch.sparse.HalfTensor', 'torch.sparse.IntTensor', 'torch.sparse.LongTensor', 'torch.sparse.ShortTensor', 'torch.storage.TypedStorage', 'torch.storage.UntypedStorage', 'torch.uint16', 'torch.uint32', 'torch.uint64', 'torch.uint8']\nCreating fake callable for torch.nn.modules.upsampling.Upsample\n",
+ "planned": {
+  "adapter": "ultralytics",
+  "control_image": "exp3-ultralytics-control",
+  "enforcer_image": "exp3-ultralytics-enforcer",
+  "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+  "lockfile": "envs/exp3/ultralytics.lock",
+  "version_exception": null,
+  "versions": {
+   "torch": "2.5.0",
+   "ultralytics": "8.3.98"
+  }
+ },
+ "policy": "P5",
+ "policy_sha256": "93df1f0265efc1a325668e11a15a1c48e254f1a4894ef96478c809340e6583cd",
+ "printed_stand_ins": 1,
+ "removed": true,
+ "row": "P5",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

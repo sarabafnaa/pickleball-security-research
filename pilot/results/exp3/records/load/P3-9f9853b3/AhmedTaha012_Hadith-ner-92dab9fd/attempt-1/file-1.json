@@ -1,0 +1,159 @@
+{
+ "adapter": "flair",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpqezcecen/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/AhmedTaha012_Hadith-ner-92dab9fd/pytorch_model.bin,target=/input/pytorch_model.bin,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --mount type=bind,source=/tmp/run/pilot/policies/exp3/flair_without_ahmedtaha012-6dc449a6/P3.json,target=/root/policies/policy.json,readonly --entrypoint python3 sha256:08acd4322e9dbece86cc087f3855d0d98a8125c536c6104139bf3b85a18355e6 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T15:08:05.094690625Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T15:08:00.144499935Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "flair": "0.14.0",
+    "torch": "2.5.0"
+   }
+  },
+  {
+   "event": "enforcer_created",
+   "phase": "open"
+  },
+  {
+   "event": "enforcer_enter",
+   "matched": true,
+   "number": 1,
+   "phase": "open",
+   "source": "a458ca3447037056fd8a575b583590ad9061645c3e88326822fe502076481e5c"
+  },
+  {
+   "during_load": true,
+   "event": "stand_in_created",
+   "name": "_io.BytesIO",
+   "phase": "open"
+  },
+  {
+   "detail": "",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "_io.BytesIO",
+   "operation": "__new__",
+   "phase": "open"
+  },
+  {
+   "detail": "__setstate__",
+   "during_load": true,
+   "event": "stand_in_invoked",
+   "name": "_io.BytesIO",
+   "operation": "__getattr__",
+   "phase": "open"
+  },
+  {
+   "completed": false,
+   "event": "enforcer_exit",
+   "number": 1,
+   "phase": "open"
+  },
+  {
+   "chain": [
+    {
+     "function": "__getattr__",
+     "link": "raised",
+     "message": "Tried to access __setstate__ attribute of _io.BytesIO",
+     "origin": "stand-in",
+     "possible_external_cause": false,
+     "type": "Exception"
+    }
+   ],
+   "event": "error",
+   "phase": "open",
+   "trace": "Traceback (most recent call last):\n  File \"/exp3/exp3_worker.py\", line 270, in main\n    model = adapter.open_model(job[\"file\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/exp3/exp3_adapters.py\", line 22, in open_model\n    return self.tagger.load(path)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/models/sequence_tagger_model.py\", line 925, in load\n    return cast(\"SequenceTagger\", super().load(model_path=model_path))\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/nn/model.py\", line 570, in load\n    return cast(\"Classifier\", super().load(model_path=model_path))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/nn/model.py\", line 191, in load\n    state = load_torch_state(model_file)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/flair/file_utils.py\", line 384, in load_torch_state\n    return torch.load(f, map_location=\"cpu\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1360, in load\n    return _load(\n           ^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1848, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 1371, in load\n    dispatch[key[0]](self)\n  File \"/usr/lib/python3.11/pickle.py\", line 2012, in load_build\n    setstate = getattr(inst, \"__setstate__\", None)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/pickle.py\", line 98, in __getattr__\n    raise Exception(\nException: Tried to access __setstate__ attribute of _io.BytesIO\n"
+  },
+  {
+   "event": "observer",
+   "intact": true,
+   "phase": "open"
+  },
+  {
+   "event": "end",
+   "phase": "open"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "6b3108fdb4ae48fa0bb47aedbb4692140f83291f3211b55e9379361425b1ea74",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:08acd4322e9dbece86cc087f3855d0d98a8125c536c6104139bf3b85a18355e6"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 11,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/huggingface/hub/version.txt",
+    1
+   ],
+   [
+    "/root/.loader_used",
+    0
+   ]
+  ],
+  "files_written_count": 2,
+  "memory_kills": 0,
+  "memory_peak": 1931063296,
+  "output_bytes": 34885,
+  "process_limit_hits": 0,
+  "seconds": 4.851,
+  "user": 10001
+ },
+ "key": "load/P3-9f9853b3/AhmedTaha012_Hadith-ner-92dab9fd/attempt-1/file-1",
+ "library": "flair",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "torch.nn.modules.pooling.MaxUnpool3d', 'torch.nn.modules.pooling._AdaptiveAvgPoolNd', 'torch.nn.modules.pooling._AdaptiveMaxPoolNd', 'torch.nn.modules.pooling._AvgPoolNd', 'torch.nn.modules.pooling._LPPoolNd', 'torch.nn.modules.pooling._MaxPoolNd', 'torch.nn.modules.pooling._MaxUnpoolNd', 'torch.nn.modules.rnn.GRU', 'torch.nn.modules.rnn.GRUCell', 'torch.nn.modules.rnn.LSTM', 'torch.nn.modules.rnn.LSTMCell', 'torch.nn.modules.rnn.RNN', 'torch.nn.modules.rnn.RNNBase', 'torch.nn.modules.rnn.RNNCell', 'torch.nn.modules.rnn.RNNCellBase', 'torch.nn.modules.sparse.Embedding', 'torch.nn.modules.sparse.EmbeddingBag', 'torch.nn.modules.transformer.Transformer', 'torch.nn.modules.transformer.TransformerDecoder', 'torch.nn.modules.transformer.TransformerDecoderLayer', 'torch.nn.modules.transformer.TransformerEncoder', 'torch.nn.modules.transformer.TransformerEncoderLayer', 'torch.nn.modules.upsampling.Upsample', 'torch.nn.modules.upsampling.UpsamplingBilinear2d', 'torch.nn.modules.upsampling.UpsamplingNearest2d', 'torch.nn.parameter.Parameter', 'torch.nn.parameter.UninitializedBuffer', 'torch.nn.parameter.UninitializedParameter', 'torch.per_channel_affine', 'torch.per_channel_affine_float_qparams', 'torch.per_channel_symmetric', 'torch.per_tensor_affine', 'torch.per_tensor_symmetric', 'torch.uint16', 'torch.uint32', 'torch.uint64', 'transformers.AutoFeatureExtractor.from_pretrained', 'transformers.AutoTokenizer.from_pretrained', 'transformers.PreTrainedTokenizer', 'transformers.T5EncoderModel', 'types.ModuleType.<indexAccess>', 'types.ModuleType.<indexAccess>.load', 'types.ModuleType.<indexAccess>.load.<returnValue>.key_to_index', 'typing.Dict', 'typing.Dict.<indexAccess>', 'typing.Dict.<indexAccess>.load_embedding', 'typing.Dict.pop.<returnValue>.key_to_index', 'typing.List', 'typing.List.<indexAccess>', 'typing.List.<indexAccess>.load', 'typing.List.<indexAccess>.load.<returnValue>.key_to_index', 'typing.List.<indexAccess>.load_word2vec_format.<returnValue>.key_to_index', 'typing.List.__iter__.<returnValue>.__next__', 'typing.Literal', 'typing.Optional', 'typing.Optional.BPEmb', 'typing.Type', 'typing.TypeVar', 'typing.Union', 'typing.Union.<indexAccess>', 'typing.Union.<indexAccess>.load', 'typing.Union.<indexAccess>.load.<returnValue>.key_to_index', 'typing.Union.<indexAccess>.load_word2vec_format.<returnValue>.key_to_index']\n['__builtin__.set', '_codecs.encode', 'builtins.bytearray', 'builtins.set', 'collections.Counter', 'collections.OrderedDict', 'collections.defaultdict', 'torch.BFloat16Storage', 'torch.BoolStorage', 'torch.ByteStorage', 'torch.CharStorage', 'torch.ComplexDoubleStorage', 'torch.ComplexFloatStorage', 'torch.DoubleStorage', 'torch.FloatStorage', 'torch.HalfStorage', 'torch.IntStorage', 'torch.LongStorage', 'torch.QInt32Storage', 'torch.QInt8Storage', 'torch.QUInt2x4Storage', 'torch.QUInt4x2Storage', 'torch.QUInt8Storage', 'torch.ShortStorage', 'torch.Size', 'torch.Tensor', 'torch.TypedStorage', 'torch.UntypedStorage', 'torch._tensor._rebuild_from_type_v2', 'torch._utils._rebuild_device_tensor_from_cpu_tensor', 'torch._utils._rebuild_device_tensor_from_numpy', 'torch._utils._rebuild_meta_tensor_no_storage', 'torch._utils._rebuild_nested_tensor', 'torch._utils._rebuild_parameter', 'torch._utils._rebuild_parameter_with_state', 'torch._utils._rebuild_qtensor', 'torch._utils._rebuild_sparse_tensor', 'torch._utils._rebuild_tensor', 'torch._utils._rebuild_tensor_v2', 'torch._utils._rebuild_tensor_v3', 'torch._utils._rebuild_wrapper_subclass', 'torch.bits16', 'torch.bits1x8', 'torch.bits2x4', 'torch.bits4x2', 'torch.bits8', 'torch.complex32', 'torch.device', 'torch.float8_e4m3fn', 'torch.float8_e4m3fnuz', 'torch.float8_e5m2', 'torch.float8_e5m2fnuz', 'torch.nn.parameter.Parameter', 'torch.per_channel_affine', 'torch.per_channel_affine_float_qparams', 'torch.per_channel_symmetric', 'torch.per_tensor_affine', 'torch.per_tensor_symmetric', 'torch.uint16', 'torch.uint32', 'torch.uint64']\nCreating fake callable for _io.BytesIO\n",
+ "planned": {
+  "adapter": "flair",
+  "control_image": "exp3-flair-control",
+  "enforcer_image": "exp3-flair-enforcer",
+  "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+  "lockfile": "envs/exp3/flair.lock",
+  "version_exception": null,
+  "versions": {
+   "flair": "0.14.0",
+   "torch": "2.5.0"
+  }
+ },
+ "policy": "P3",
+ "policy_sha256": "b3959dee81f4fbff24c2288e325fabc46bcc98a65377b0952611079a5e77b7b6",
+ "printed_stand_ins": 1,
+ "removed": true,
+ "row": "P3",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

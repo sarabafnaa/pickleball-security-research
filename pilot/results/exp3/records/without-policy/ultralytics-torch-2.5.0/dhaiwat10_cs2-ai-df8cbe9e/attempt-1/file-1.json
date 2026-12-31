@@ -1,0 +1,115 @@
+{
+ "adapter": "ultralytics",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpxa3ay581/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/dhaiwat10_cs2-ai-df8cbe9e/aim_policy_v2_best.pt,target=/input/aim_policy_v2_best.pt,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --entrypoint python3 sha256:bdb390c0bfb11e1a434c257eeb1049674612bfdcdd9595c46caf8e2b175038a8 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T10:19:12.238292706Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T10:19:10.060972878Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "torch": "2.5.0",
+    "ultralytics": "8.3.98"
+   }
+  },
+  {
+   "chain": [
+    {
+     "function": "attempt_load_one_weight",
+     "link": "raised",
+     "message": "'model'",
+     "origin": "other",
+     "possible_external_cause": false,
+     "type": "KeyError"
+    }
+   ],
+   "event": "error",
+   "phase": "open",
+   "trace": "Traceback (most recent call last):\n  File \"/exp3/exp3_worker.py\", line 270, in main\n    model = adapter.open_model(job[\"file\"])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/exp3/exp3_adapters.py\", line 60, in open_model\n    return self.library.YOLO(path)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/models/yolo/model.py\", line 23, in __init__\n    super().__init__(model=model, task=task, verbose=verbose)\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/engine/model.py\", line 148, in __init__\n    self._load(model, task=task)\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/engine/model.py\", line 290, in _load\n    self.model, self.ckpt = attempt_load_one_weight(weights)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/venv/lib/python3.11/site-packages/ultralytics/nn/tasks.py\", line 1041, in attempt_load_one_weight\n    model = (ckpt.get(\"ema\") or ckpt[\"model\"]).to(device).float()  # FP32 model\n                                ~~~~^^^^^^^^^\nKeyError: 'model'\n"
+  },
+  {
+   "event": "end",
+   "phase": "open"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "ed0cd5f261984342a6994473f704d8f48c096b9ebf0804690e6b1dea8191fc44",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:bdb390c0bfb11e1a434c257eeb1049674612bfdcdd9595c46caf8e2b175038a8"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 4,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/matplotlib/fontlist-v390.json",
+    24399
+   ],
+   [
+    "/root/.config/Ultralytics/settings.json",
+    438
+   ]
+  ],
+  "files_written_count": 2,
+  "memory_kills": 0,
+  "memory_peak": 308289536,
+  "output_bytes": 313,
+  "process_limit_hits": 0,
+  "seconds": 2.074,
+  "user": 10001
+ },
+ "key": "without-policy/ultralytics-torch-2.5.0/dhaiwat10_cs2-ai-df8cbe9e/attempt-1/file-1",
+ "library": "ultralytics",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "Creating new Ultralytics Settings v0.0.6 file \u2705 \nView Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\nUpdate Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.\n",
+ "planned": {
+  "adapter": "ultralytics",
+  "control_image": "exp3-ultralytics-control",
+  "enforcer_image": "exp3-ultralytics-enforcer",
+  "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+  "lockfile": "envs/exp3/ultralytics.lock",
+  "version_exception": null,
+  "versions": {
+   "torch": "2.5.0",
+   "ultralytics": "8.3.98"
+  }
+ },
+ "policy": null,
+ "policy_sha256": null,
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "none",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

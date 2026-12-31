@@ -1,0 +1,165 @@
+{
+ "adapter": "flair",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmp2j2_e5_z/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/pprokopidis_elNER18-bert-base-greek-uncased-v1-bs8-e150-lr5e-06-611407cc/pytorch_model.bin,target=/input/pytorch_model.bin,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --entrypoint python3 sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T10:47:41.769147097Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T10:47:36.962391982Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "flair": "0.14.0",
+    "torch": "2.5.0"
+   }
+  },
+  {
+   "detail": "('/tmp/y9irjbu2', None, 655554)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/y9irjbu2', -1)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmpxe3wp3en/tokenizer_config.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmpxe3wp3en/special_tokens_map.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmpxe3wp3en/added_tokens.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('/tmp/tmpxe3wp3en/tokenizer.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "open"
+  },
+  {
+   "detail": "('tokenizer.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('added_tokens.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('special_tokens_map.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "detail": "('tokenizer_config.json', 3)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "open"
+  },
+  {
+   "event": "opened",
+   "phase": "open",
+   "seconds": 1.399858389000201
+  },
+  {
+   "event": "inference_passed",
+   "phase": "inference"
+  },
+  {
+   "event": "end",
+   "phase": "inference"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "9a73493239521a088a9b502961b5e7b14ac568904f34f287c72dd0513c88aa48",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:9066fd117f29e9599dac79e7752dd0288a76b6c969e3ef7cf838c09c8111f94d"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 15,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/huggingface/hub/version.txt",
+    1
+   ]
+  ],
+  "files_written_count": 1,
+  "memory_kills": 0,
+  "memory_peak": 1277575168,
+  "output_bytes": 515,
+  "process_limit_hits": 0,
+  "seconds": 4.682,
+  "user": 10001
+ },
+ "key": "without-policy/flair-torch-2.5.0/pprokopidis_elNER18-bert-base-greek-uncased-v1-bs8-e150-lr5e-06-611407cc/attempt-1/file-1",
+ "library": "flair",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "2026-12-31 10:47:40,942 SequenceTagger predicts: Dictionary with 73 tags: O, S-ORG, B-ORG, E-ORG, I-ORG, S-PERSON, B-PERSON, E-PERSON, I-PERSON, S-CARDINAL, B-CARDINAL, E-CARDINAL, I-CARDINAL, S-GPE, B-GPE, E-GPE, I-GPE, S-DATE, B-DATE, E-DATE, I-DATE, S-ORDINAL, B-ORDINAL, E-ORDINAL, I-ORDINAL, S-PERCENT, B-PERCENT, E-PERCENT, I-PERCENT, S-LOC, B-LOC, E-LOC, I-LOC, S-NORP, B-NORP, E-NORP, I-NORP, S-MONEY, B-MONEY, E-MONEY, I-MONEY, S-TIME, B-TIME, E-TIME, I-TIME, S-EVENT, B-EVENT, E-EVENT, I-EVENT, S-PRODUCT\n",
+ "planned": {
+  "adapter": "flair",
+  "control_image": "exp3-flair-control",
+  "enforcer_image": "exp3-flair-enforcer",
+  "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109",
+  "lockfile": "envs/exp3/flair.lock",
+  "version_exception": null,
+  "versions": {
+   "flair": "0.14.0",
+   "torch": "2.5.0"
+  }
+ },
+ "policy": null,
+ "policy_sha256": null,
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "none",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}

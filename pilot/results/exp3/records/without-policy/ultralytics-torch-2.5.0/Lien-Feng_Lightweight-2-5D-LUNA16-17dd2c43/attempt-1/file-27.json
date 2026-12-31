@@ -1,0 +1,173 @@
+{
+ "adapter": "ultralytics",
+ "command": "docker create --pull never --network none --ipc private --user 10001:10001 --cap-drop ALL --security-opt no-new-privileges --read-only --pids-limit 256 --memory 14g --memory-swap 14g --cpus 2 --ulimit core=0 --shm-size 1g --log-driver none --label pickleball-exp3=load --workdir /tmp --env HOME=/root --env TMPDIR=/tmp --env PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,nosuid,nodev,noexec,mode=1777,size=1g --tmpfs /root:rw,nosuid,nodev,noexec,mode=1777,size=1g --mount type=bind,source=/tmp/run/pilot/exp3_inside.py,target=/exp3/exp3_inside.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_worker.py,target=/exp3/exp3_worker.py,readonly --mount type=bind,source=/tmp/run/pilot/exp3_adapters.py,target=/exp3/exp3_adapters.py,readonly --mount type=bind,source=/tmp/tmpj24f9sei/job.json,target=/job/job.json,readonly --mount type=bind,source=/tmp/models/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/weights/Exp3_2p5D_Loose/fold6/best.pt,target=/input/best.pt,readonly --mount type=bind,source=/opt/exp3-inputs,target=/exp3/inputs,readonly --entrypoint python3 sha256:bdb390c0bfb11e1a434c257eeb1049674612bfdcdd9595c46caf8e2b175038a8 -I -B /exp3/exp3_inside.py /job/job.json",
+ "container": {
+  "Error": "",
+  "ExitCode": 0,
+  "FinishedAt": "2026-12-31T10:37:50.461876996Z",
+  "OOMKilled": false,
+  "StartedAt": "2026-12-31T10:37:46.091392534Z",
+  "Status": "exited"
+ },
+ "events": [
+  {
+   "event": "start",
+   "phase": "setup",
+   "processor": "x86_64",
+   "python": "3.11.2",
+   "system": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.36"
+  },
+  {
+   "event": "ready",
+   "expected": "zip",
+   "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+   "phase": "setup",
+   "streams": 1,
+   "versions": {
+    "torch": "2.5.0",
+    "ultralytics": "8.3.98"
+   }
+  },
+  {
+   "event": "opened",
+   "phase": "open",
+   "seconds": 0.023130775000026915
+  },
+  {
+   "detail": "('/dev/null', None, 524290)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('file', ['file', '-b', '/usr/bin/python3.11'], None, {'PATH': '/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'HOSTNAME': '45b76223209f', 'HOME': '/root', 'TMPDIR': '/tmp', 'PYTHONDONTWRITEBYTECODE': '1', 'VIRTUAL_ENV': '/opt/venv', 'LC_CTYPE': 'C.UTF-8', 'OMP_NUM_THREADS': '1', 'LD_LIBRARY_PATH': '/opt/venv/lib/python3.11/site-packages/cv2/../../lib64:', 'NUMEXPR_MAX_THREADS': '3', 'TF_CPP_MIN_LOG_LEVEL': '3', 'TORCH_CPP_LOG_LEVEL': 'ERROR', 'KINETO_LOG_LEVEL': '5', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'LC_ALL': 'C'})",
+   "event": "activity",
+   "name": "subprocess.Popen",
+   "phase": "inference"
+  },
+  {
+   "detail": "(5, 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/bin/python3', ['/opt/venv/bin/python3', '/opt/venv/lib/python3.11/site-packages/cpuinfo/cpuinfo.py', '--json'], None, None)",
+   "event": "activity",
+   "name": "subprocess.Popen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/root/.config/Ultralytics/persistent_cache.json', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/lib/python3.11/site-packages/torchvision/_C.so',)",
+   "event": "activity",
+   "name": "ctypes.dlopen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/opt/venv/lib/python3.11/site-packages/torchvision/image.so',)",
+   "event": "activity",
+   "name": "ctypes.dlopen",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/8yq8qgfd', None, 655554)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/8yq8qgfd', -1)",
+   "event": "activity",
+   "name": "os.remove",
+   "phase": "inference"
+  },
+  {
+   "detail": "('/tmp/tmpy2y207tc/_remote_module_non_scriptable.py', 'w', 524865)",
+   "event": "activity",
+   "name": "open",
+   "phase": "inference"
+  },
+  {
+   "event": "inference_passed",
+   "phase": "inference"
+  },
+  {
+   "event": "end",
+   "phase": "inference"
+  }
+ ],
+ "exit_code": 0,
+ "file_sha256": "66818ecb764869879a318a1054d5525a4c5d7db32967060c59d8afa83f07a7b3",
+ "host_stopped": [],
+ "image": {
+  "digests": [],
+  "id": "sha256:bdb390c0bfb11e1a434c257eeb1049674612bfdcdd9595c46caf8e2b175038a8"
+ },
+ "inference_inputs": {
+  "test.wav": "c319b4abca767b124e41432d364fd7df006cb26bb79d09326c487d606a134e6e",
+  "zidane.jpg": "356dad2107bb0254e4e4a81bc1d9c7140043e88569d546e5b404b19bffa77d0a"
+ },
+ "inside": {
+  "events": 15,
+  "events_dropped": 0,
+  "files_written": [
+   [
+    "/root/.cache/matplotlib/fontlist-v390.json",
+    24399
+   ],
+   [
+    "/root/.config/Ultralytics/persistent_cache.json",
+    48
+   ],
+   [
+    "/root/.config/Ultralytics/settings.json",
+    438
+   ]
+  ],
+  "files_written_count": 3,
+  "memory_kills": 0,
+  "memory_peak": 379179008,
+  "output_bytes": 471,
+  "process_limit_hits": 0,
+  "seconds": 4.262,
+  "user": 10001
+ },
+ "key": "without-policy/ultralytics-torch-2.5.0/Lien-Feng_Lightweight-2-5D-LUNA16-17dd2c43/attempt-1/file-27",
+ "library": "ultralytics",
+ "limits": {
+  "cpus": 2,
+  "disk": "1g",
+  "memory": "14g",
+  "pids": 256,
+  "seconds": 600
+ },
+ "marker_found": null,
+ "output_end": "Creating new Ultralytics Settings v0.0.6 file \u2705 \nView Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'\nUpdate Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.\n\nimage 1/1 /exp3/inputs/zidane.jpg: 288x512 1 nodule, 54.7ms\nSpeed: 2.4ms preprocess, 54.7ms inference, 1.1ms postprocess per image at shape (1, 3, 288, 512)\n",
+ "planned": {
+  "adapter": "ultralytics",
+  "control_image": "exp3-ultralytics-control",
+  "enforcer_image": "exp3-ultralytics-enforcer",
+  "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709",
+  "lockfile": "envs/exp3/ultralytics.lock",
+  "version_exception": null,
+  "versions": {
+   "torch": "2.5.0",
+   "ultralytics": "8.3.98"
+  }
+ },
+ "policy": null,
+ "policy_sha256": null,
+ "printed_stand_ins": 0,
+ "removed": true,
+ "row": "none",
+ "runner": "docker",
+ "start_error": null,
+ "test_data": false,
+ "timed_out": false
+}
