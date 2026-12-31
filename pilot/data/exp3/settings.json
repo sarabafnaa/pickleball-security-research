@@ -1,0 +1,53 @@
+{
+  "status": "final",
+  "settings": {
+    "point_22": {
+      "value": "entered-only",
+      "amendment": 5
+    },
+    "time_limit_rule": {
+      "value": "infrastructure",
+      "amendment": 6
+    },
+    "limits": {
+      "value": "before-first-load",
+      "amendment": 6
+    },
+    "inference_check": {
+      "value": "pickleball-calls",
+      "amendment": 6
+    },
+    "two_libraries": {
+      "value": "first-match",
+      "amendment": 6
+    },
+    "readings": {
+      "value": "as-listed",
+      "amendment": 6
+    },
+    "security_policies": {
+      "value": "own-group-out",
+      "amendment": 6
+    },
+    "fixed_refusals": {
+      "value": "inconclusive",
+      "amendment": 6
+    },
+    "attack_effect": {
+      "value": "written-first",
+      "amendment": 6
+    },
+    "small_sample": {
+      "value": "registered-rule",
+      "amendment": null
+    },
+    "open_pairs": {
+      "value": "most-links",
+      "amendment": 9
+    },
+    "h3_status": {
+      "value": "exploratory",
+      "amendment": 9
+    }
+  }
+}

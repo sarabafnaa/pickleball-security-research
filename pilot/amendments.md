@@ -465,3 +465,101 @@ As registered, an `unresolved` pair is not linked in the primary analysis and is
 - **Effect:** none on the sample, links, groups or results. `exp2_first.py` still compares every card with its recorded SHA-256 before it calculates. If a card is later changed or removed at Hugging Face, a reader cannot repeat the step that makes the links, but can still use the published links and groups.
 - **Experiment 1:** its model cards were published earlier and are not changed by this note.
 - **What was known:** the links and groups existed. No coverage of Experiment 2 had been calculated.
+
+## Amendment 5 — point 22: what counts as invoking a stand-in
+
+**Date:** 30 December 2026
+**Approved by:** Sara Bafna, sole author, in the project chat
+**Results seen:** Experiment 1 results were known. This text does not use or depend on them.
+**Applies to:** Experiment 3.
+**Not changed:** hypotheses, thresholds, grouping rules and analysis methods.
+
+**A. Basis.** `exp3_controlled_tests.py` (SHA-256 `be06d7e082250e033fa672c103371f78c94092f0415b1486f5aea65907f2829c`) performed 53 operations, 49 of them on a stand-in or a denied name and 4 on an allowed name or an extension code. It used PickleBall's unchanged enforcer (`enforce/enforce.py`, SHA-256 `586758c277b7ec7e954438d02d62652c7d2a96ddfacde2852eea898e23e6f5b8`) under Python 3.11.2 in an isolated container, with made-up names and one harmless Python function.
+
+- Run of record: made once on 30 December 2026 at 18:13 UTC, after the authorization in section 12, in the PyAnnote loading environment. File `controlled-53-operations-python-3.11.2.csv`, SHA-256 `2d5a77f3e21efdc31bcf3202e092dc85bd7e41a570df60236899fbc3dacc4408`.
+- Preliminary record of 29 December 2026: `preliminary-53-operations-python-3.11.2.csv`, SHA-256 `cafda9c3a881a3b9072185a99ff2defc23ffc54fdabea88f0573bb67e37a2d78`. The rule and the classes below were drafted from it. The run of record gave the same result for all 53 operations, apart from a memory address in one message.
+
+The four loading environments have the same Python version and the same enforcer file.
+
+**B. Rule.** The definition in section 7 becomes final:
+
+1. An operation is an **invocation** if it enters code that the stand-in itself defines: `__call__`, `__getattr__`, or `__new__` on an existing stand-in.
+2. Creating a stand-in is not an invocation.
+3. An operation that Python completes or refuses before it reaches that code is not an invocation. If such a refusal stops the load, the load "stopped for another reason".
+4. An invocation is **load-stopping** only if its error is what stops the load, directly or as the stated cause of a later error. If the library caught the error and a later, different error stopped the load, a person decides from the record and writes down why.
+
+**C. What this means for the recorded operations.**
+
+| Operations | Enters the stand-in | Stops the load | Class |
+| --- | --- | --- | --- |
+| Name read and never used. Stand-in stored in a list, set or dictionary | No | No | No invocation |
+| Call of a denied function (REDUCE). It stops at the read of `__name__`, before any call | Yes | Yes | Load-stopping |
+| Call of a function whose name is allowed and whose call is not | Yes, `__call__` | Yes | Load-stopping |
+| Call of a stand-in by library code, without or with plain arguments | Yes, `__call__` | Yes | Load-stopping |
+| New object of a denied class (NEWOBJ, NEWOBJ_EX) | Yes, `__new__` | No | Invocation, not load-stopping |
+| State set on a stand-in (BUILD), `append`, `extend`, `add` | Yes | Yes | Load-stopping |
+| Item set on a stand-in (SETITEM, SETITEMS) | No | Yes, `TypeError` | Another reason |
+| Attribute read, `hasattr`, `getattr` with a default, `issubclass`, `copy`, `deepcopy` | Yes | Yes | Load-stopping |
+| Index, `len`, iteration, `in`, arithmetic, order comparison, `int`, `float`, `with`, call with a keyword, deleting a missing attribute | No | Yes, a Python error | Another reason |
+| Attribute set, `==`, `bool`, `hash`, `str`, `repr`, `format`, `isinstance`, `dir`, `__class__`, `__dict__` | No | No | No invocation |
+| INST, OBJ and extension instructions. The enforcer refuses them for every name, also an allowed one | No | Yes, refused by the enforcer | No invocation. The security category is not set here (Amendment 6 H) |
+
+**D. Effect.** H3 does not depend on this rule. A load that stops is a failed load whichever class applies. A load that goes on and passes the inference check is a load with stand-ins. The rule only decides between "load-stopping denial" and "inconclusive" in the security tests.
+
+**E. Limits.** Other Python versions can differ. The tests are repeated if a loading environment uses another Python version than 3.11.2 or another enforcer file. If a class in part C then differs, a new dated amendment is needed.
+
+## Amendment 6 — technical rules for loading in Experiment 3
+
+**Date:** 30 December 2026
+**Approved by:** Sara Bafna, sole author, in the project chat
+**Results seen:** Experiment 1 results were known. These rules do not rest on them. No published model had been loaded. Before parts I and J became final, three things were known: the memory needed by generated files, the file sizes in the Experiment 2 listing compared with a 14 GiB limit, and that one listed file could no longer be downloaded without an account. The first Experiment 2 tracing batch had been run. No coverage, trace or link was used for these rules.
+**Applies to:** Experiment 3.
+**Not changed:** hypotheses, thresholds, grouping rules and analysis methods. Rules B, D, G.2, G.3, G.5, I and J settle cases that the registered text leaves open. They can decide which loads or groups enter H3.
+
+**A. Limits.** Memory, processors, number of processes, disk space and time per load are set once, are the same for every policy and for the check without a policy, and are recorded with every load. They are fixed before the first real model file is loaded, including the check without a policy. After that, a limit changes only under B.
+
+**B. Our own limits.** The registered text does not mention a time limit. A load that our time limit stops is recorded as "stopped by our time limit" and treated like lack of memory, as an infrastructure failure. A retry is allowed only after the limit was raised for that model under every policy and without a policy. Outcomes already reached within the lower limit stand. If the limit is still reached after the last retry, point 20 applies. *Reason:* Amendment 1 C calls a load failed only if an error was raised.
+
+*This can favour H3.* The model loaded without a policy, so a load that reaches a limit only under the enforcer may be the enforcer's fault. If the model is covered, leaving it out removes a possible disagreement, also from the conservative D. With 61 groups and no other disagreement, three such models give 0 of 58, which can be "supported", instead of 3 of 61, which cannot.
+
+Therefore the full H3 result is always shown a second time beside the first. Every group left out only because a load under a policy reached our time, memory, process or disk limit is put back, and that load counts as a failed load. This covers D, the conservative D, both limits, the Fisher test and the resulting verdict, for P4 and P6. The registered rules apply to it unchanged, so a model that loads under P4 and reaches a limit under P6 still needs a recorded cause. If the two verdicts differ, every place that reports H3 says so. The second result is descriptive and does not replace the registered verdict. These loads are also shown as failures beside the held-out compatibility and the false blocking rate.
+
+**C. Inference check.** The calls of the `load_model` functions in PickleBall's loading scripts (`evaluation/enforcement/load*.py`), with their test inputs, on the processor and without network. Where a script fetches its input from the web, a local copy is used. Every input file is recorded with its SHA-256 and is the same for every policy. The check passes if no error is raised. It does not judge the output.
+
+**D. Repository in two libraries.** It is tested once, with the first qualifying library in this order for which it has an eligible file: Ultralytics, YOLOv5, Flair, PyAnnote. This is the fixed order of the collection scripts. It applies before any load.
+
+**E. Policies for security files.** Section 8 builds a policy without the model's own publisher group. If the publisher of a security file, or a repository linked to the file, is in the dataset, that group is left out. Otherwise there is nothing to leave out, and P4 and P6 are learned from all groups of that library.
+
+**F. Attack effect.** For each security file, the expected effect and its observable sign are written down with the SHA-256, from the source that describes the file, before it is loaded. Without a described effect, a person decides from the recorded activity and writes down why. Until then no result is written, and if no decision is possible, the category is "inconclusive". If the file is also loaded without a policy and the effect does not appear there either, this is shown beside the result, because the policy then prevented nothing that was seen. The scripts do not make such a load. It would need its own go-ahead.
+
+**G. Readings confirmed.**
+
+1. H3 uses the qualifying model libraries only.
+2. The whole H3 group is held out, also where it joins publishers across libraries.
+3. A retry loads all files of the model again, and the last attempt counts. If a file had a genuine failed load in an earlier attempt and loads in a later one, both outcomes are shown beside the result.
+4. In the check without a policy, a crash without an identified cause is repeated once, like an ordinary failure.
+5. If one file has an infrastructure failure and another an unidentified crash, the model is not retried and the group is excluded.
+6. For Amendment 1 E, both figures are shown: all excluded groups, and only those with another problem.
+7. "Loading continued" means that the file opened, or that a stand-in was created and something else stopped the load later.
+8. If an attack effect is seen but the enforcer did not process the file, the outcome is "not blocked", with a mark that the enforcer was not involved.
+9. Load overhead: ten new processes with the policy and ten without, no warm-up, time to open the file through its library. The loads take turns: each of the ten rounds has one load without a policy and one under each policy, and each round starts with another of them.
+10. An image is recorded by its image ID, and by its registry digest if it has one.
+
+**H. Stops that the enforcer makes under every policy.** The enforcer refuses INST, OBJ and extension instructions for every name, also an allowed one. It also refuses to set the attributes `__name__` and `__module__`, whatever the policy says. Section 7 counts a test as blocked only if the policy refused the operation. Without an attack effect, such a stop is therefore "inconclusive", with its own count beside the table, and not a clean policy block. In the controlled tests, every name or call that the policy denied created a stand-in first. With this enforcer, the category "clean policy block" may therefore stay empty. For H3, the load stays a failed load, as section 8 says.
+
+**I. A model that can no longer be downloaded.**
+
+1. *Before the selection is locked (selection step 6):* step 5 applies. If one of its eligible files is unavailable, the repository is skipped. The skip is logged with the server's exact answer and the time, and the next candidate in the fixed order is used. A file counts as unavailable if the server says that it no longer exists, or that it needs an account or permission. A request limit, a server error or a lost connection does not make a file unavailable. The download is tried again later. If it still fails seven days after the first try, the file counts as unavailable, and all answers are logged. Seven days is a choice, not a result. Tries to download are not load attempts under point 19. Before and after the lock, a file with another SHA-256 than the recorded one is never used.
+2. *After the selection is locked:* the model is not replaced (section 8). If a load under P4 or P6 is still missing and the file with the recorded SHA-256 cannot be obtained again, the group counts as an unresolved infrastructure failure, and point 20 applies. "Cannot be obtained" is decided as in I.1, and a newer version from the same repository does not count. A load that had already reached one of our limits is not missing. It keeps that outcome, and part B applies to it.
+3. To make case 2 rare, and as far as the disk allows, the files of a possible or selected model are kept from its check without a policy until its loads under P4 and P6 are finished.
+
+*Reason:* a missing file says nothing about the policy or the enforcer. *Effect:* the group leaves both D values for both policies, also in the second result of part B if a load is missing. *This can favour H3:* if the group counted as "not tested" instead, it would be a disagreement in the conservative D. The figure of Amendment 1 E therefore includes these groups as disagreements, and their number and any outcome already reached under the other policy are reported.
+
+**J. A model too large for every available machine.**
+
+1. The highest memory limit and the machine are written down before the first real model file is loaded. The limit is the same without a policy and under every policy. This highest limit is not raised later, also if a larger machine becomes available. J.2 and J.3 apply only if the records show that the container reached this limit itself. If the machine ran out of memory for another reason, point 19 applies.
+2. *Before the selection is locked:* if the check without a policy runs out of memory at that highest limit, the cause cannot be addressed, so there is no retry. The candidate counts as "does not load" without a policy, as in Amendment 1 B.4, with lack of memory as the logged cause. The next candidate is used.
+3. *After the selection is locked:* if the model passed the check without a policy but runs out of memory under a policy at that highest limit, there is no retry either, and point 20 applies. Part B puts the group back in the second H3 result and counts that load as a failed load. The outcome under the other policy stays as it is.
+4. The report gives the number, library and file size of all candidates skipped for memory. It also gives the number of groups that have no usable repository because of this, and of groups left out under J.3.
+
+*Reason:* the study has no budget for a larger machine. *Limit to state in the paper:* skipping large models makes the sample lean towards smaller ones, so H3 then says less about large models.

@@ -1,0 +1,63 @@
+{
+  "machine": "Free cloud session: disposable Linux x86-64 virtual machine, 4 processors, 15.7 GB of memory",
+  "highest_memory": "14g",
+  "limits": {
+    "memory": "14g",
+    "disk": "1g",
+    "pids": 256,
+    "cpus": 2,
+    "seconds": 600
+  },
+  "raised_limits": {},
+  "inference_inputs": "/opt/exp3-inputs",
+  "libraries": {
+    "ultralytics": {
+      "adapter": "ultralytics",
+      "versions": {
+        "torch": "2.5.0",
+        "ultralytics": "8.3.98"
+      },
+      "enforcer_image": "exp3-ultralytics-enforcer",
+      "control_image": "exp3-ultralytics-control",
+      "lockfile": "envs/exp3/ultralytics.lock",
+      "version_exception": null,
+      "library_commit": "https://github.com/ultralytics/ultralytics@b18007e5af5ed71ff810d0b72d13cec4cac11709"
+    },
+    "yolov5": {
+      "adapter": "yolov5",
+      "versions": {
+        "torch": "2.5.0",
+        "yolov5": "7.0.14"
+      },
+      "enforcer_image": "exp3-yolov5-enforcer",
+      "control_image": "exp3-yolov5-control",
+      "lockfile": "envs/exp3/yolov5.lock",
+      "version_exception": null,
+      "library_commit": "https://github.com/fcakyon/yolov5-pip@40a188792bca82b8285549edb2c318b9d73bcd47"
+    },
+    "flair": {
+      "adapter": "flair",
+      "versions": {
+        "torch": "2.5.0",
+        "flair": "0.14.0"
+      },
+      "enforcer_image": "exp3-flair-enforcer",
+      "control_image": "exp3-flair-control",
+      "lockfile": "envs/exp3/flair.lock",
+      "version_exception": null,
+      "library_commit": "https://github.com/flairNLP/flair@c6742125333ade6af72ecec09d93db3be93f1109"
+    },
+    "pyannote": {
+      "adapter": "pyannote",
+      "versions": {
+        "torch": "2.5.0",
+        "pyannote.audio": "3.3.1"
+      },
+      "enforcer_image": "exp3-pyannote-enforcer",
+      "control_image": "exp3-pyannote-control",
+      "lockfile": "envs/exp3/pyannote.lock",
+      "version_exception": null,
+      "library_commit": "https://github.com/pyannote/pyannote-audio@0ea4c025ee048c36d74ccdb8b3f4939a27ad729b"
+    }
+  }
+}
