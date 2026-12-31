@@ -1,0 +1,41 @@
+-------------------------------------------------------------
+Generating CPG and policy for: pyannote
+Creating CPG:
+/joern/joern-cli/target/universal/stage/pysrc2cpg -J-Xmx33554432k libraries/pyannote-audio -o /tmp/pyannote.cpg --ignore-paths=tests/,tutorials/
+ERROR StatusConsoleListener Could not determine local host name
+ java.net.UnknownHostException: e42e6f5f06b1: e42e6f5f06b1: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1781)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:615)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:615)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:694)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:711)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:253)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getContext(AbstractLoggerAdapter.java:137)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getContext(Log4jLoggerFactory.java:61)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getLogger(AbstractLoggerAdapter.java:47)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getLogger(Log4jLoggerFactory.java:33)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:391)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:416)
+	at io.joern.x2cpg.passes.frontend.XTypeRecovery$.<clinit>(XTypeRecovery.scala:191)
+	at io.joern.pysrc2cpg.Frontend$.<clinit>(Main.scala:36)
+	at io.joern.pysrc2cpg.NewMain$.<init>(Main.scala:41)
+	at io.joern.pysrc2cpg.NewMain$.<clinit>(Main.scala:41)
+	at io.joern.pysrc2cpg.NewMain.main(Main.scala)
+Caused by: java.net.UnknownHostException: e42e6f5f06b1: Temporary failure in name resolution
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet4AddressImpl.lookupAllHostAddr(Inet4AddressImpl.java:43)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1059)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1673)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1003)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1663)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1776)
+	... 21 more
+
+Analyzing CPG:
+/joern/joern --script /pickleball/analyze/analyze.sc -J-Xmx33554432k --param inputPath=/tmp/pyannote.cpg --param modelClass=pyannote/audio/core/model.py:<module>.Model --param outputPath=policies-p3/pyannote.json --param cache=cache-p3
+TIME: 15.923039674758911

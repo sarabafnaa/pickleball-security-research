@@ -1,0 +1,12 @@
+repository,test_case,file,problem
+Gurveer05/moon-crater-boulder-detection-yolov5,yolov5,best.pt,REDUCE calls something that is not a named import
+HugoHE/yolov10-bdd-finetune,ultralytics,best.pt,REDUCE calls something that is not a named import
+HugoHE/yolov10-kitti-finetune,ultralytics,best.pt,REDUCE calls something that is not a named import
+HugoHE/yolov10-voc-finetune,ultralytics,best.pt,REDUCE calls something that is not a named import
+LisaGollner/YOLOv8_trained_Bombe,ultralytics,best.pt,REDUCE calls something that is not a named import
+MidnightRunner/Ultralytics,ultralytics,segm/deepfashion2_yolov8s-seg.pt,"5 failed attempts, last: MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256"
+aryantyagiase/yolov8-fire-smoke-detection,ultralytics,best.pt,File is not a zip file
+hunflair/biosyn-sapbert-bc2gn-no-ab3p,flair,pytorch_model.bin,the main pickle unpacks to more than 2 GB
+hunflair/biosyn-sapbert-bc5cdr-chemical-no-ab3p,flair,pytorch_model.bin,the main pickle unpacks to more than 2 GB
+hunflair/sapbert-ncbi-taxonomy-no-ab3p,flair,pytorch_model.bin,the main pickle unpacks to more than 2 GB
+ljamesdatascience/BillboardAdvertDetectionYOLOV5,yolov5,best.pt,REDUCE calls something that is not a named import

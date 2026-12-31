@@ -1,0 +1,262 @@
+{
+  "added_entries": {
+    "transformers_settings": {
+      "library_path": "transformers/src",
+      "model_class": "transformers/training_args.py:<module>.TrainingArguments",
+      "use_cpg": false
+    }
+  },
+  "analyzer_sha256": "b52e5fbb172cb4773798e55a48e304fe288f0dda030460e967c3ce808056cd8e",
+  "attempt_limit": 5,
+  "cache": "cache-p3",
+  "cache_sha256": {
+    "builtin.json": "5d8446f9253638ce33806b2b74f12f3c0c602f651d9b928e17775ce9640a1f86",
+    "collections.json": "03fd973e04e37ec1b1d3b917188ba06832e9fa9d4ba30fa3c517e2a3aeab99f6",
+    "pytorch.json": "c61950ebebe9103aa638a92b87e597651038c133d0d6b56a0ae348b63eee3dd9",
+    "transformers.json": "12f0e31672997aadff5195260e66cd5a42b5a1c8ba63b6930d1b151fa69db6bf"
+  },
+  "candidate_record_sha256": "df2d8c182c6fc2ee4e4a3983904a4b8454146d184fea8812554d52f1b8e87521",
+  "confirmed_at": "2026-12-31T06:38:24+00:00",
+  "core_sha256": null,
+  "files_checked": 883,
+  "finished_at": "2026-12-29T17:01:41+00:00",
+  "generator_sha256": "b23f23a2059cfb747e7d26e2a03e349357e0399483ed49f3cd76e34f5197a1f6",
+  "joined": [
+    {
+      "added_entries": {
+        "transformers_settings": {
+          "library_path": "transformers/src",
+          "model_class": "transformers/training_args.py:<module>.TrainingArguments",
+          "use_cpg": false
+        }
+      },
+      "analyzer_sha256": "b52e5fbb172cb4773798e55a48e304fe288f0dda030460e967c3ce808056cd8e",
+      "attempt_limit": 5,
+      "cache": "cache-p3",
+      "cache_sha256": {
+        "builtin.json": "5d8446f9253638ce33806b2b74f12f3c0c602f651d9b928e17775ce9640a1f86",
+        "collections.json": "03fd973e04e37ec1b1d3b917188ba06832e9fa9d4ba30fa3c517e2a3aeab99f6",
+        "pytorch.json": "c61950ebebe9103aa638a92b87e597651038c133d0d6b56a0ae348b63eee3dd9",
+        "transformers.json": "12f0e31672997aadff5195260e66cd5a42b5a1c8ba63b6930d1b151fa69db6bf"
+      },
+      "core_sha256": null,
+      "files_checked": 629,
+      "finished_at": "2026-12-31T06:33:41+00:00",
+      "generator_sha256": "b23f23a2059cfb747e7d26e2a03e349357e0399483ed49f3cd76e34f5197a1f6",
+      "manifest": "manifest-p3.toml",
+      "manifest_sha256": "e31233bc33f7ab10383591e608d5940c91f10199a19a248a3f790abeb49c703b",
+      "nothing_else_changed": true,
+      "original_commit": null,
+      "original_manifest_sha256": "7555e66669d38556725e97ecc81f0d10c1a1a19718dfd3350e1ada01fb05abf4",
+      "policy": "p3",
+      "repository_commit": "9f69c87af77806421350bccf26bf8152852ae3b9",
+      "same_in_both_commits": null,
+      "status": "final"
+    }
+  ],
+  "libraries": {
+    "flair": {
+      "attempts": 1,
+      "command": "python3 generate-policies.py manifest-p3.toml --fixtures flair",
+      "folder": "/pickleball/evaluation",
+      "library": {
+        "commit": "c6742125333ade6af72ecec09d93db3be93f1109",
+        "patch_sha256": "fdc7b3970251f56dcbaf5d1abe3bb95ab5ceae62da0b6b400487c8a507964897"
+      },
+      "minutes_all_attempts": 0.3792,
+      "minutes_last_run": 0.3792,
+      "model_class": "flair/models/sequence_tagger_model.py:<module>.SequenceTagger",
+      "original_output": "/pickleball/evaluation/policies-p3/flair.json",
+      "policy_sha256": "21102a767de1b4b045209b65841ca0174dd5b9a2c03ea2d778552dd4f91a4e28",
+      "retries": 0,
+      "runs": [
+        {
+          "analyzer_log": "flair.run1.analyzer.txt",
+          "analyzer_log_sha256": "bcf9d0581a7ec9620387a244b63c5357fa47c1663352d5670b30750e5946cf21",
+          "attempts_used": 1,
+          "exit_code": 0,
+          "log": "flair.run1.txt",
+          "log_sha256": "357133e619c4daf49b592fe146d961bb000374479ec8da2a098dc163b2707ae6",
+          "minutes": 0.3792,
+          "problem": null,
+          "started": "2026-12-29T17:00:09+00:00"
+        }
+      ],
+      "status": "generated",
+      "use_cpg": false
+    },
+    "pyannote": {
+      "attempts": 1,
+      "command": "python3 generate-policies.py manifest-p3.toml --fixtures pyannote",
+      "folder": "/pickleball/evaluation",
+      "library": {
+        "added_files": {
+          "enum.py": "cbad0755390541e8713e5ffeae1a48b3c749e13c3290f47f738e68b633450a58",
+          "torch/torch_version.py": "321797843af8af43b49833bf11ac73eef60b9741d15abf219d07223e0c7842e2"
+        },
+        "commit": "0ea4c025ee048c36d74ccdb8b3f4939a27ad729b",
+        "patch_sha256": null
+      },
+      "minutes_all_attempts": 0.2661,
+      "minutes_last_run": 0.2661,
+      "model_class": "pyannote/audio/core/model.py:<module>.Model",
+      "original_output": "/pickleball/evaluation/policies-p3/pyannote.json",
+      "policy_sha256": "5db9a6a203f76859d448330a786a7279394319b09146a0dcd244dc6535f9f345",
+      "retries": 0,
+      "runs": [
+        {
+          "analyzer_log": "pyannote.run1.analyzer.txt",
+          "analyzer_log_sha256": "480a0e74fe4013fc86e87619d01073a9ceb219480480d60af47f0fa91e76ed7e",
+          "attempts_used": 1,
+          "exit_code": 0,
+          "log": "pyannote.run1.txt",
+          "log_sha256": "f891daaf58b075de2651e64e8238d720aa1496b9ea30731d44a5eb841486bb84",
+          "minutes": 0.2661,
+          "problem": null,
+          "started": "2026-12-29T17:00:31+00:00"
+        }
+      ],
+      "status": "generated",
+      "use_cpg": false
+    },
+    "transformers_settings": {
+      "attempts": 5,
+      "command": "python3 generate-policies.py manifest-p3.toml --fixtures transformers_settings",
+      "folder": "/pickleball/evaluation",
+      "library": {
+        "commit": "7c10499824af65dad91c0f7e0122ab6282d5994c",
+        "patch_sha256": null
+      },
+      "minutes_all_attempts": 2.0605,
+      "minutes_last_run": null,
+      "model_class": "transformers/training_args.py:<module>.TrainingArguments",
+      "original_output": "/pickleball/evaluation/policies-p3/transformers_settings.json",
+      "policy_sha256": null,
+      "retries": 4,
+      "runs": [
+        {
+          "attempts_used": 1,
+          "exit_code": 1,
+          "log": "transformers_settings.run1.txt",
+          "log_sha256": "7a0c893e5dd265f4ed3caa67c286f63b6d199cca59e7e256bebf6e84b92ee5b7",
+          "minutes": 0.5455,
+          "problem": "exit code 1",
+          "started": "2026-12-31T06:31:36+00:00"
+        },
+        {
+          "attempts_used": 2,
+          "exit_code": 1,
+          "log": "transformers_settings.run2.txt",
+          "log_sha256": "7a0c893e5dd265f4ed3caa67c286f63b6d199cca59e7e256bebf6e84b92ee5b7",
+          "minutes": 0.3543,
+          "problem": "exit code 1",
+          "started": "2026-12-31T06:32:09+00:00"
+        },
+        {
+          "attempts_used": 3,
+          "exit_code": 1,
+          "log": "transformers_settings.run3.txt",
+          "log_sha256": "7a0c893e5dd265f4ed3caa67c286f63b6d199cca59e7e256bebf6e84b92ee5b7",
+          "minutes": 0.3987,
+          "problem": "exit code 1",
+          "started": "2026-12-31T06:32:30+00:00"
+        },
+        {
+          "attempts_used": 4,
+          "exit_code": 1,
+          "log": "transformers_settings.run4.txt",
+          "log_sha256": "7a0c893e5dd265f4ed3caa67c286f63b6d199cca59e7e256bebf6e84b92ee5b7",
+          "minutes": 0.398,
+          "problem": "exit code 1",
+          "started": "2026-12-31T06:32:54+00:00"
+        },
+        {
+          "attempts_used": 5,
+          "exit_code": 1,
+          "log": "transformers_settings.run5.txt",
+          "log_sha256": "7a0c893e5dd265f4ed3caa67c286f63b6d199cca59e7e256bebf6e84b92ee5b7",
+          "minutes": 0.364,
+          "problem": "exit code 1",
+          "started": "2026-12-31T06:33:18+00:00"
+        }
+      ],
+      "status": "missing",
+      "use_cpg": false
+    },
+    "yolov11": {
+      "attempts": 1,
+      "command": "python3 generate-policies.py manifest-p3.toml --fixtures yolov11",
+      "folder": "/pickleball/evaluation",
+      "library": {
+        "commit": "b18007e5af5ed71ff810d0b72d13cec4cac11709",
+        "patch_sha256": "e7680bb7d07d052802e4bab437714e406de67dd8e8d80232950ff8ee0e805bc7"
+      },
+      "minutes_all_attempts": 0.5364,
+      "minutes_last_run": 0.5364,
+      "model_class": "ultralytics/engine/model.py:<module>.Model",
+      "original_output": "/pickleball/evaluation/policies-p3/yolov11.json",
+      "policy_sha256": "bd84a73a69db054458f708a729289422fa6a8cee2fed5ab63780cb4e8772c934",
+      "retries": 0,
+      "runs": [
+        {
+          "analyzer_log": "yolov11.run1.analyzer.txt",
+          "analyzer_log_sha256": "e90593fb63651d0b0f96189c6ccb99ba644f06b5b0f8c91a59a134d019a2e6a8",
+          "attempts_used": 1,
+          "exit_code": 0,
+          "log": "yolov11.run1.txt",
+          "log_sha256": "e0031b54e5c333c16519a7c100bfd177dbb6aea42d70f4355395923736aa4ec4",
+          "minutes": 0.5364,
+          "problem": null,
+          "started": "2026-12-29T17:01:09+00:00"
+        }
+      ],
+      "status": "generated",
+      "use_cpg": false
+    },
+    "yolov5": {
+      "attempts": 1,
+      "command": "python3 generate-policies.py manifest-p3.toml --fixtures yolov5",
+      "folder": "/pickleball/evaluation",
+      "library": {
+        "commit": "40a188792bca82b8285549edb2c318b9d73bcd47",
+        "patch_sha256": "209c3ce6c4b6269c254e19e46f6ebc64e4550f098f19b3e8cd04295302a587e5"
+      },
+      "minutes_all_attempts": 0.3561,
+      "minutes_last_run": 0.3561,
+      "model_class": "yolov5/models/yolo.py:<module>.BaseModel",
+      "original_output": "/pickleball/evaluation/policies-p3/yolov5.json",
+      "policy_sha256": "4b090e89565ce8a03fd8edc2c8e2e9aa1c77cab9953c9f2b9d0eb514c8bac4fa",
+      "retries": 0,
+      "runs": [
+        {
+          "analyzer_log": "yolov5.run1.analyzer.txt",
+          "analyzer_log_sha256": "c3629439297ffa1994080eb41869a9b349756ea9e892f200066226af8322f46f",
+          "attempts_used": 1,
+          "exit_code": 0,
+          "log": "yolov5.run1.txt",
+          "log_sha256": "bd8d7cfbd1d10902b74212d882f0724a0fb04b8e250f58b426229e264b808067",
+          "minutes": 0.3561,
+          "problem": null,
+          "started": "2026-12-29T17:00:47+00:00"
+        }
+      ],
+      "status": "generated",
+      "use_cpg": false
+    }
+  },
+  "manifest": "manifest-p3.toml",
+  "manifest_sha256": "f0f48c2eaa6836177d4ca15d74e5d3f760408b9127b42b5da489b66c5b7f1e26",
+  "nothing_else_changed": true,
+  "original_commit": "f7c6387aebfb61cb50945509a997ce84fc8cd976",
+  "original_manifest_sha256": "7555e66669d38556725e97ecc81f0d10c1a1a19718dfd3350e1ada01fb05abf4",
+  "policy": "p3",
+  "repository_commit": "9f69c87af77806421350bccf26bf8152852ae3b9",
+  "same_in_both_commits": {
+    "Dockerfile.generate": "37e36745477cc67b7102ff7672fba757a4b712a7",
+    "analyze/analyze.sc": "64311681d819c533b50baf8dda5f8da3ced446d5",
+    "analyze/joern.diff": "a1507e636884c549d886d06f48ac613fb7616512",
+    "evaluation": "7a974ea5c905dbd2dad90a14407d6272032809ff",
+    "pickleball-generate.py, imported part, sha256": "ed395cfdc0c35b685b5a9f06ed7eb253e58c2985105717de8000e1493b398924"
+  },
+  "status": "final"
+}

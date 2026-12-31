@@ -264,3 +264,204 @@ As registered, an `unresolved` pair is not linked in the primary analysis and is
 - **Limit to report:** a labeller can miss a model in a long list, and the one confirmation then records it as no. A missed yes can leave two copies unlinked. Both labellers use the same boxes, so both can miss the same one. The number of publisher groups and the coverage can then be too high. The sensitivity check of section 5 does not detect a missed yes, because it covers only pairs recorded as unresolved. The report states how many no answers came from a shared confirmation, for each labeller and for both together.
 - **What was known:** the listing, file hashes and model cards had been read, and the draft statements had been counted by library, source and model name. No statement had been judged for Experiment 2. Five are identical to statements that AI rated in Experiment 1. The Experiment 1 results were known and were not used for the correction. No labelling answer, trace, coverage or other result of Experiment 2 existed, so there are no results before and after it to compare.
 - **Validation:** made-up data only. 270 tests passed before the correction and 272 after it.
+
+## Amendment 7 — Link statements that cannot change a publisher group
+
+**Date:** 30 December 2026. It applies from its approval. The commit that adds it to this file states the UTC date and time of the approval in its message.
+**Approved by:** Sara Bafna, sole author, in the project chat
+**Drafted by:** an AI model (Claude), which also knew the Experiment 1 results.
+**Results seen:** the Experiment 1 results and the Experiment 2 listing of 30 December 2026 were known. So was the length of the list of rule 4 statements for that listing: 4,356, against 40 in Experiment 1. A script had applied link rules 1 to 3 to the listed files and counted that 2,706 of these statements lie inside one group. An earlier faulty run of it also showed numbers of links by rule. The first tracing batch had run, with 11 files traced. When this text was written, no trace content, coverage or other result of Experiment 2 had been used for it, and no statement had been judged for Experiment 2. At the approval, on 30 December 2026 at 19:44:47 UTC, more was known. Tracing batches 1 and 2 had run, and batch 3 had been running since 19:27:19 UTC. The saved copy of the traces held 241 of the 1,170 listed files at 19:45:13 UTC. One further file had been refused with HTTP 401. It was counted as closed, and its repository, one of the 138 for Ultralytics, was left out. The analyzer had failed on the Transformers settings case at its memory limit of 13 GB, and no policy existed for that case. Scripts had read the saved traces to count them and to check that they are complete. Nothing in the traces was used for this text, which had been finished before batch 3 began. No statement had been judged for Experiment 2, and no coverage, rescue or other result of it had been calculated.
+**Status:** this rule is not preregistered. It was written because the list turned out to be long. Every report of Experiment 2 says so. An earlier wording was approved on 30 December 2026 at 11:25 UTC and taken back at 11:35 UTC, because two sentences on its consequences were not exact. It was never applied.
+**Reason:** two people would spend hours on answers that cannot change any result. Groups are connected sets of publishers. One more link between two members of the same set does not change the set.
+**Applies to:** link rule 4 in the Experiment 2 dataset. Experiment 1 is not affected.
+**Not changed:** the four link rules, the generic file names, who decides which statement, two independent decisions for every statement that is decided, the discussion of differences, the declarations, Amendment 4, D.3, the publisher hold-out, the data gate, hypotheses, metrics, thresholds and the order of the decision.
+**Replaces:** in section 4, "Each then decides yes or no for every statement" and the content of the list `rule4_candidates.csv` hold for the statements that remain under part A. The same goes for "two people decide every new statement" in Amendment 4, D.1 and "is decided again by two people" in D.2. The right to add missed statements is limited by B.4.
+**Numbering:** numbers 5 and 6 are kept for drafts about Experiment 3.
+
+**A. Which statements are decided.**
+
+1. When all selected files are traced and before any labelling page is made, a script calculates the publisher groups of each library from shared publishers and link rules 1 to 3 alone. These are the *first groups*.
+2. A statement whose two repositories are in one first group is a *left-out statement*. It is not given to the labellers, gets no decision and makes no rule 4 link.
+3. The same holds for such a statement if a labeller adds it. It is kept in the saved answers and is not decided.
+4. Every other statement is decided as registered.
+5. A rule 4 answer never shortens the list. If answers connect two repositories, the remaining statements about them are still decided.
+
+**B. What labellers can see.**
+
+1. Until all final decisions are in place, no file with first groups or left-out statements is written. The script calculates them again in memory each time. It writes one check value, the SHA-256 over all withheld lists together, to `pilot/data/exp2/rule4_withheld.sha256.json`, and stops if a later calculation does not fit it.
+2. Once all final decisions are in place, the script writes `rule4_not_asked.csv` (the left-out statements), `groups_before_rule4.csv` (the first groups) and `rule4_rated_before.json` (the pairs that AI rated in Experiment 1, names only) to `pilot/data/exp2/`. Anyone can then check them against the check value. `rule4_candidates.csv` lists the statements to be decided from the start.
+3. The labelling pages, their data, the messages and the saved files name no first group and no left-out statement. The page says that its list is shorter than the registered rule describes.
+4. The model cards inside a page do not contain the passages of card statements that the search listed, whether decided or left out. One marker, the same for all, stands in their place. Every quotation to be decided is shown in full, and is put back in its place when its card is opened. A labeller can add a missed statement from the text that is shown, but not from a hidden passage.
+5. This does not remove every hint. The cards and the search script are public, so someone who runs the script on the public cards, or calculates the links, can work out the left-out statements and with them parts of the first groups. A reader of a page can also count more markers than quotations in a card, can see both names if one quotation mentions a decided and a left-out pair, can see in the list of models that two names or publishers are alike, and can notice that an added statement does not come back. Until all answers are handed in, labellers must not work out left-out statements or groups, by hand or with a script, and must not run the link calculation themselves. A labeller who did so says so in the declaration, which already asks about groupings. Amendment 4, D.3 then applies as before.
+
+**C. Consequences.**
+
+1. For the same answers to the remaining statements, these stay the same whatever the answers to left-out statements would have been: publisher groups, folds, coverage, recall, rescue, C1, the data gate, the decision and the H3 sample.
+2. These records can be shorter: the lists of statements and decisions; the list of rule 4 links; the reasons noted for a merge; the number of statements decided or unresolved and the list of unresolved pairs in the reports. If every unresolved pair of a library is a left-out one, the rows "unresolved pairs linked" for that library in the tables of coverage, results and permission counts are missing. If this holds for all libraries, that check is also missing from the decision file and the summary. These rows and this check would have repeated the main result exactly, because no group changes.
+3. Section 4 accepts a yes on a `base_model` row only together with a yes on a card or name statement about the same two repositories, and otherwise the script stops. For a left-out statement there is no answer, so this stop cannot arise there, although it could with the full list. For every statement that is decided, the rule and the stop stay as registered.
+4. Hiding passages (B.4) takes context away from the reader of a card and can hide a mention that the search did not list. A link missed in this way would leave too many publisher groups. P4 coverage could then be too high and the added value of static analysis too low. This limit is reported.
+5. The results summary gives the number of left-out statements and says that the list of rule 4 links is not a full list of stated relationships. The number is known only after tracing. For the listing, 1,650 of 4,356 statements remained.
+
+**What this amendment does not authorize.** Making the real labelling pages, committing the changed scripts and any AI rating of these statements each need a separate go-ahead.
+
+## Amendment 8 — A pair that nobody decides, calculated both ways
+
+**Date:** 30 December 2026. It applies from its approval, and only together with an approved Amendment 7.
+**Approved by:** Sara Bafna, sole author, in the project chat
+**Drafted by:** an AI model (Claude), which also knew the Experiment 1 results.
+**Results seen:** the Experiment 1 results were known, including that two pairs left unresolved there decide the Ultralytics verdict. The Experiment 2 listing, the number of link statements in it and the number of pairs that this amendment concerns (one) were known. The first tracing batch had run, with 11 files traced. When this text was written, no trace content, coverage or other result of Experiment 2 had been used for it, and no statement had been judged for Experiment 2. At the approval, on 30 December 2026 at 19:44:47 UTC, more was known. Tracing batches 1 and 2 had run, and batch 3 had been running since 19:27:19 UTC. The saved copy of the traces held 241 of the 1,170 listed files at 19:45:13 UTC. One further file had been refused with HTTP 401. It was counted as closed, and its repository, one of the 138 for Ultralytics, was left out. The analyzer had failed on the Transformers settings case at its memory limit of 13 GB, and no policy existed for that case. Scripts had read the saved traces to count them and to check that they are complete. Nothing in the traces was used for this text, which had been finished before batch 3 began. No statement had been judged for Experiment 2, and no coverage, rescue or other result of it had been calculated.
+**Status:** this rule is not preregistered. It was written after the Experiment 1 results and after the Experiment 2 listing. Every report of Experiment 2 says so.
+**Reason:** AI rated some pairs of repositories in Experiment 1. The author has seen those answers and may not decide these pairs. After Amendment 7, one such pair can still change a publisher group, and no third person is available to decide it. This rule needs no decision about the pair and treats both possible answers alike.
+**Applies to:** link rule 4 in the Experiment 2 dataset, and the part of Experiment 3 that uses its publisher groups. Experiment 1 is not affected.
+**Replaces:** for open pairs only, "Each then decides yes or no for every statement" in section 4, and in Amendment 4, D.2 the decision by two people and the waiting for them. It also replaces the use of a single set of publisher groups in sections 5 to 8, if there is an open pair.
+**Not changed:** the author decides no pair that AI rated. No AI answer is used. Every other statement on the list is decided independently by two people, as registered. The four link rules, sample, hypotheses, formulas, thresholds, data gate, order of the decision and Amendment 4, D.3 stay the same.
+
+**A. Terms and scope.**
+
+1. *First groups* and *left-out statements* have the meaning of Amendment 7.
+2. An *open pair* is two repositories of one library that AI rated under Amendment 2, that are both in the final Experiment 2 data, and that are not in one first group. A pair is counted for each library in which this holds.
+3. A script finds the open pairs after all files are traced and before any labelling page is made. If there is none, this amendment has no effect, there is one calculation, and the report says so. If there are several, part C is applied to every combination of linked and not linked.
+4. Open pairs are fixed at that point. If later human answers join the two repositories through others, both calculations give the same result. That is reported.
+
+**B. No decision, and what the labellers see.**
+
+1. Nobody decides a statement about an open pair. It is recorded as "not decided". It is not `unresolved`, because no two people disagreed about it.
+2. A statement about an open pair is on neither labelling page. Its passage is hidden in the cards like the other listed passages (Amendment 7, B.4). An added statement about one stays in the saved file, is not decided, and gets the same message as one about a left-out pair.
+3. *Locked* means that both labellers have handed in every page, including discussions, and that these files are recorded. Before that, no file, page, count, log, commit or message names an open pair or says which statements belong to it. The number of open pairs is known from this text. The number of statements not shown is given only as one sum, together with those of Amendment 7. The open pairs are covered by the check value described there.
+4. After locking, and before any coverage is calculated, the script writes the open pairs to `pilot/data/exp2/open_pairs.csv`, and they are committed with the links and groups.
+5. This is a rule, not a technical barrier. Someone who compares the sample with the public Experiment 1 files can find the pair. A quotation that is shown for another pair can also mention both of its names. Until locking, labellers must not try to find it, and must not run the link scripts themselves.
+
+**C. Two calculations.**
+
+1. *Not linked:* the links are those of rules 1 to 3 and of the final human answers. *Linked:* the same links and one more, between the two repositories of the open pair. Nothing else differs. Files, traces, P1, P2, P3, P5 and the class list of C1 are the same.
+2. For each calculation, publisher groups are built again from its links as in section 5, and everything that depends on groups is calculated again. This includes the folds and the leakage check, P4, P6 and C1 for each fold and their permission counts, coverage, recall, missing permissions, rescue and rescued groups, learned-only gain, coverage under leave-one-model-out, the upper limits and intervals, the data gate and the decision. The formulas, thresholds and random seed are the same.
+3. Every registered or amended check is also calculated both ways: the 59-entry core, two independent sources, all unresolved pairs linked, and without repositories of Experiment 1. In the check that links unresolved pairs, the open pair follows the calculation it belongs to.
+4. "Too narrow" is reported only if it holds in both calculations under every reading of Amendment 4, E.1. The two people label the causes of every permission that P4 misses in either calculation. The list does not say which calculation it comes from.
+
+**D. The decision.**
+
+1. The two calculations *agree* if the data gate has the same result and the Experiment 2 decision has the same label. Then this label is the Experiment 2 decision. If the gate is passed in neither, the results are descriptive, as in section 8. If it is passed in only one, D.2 applies.
+2. If they do not agree, no Experiment 2 decision is given. The report says: "No single decision: the outcome depends on a pair of repositories that nobody decided", and gives both outcomes with equal prominence. This is not "inconclusive", which keeps its registered meaning. It holds also if the two labels are "static analysis adds little" and "no benefit observed".
+3. If they agree but the numbers differ, the decision stands. Both sets of numbers are shown in every table and figure for that library, named "pair not linked" and "pair linked". Neither is called the main one. Text and abstract give both values. A statement about that library is made only if it holds in both.
+4. A check that gives different labels in the two calculations is reported with both. It does not withhold the decision, because section 8 gives checks no such power.
+5. A different set of qualifying libraries with the same gate and label is reported and does not withhold the decision.
+
+**E. Experiment 3.** Every step of Experiment 3 that uses publisher groups uses those with every open pair linked: which libraries have the minimum size, the H3 sample, and all policies learned without a group. Two possibly related models then do not count as two groups. H3 is calculated once. This is fixed before any model is chosen or loaded.
+
+**F. No later decision.** From the approval of this amendment, no human or AI decision about an open pair is added, whatever the results are.
+
+**G. Report.** The paper names the open pair after locking. It gives the reason, both calculations, the known direction of each and the effect of the rule on the decision, as in the disclosure text kept with this amendment.
+
+**Known effects.** Linking takes training data from both groups, so P4, P6 and C1 cover the same or fewer of their repositories. The policies for all other groups do not change in the main calculation. There, coverage and rescue move by at most 2 divided by the number of publisher groups when the pair is not linked. This limit does not hold for the check with two sources. On made-up data, linking usually lowered P4 coverage and, where it changed rescue, usually raised it. So neither calculation is neutral alone. Requiring agreement treats them alike and can only withhold a decision. It does not withhold every label equally often.
+
+**What this amendment does not authorize.** Changing or committing scripts, making real labelling pages, calculating coverage and running Experiment 2 or 3 each need a separate go-ahead.
+
+## Exploratory Addition 1 — Experiment 2: names, limits and a learning curve
+
+- **Date:** 30 December 2026
+- **Approved by:** Sara Bafna, sole author, in the project chat
+- **Applies to:** the report of Experiment 2, for the four model libraries, main analysis, publisher hold-out.
+- **Not changed:** hypotheses, thresholds, sample, grouping, P1 to P6, C1, the raw comparison of names and all decision rules. The registered decision is calculated and reported first, from the names as written. Everything below is **exploratory**. It is reported whatever it shows, and it cannot change, replace or qualify the verdict.
+- **What was known when this was written:** the Experiment 1 results; the Experiment 2 listing with its numbers of repositories and publishers; how PickleBall's analyzer behaves on made-up packages; PickleBall's published loading results; the names in PickleBall's published traces, where the two YOLOv5 repositories of Experiment 1 use the long form, and in the opening lines of its baseline YOLOv5 policy, which mixes both forms (preregistration, section 1); and a simulation with assumed rates. In that simulation, a true gain of zero with P4 coverage of 90% was labelled "inconclusive" in at least 97% of runs. That is the reason for parts A and C. No model file of the new sample had been downloaded or traced, and no publisher group, coverage or rescue of Experiment 2 existed. Static policies had been generated, but their content was not used here. At the approval, on 30 December 2026 at 19:44:47 UTC, more was known. Tracing batches 1 and 2 had run, and batch 3 had been running since 19:27:19 UTC. The saved copy of the traces held 241 of the 1,170 listed files at 19:45:13 UTC. One further file had been refused with HTTP 401. It was counted as closed, and its repository, one of the 138 for Ultralytics, was left out. The analyzer had failed on the Transformers settings case at its memory limit of 13 GB, and no policy existed for that case. Scripts had read the saved traces to count them and to check that they are complete. Nothing in the traces was used for this text, which had been finished before batch 3 began. A script had applied link rules 1 to 3 to the listed files to count link statements, so draft publisher groups had been calculated, but not the final ones. No statement had been judged for Experiment 2, and no coverage, rescue or other result of it had been calculated.
+
+**A. Gain per library, with its limit.** For each library with a P5 policy, these are shown together: the rescue in percentage points, the number of rescued groups k out of G, and the one-sided 95% Clopper-Pearson upper limit for k out of G. A group is rescued if P6 covers at least one of its repositories that P4 does not. The mean rescue can never exceed k/G, so the limit also bounds the expected rescue. This treats groups as independent and the policies as fixed. It holds for each library separately, without correction for four libraries. The registered interval for 20 or more groups stays beside it. A small limit is not called "adds little".
+
+**B. Names written in two ways.**
+
+1. *The problem.* PickleBall's paper (extended version, arXiv:2508.15987v1, section 6.3.2, "Namespace inconsistency") reports that some YOLOv5 and YOLOv11 models "use inconsistent naming conventions". Its example is a policy with `yolov5.models.common.Conv` and a model that asks for `models.common.Conv`. Our plan compares names exactly and did not explain this.
+2. *Effect on our numbers.* It can lower the rescue, because an analyzer name does not match the short name in a file. It can also raise it: P4 misses a permission that training files hold only under the other name, and P5 may have it as written.
+3. *Side calculation.* If a name starts with `yolov5.models.` or `yolov5.utils.`, the leading `yolov5.` is removed. No other name changes. This is applied to the requests of every file and to P1 to P6 and C1 alike, in all four libraries, before P4 is learned. Coverage, rescue and part A are then calculated again and shown beside the registered values as "without the yolov5 prefix".
+4. *Limits.* The rule was chosen because of a known failure of static policies, so it may favour them. It can also match a class of another project that uses the same short name. PickleBall's enforcer compares exact names, so this coverage does not show that a model would load. Older module paths inside Ultralytics are not mapped.
+
+**C. C1 in the main table.** C1 stands beside P6 in the main coverage and rescue tables, marked exploratory, with part A calculated for it as well. Two counts are added: repositories covered by P6 and not by C1, and by C1 and not by P6.
+
+**D. Learning curve.** It shows how coverage by P4 and P6 grows with the number of publishers learned from.
+
+1. For each library, 200 random orders of its G publisher groups are drawn with one `random.Random(20261227)`, started anew per library. For each order, every group, taken by ascending group name, gets one `random()` value, and the groups are sorted by that value.
+2. For each order and each held-out group, P4 is learned from the first n other groups in that order. P6 adds the unchanged P5. The sizes n are 0, 1, 2, 5, 10, 20, 40 and 80, where smaller than G − 1, and G − 1.
+3. The curve is the mean coverage over held-out groups, then over the 200 orders. It is shown as a mean only, without an interval or test. At n = G − 1 it must equal the registered P4 and P6 coverage, and at n = 0 that of P1 and P5. Otherwise it is not reported.
+4. It needs at least 5 groups and a P5 policy.
+
+**E. Permissions on a published list of dangerous names.**
+
+1. The list is `_unsafe_globals` in `picklescan/scanner.py` of picklescan 1.0.5 (PyPI wheel, SHA-256 `2abb3d4959a7ee9ccb1e1296db7c56f624bf6d345b93a0a9cf4185bc650dc2fd`). No later version is used.
+2. A permission is on the list if its full name can be split at a dot into a module and a name such that the module's entry is `*` or contains exactly that name. If the module has no entry of its own, a `*` entry of a parent module counts.
+3. For P1, P4, P5, P6 and C1, the number of different listed names is given separately for imports and for calls, as the lowest and highest number over the held-out groups. The listed names that are in P6 and not in P4 in at least one of these splits are printed. Names are used as written. For P1 the number is already known to be zero.
+4. The list was made for a scanner. A listed name is not proof of an attack, and zero listed names is not proof of safety. This count is not a security result.
+
+**What this addition does not authorize.** It changes no script and starts no step. The script for parts B to E is written, tested on made-up data and approved separately before any Experiment 2 coverage is calculated.
+
+## Amendment 9 — No human labelling: Experiment 2 exploratory, no causes in Experiment 1
+
+**Date:** 31 December 2026
+**Approved by:** Sara Bafna, sole author, in the project chat, 31 December 2026, 06:29 UTC
+**Drafted by:** an AI model (Claude), which also knew the Experiment 1 results.
+**Results seen:** the Experiment 1 results, the Experiment 2 listing and the number of its link statements were known. Nearly all files had been traced, and 11 repositories were known to leave the sample because a file was closed or could not be fully traced. A script had calculated provisional publisher groups from the listing (rules 1 to 3), to estimate the labelling work for Amendment 7; the number of remaining statements was reported from it. No Experiment 2 coverage had been calculated, no statement had been decided for Experiment 2, and nobody had read an Experiment 2 policy.
+**Status:** not preregistered. Written after the Experiment 1 results.
+**Reason:** the registered plan needs two people for two tasks: link rule 4, and the causes of missing permissions. The author decided to skip this labelling in every experiment. **The author recorded no reason.**
+**How it was decided:** on 30 December 2026, 20:09 UTC, the author chose a route without labelling. At 20:15 UTC the author chose instead that two people label everything. On 31 December 2026, 06:11 UTC, the author chose to skip the labelling. No Experiment 2 coverage existed at any of these times. The Experiment 1 results had been known since 29 December.
+**Not changed:** the Experiment 1 results and its H1 verdict, the hypotheses, sample, exclusions, policies P1 to P6 and C1, link rules 1 to 3, the definitions of coverage and rescue, and all thresholds. No AI and no automatic rule takes the place of the two people.
+
+**A. What this does to the earlier texts.**
+
+1. *Section 4, rule 4, and Amendment 4, D:* rule 4 is not carried out. The sentence "Without two people, no groups are fixed and Experiment 2 waits" is replaced by part B. There is still no AI fallback.
+2. *Amendments 7 and 8* were approved for the labelling on 30 December 2026. They stand in this file as a record and are not used. Amendment 8, E is replaced by part F.
+3. *Exploratory Addition 1:* only part B (names without the `yolov5.` prefix) and part C (C1 beside P6) are used, in both calculations of part B below. Parts A, D and E are not calculated, because they build on the registered groups or belong beside a registered result.
+4. *Amendment 4, A to C and E.2 to G* stay. For E.2, the repositories of Experiment 1 are counted separately. "Too narrow" (E.1) is not reported, see part I.
+
+**B. Two calculations.** Publisher hold-out for each of the four libraries, with groups built as in section 5:
+
+1. **Fewest links:** a shared publisher and link rules 1 to 3.
+2. **Most links:** the same links, and one between every two repositories of a statement on the rule 4 list. The list is the one that the public script makes. It includes pairs that AI rated in Experiment 1; the ratings are not used. This is a calculation, not a claim that the models are related.
+3. The Transformers settings case has no rule 4, so both calculations are the same there. It stays supporting evidence. Part J says which of its policies exist.
+4. Everything is repeated with the 59-entry core.
+5. Known beforehand: many listed pairs can join most publishers of a library into one group. With most links, P4 then learns little or nothing, the range is wide, and Experiment 3 may lose the library.
+
+**C. What is reported.** For each library and policy, the number of repositories that are covered in **both** calculations ("in every case") and in **at least one** ("at most"). A repository is *rescued in every case* if P6 covers it with most links and P4 misses it with fewest links. It is *rescued at most* if P6 covers it with fewest links and P4 misses it with most links. No answers can give more than this number, but it may not be reachable. The same is given for C1 in place of P6. The mean coverage and rescue over groups and the number of permissions that P6 adds are shown for both calculations.
+
+**D. Why these are limits.** The links that two people could confirm from the list lie between the two calculations. More links never add training data for a held-out repository. So its coverage by P4, P6 and C1 under any answers lies between the two, and P1, P2, P3 and P5 do not depend on links. This holds for each repository. It does **not** hold for the means over groups, because links also change the weight of each repository. It does not cover a relationship that the list missed, or one with a repository outside the sample.
+
+**E. What may be said.**
+
+1. **H2 is not tested as registered.** The report says so first. None of the labels "static analysis helps", "adds little", "no benefit observed" and "inconclusive" is given, and nothing is said about the data gate.
+2. Allowed are statements about this sample, such as: "Of the n repositories in library L, P6 covered k that P4 missed, whatever the answers to the listed statements would have been, and at most m." Both numbers are always given together. No library is called settled.
+3. No interval, upper limit or test is given, because the groups may not be independent.
+4. The word "exploratory" stands in the title of every table and figure, in the text and in the abstract.
+5. The two means are never called limits.
+
+**F. Experiment 3.**
+
+1. The groups and links of "most links" are used for the H3 sample, for every held-out policy and for the security tests. Two models that may be related then never count as two groups, and neither trains the policy that the other is tested with.
+2. H3 is exploratory. Neither "supported" nor "not supported" is given, and none is stored. The report gives the number of groups, D as a count, and the table of covered and loaded models. It gives no Fisher test, interval or limit.
+3. The minimum of 5 groups and 10 repositories decides who counts for a verdict. As there is no verdict, every library with at least 2 groups takes part. A library with one group is left out and named. If none has 2 groups, the H3 part is not run.
+4. Amendments 5 and 6 stay, without the parts that lead to a verdict. The second count of Amendment 6, B, with loads stopped by our own limits counted as failed, is also given, without a verdict.
+
+**G. Labelling later.** Whoever has seen the groups or the coverage can no longer label (Amendment 4, D.3). A later full analysis would need two other people. It would be reported as made after this result was known, and both would be shown.
+
+**H. Order.** The two sets of links and groups are committed before any coverage is calculated. Coverage is calculated twice from clean copies, and a second, separately written script must give the same numbers. All results are reported, whatever they show.
+
+**I. Causes of missing permissions.**
+
+1. Section 7 and Amendment 3 order two people to label the cause of each permission that P4 misses in Experiment 1. There are 49 such pairs of repository and permission. This is not done. It is a deviation from the registered plan, decided after the Experiment 1 results were known.
+2. The 49 pairs stay published without a cause in `pilot/results/exp1/missing_permissions.csv`. No percent agreement, kappa or count of causes is given. No AI label takes their place, and the paper does not say which cause is most frequent.
+3. The causes have no part in H1 or its verdict.
+4. For Experiment 2 no causes are labelled either. "Too narrow" is reported in no experiment.
+
+**J. Static policies of the settings case.**
+
+1. On 30 December 2026 the analyzer ran out of memory for this case with PickleBall's own setting, which allows Java 32 GB. The free machine has 15 GB. P2 failed in 5 of 5 attempts. P3 failed in 4, and the fifth was broken off by hand, so it has no complete record. P5 and P5 with the 59-entry core were not started. On other source code of the same size, a limit of 11 GB also ran out of memory.
+2. The attempts of section 11 are completed with unchanged settings, before the inputs are committed. P2 keeps its record. P3 gets a new set of at most 5, and the broken-off attempts are kept and reported. P5 and P5 with the 59-entry core get at most 5 each. A policy that fails 5 times is reported as missing.
+3. A missing policy, and P6 and rescue if P5 is missing, are called "not available" for this case and never zero. P1 and P4 are reported, and so is C1, whose class list needs only the source text and no analyzer.
+4. The case counts towards no decision (Amendment 4, F.4). The four model libraries have all their static policies.
+
+**What this amendment does not authorize.** Its approval starts nothing. Each of these needs a separate go-ahead: preparing the inputs (the attempts of part J, the class list, and both sets of links and groups), committing, pushing, calculating coverage, and starting Experiment 3. Whoever has seen the groups can no longer label.
+
+## Data Note 1 — Model cards of Experiment 2 are not published
+
+- **Date:** 31 December 2026
+- **Recorded by:** Sara Bafna
+- **What is left out:** the copies of 570 model cards that were read on 30 December 2026 for the link rules. Other people wrote them. 182 of them name no licence in their header (160 of these mention none at all), and 30 contain an e-mail address.
+- **What is published instead:** the revision and SHA-256 of every card, in `pilot/data/exp2/hf_snapshot/hf_metadata.json`, and `exp2_cards.py`, which downloads the cards and keeps only those with the recorded SHA-256. The short quotations in the list of link statements stay, because they are the evidence for the links.
+- **Effect:** none on the sample, links, groups or results. `exp2_first.py` still compares every card with its recorded SHA-256 before it calculates. If a card is later changed or removed at Hugging Face, a reader cannot repeat the step that makes the links, but can still use the published links and groups.
+- **Experiment 1:** its model cards were published earlier and are not changed by this note.
+- **What was known:** the links and groups existed. No coverage of Experiment 2 had been calculated.

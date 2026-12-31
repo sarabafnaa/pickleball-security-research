@@ -1,0 +1,66 @@
+{
+  "MidnightRunner/Ultralytics/b2121b71f6199e5ec9dc70ab534010b1019ccd7e/segm/deepfashion2_yolov8s-seg.pt": [
+    {
+      "at": "2026-12-30T20:49:59+00:00",
+      "counts": true,
+      "error": "MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256",
+      "time": 1798663799
+    },
+    {
+      "at": "2026-12-31T05:53:05+00:00",
+      "counts": true,
+      "error": "MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256",
+      "time": 1798696385
+    },
+    {
+      "at": "2026-12-31T06:55:42+00:00",
+      "counts": true,
+      "error": "MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256",
+      "time": 1798700142
+    },
+    {
+      "at": "2026-12-31T07:57:35+00:00",
+      "counts": true,
+      "error": "MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256",
+      "time": 1798703855
+    },
+    {
+      "at": "2026-12-31T08:59:34+00:00",
+      "counts": true,
+      "error": "MidnightRunner/Ultralytics/segm/deepfashion2_yolov8s-seg.pt does not have the recorded SHA-256",
+      "time": 1798707574
+    }
+  ],
+  "pyannote-community/speaker-diarization-community-1/8a527374977391da736e0daaef26855d949d9685/embedding/pytorch_model.bin": [
+    {
+      "at": "2026-12-30T21:05:33+00:00",
+      "counts": true,
+      "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
+      "time": 1798664733
+    }
+  ],
+  "pyannote-community/speaker-diarization-community-1/8a527374977391da736e0daaef26855d949d9685/segmentation/pytorch_model.bin": [
+    {
+      "at": "2026-12-30T21:08:36+00:00",
+      "counts": true,
+      "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
+      "time": 1798664916
+    }
+  ],
+  "zjl1998/speaker-diarization-community-1/c148fd16588dea4d50afdcd4c225ea5c50d7e769/embedding/pytorch_model.bin": [
+    {
+      "at": "2026-12-30T21:25:05+00:00",
+      "counts": true,
+      "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
+      "time": 1798665905
+    }
+  ],
+  "zjl1998/speaker-diarization-community-1/c148fd16588dea4d50afdcd4c225ea5c50d7e769/segmentation/pytorch_model.bin": [
+    {
+      "at": "2026-12-30T21:28:08+00:00",
+      "counts": true,
+      "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
+      "time": 1798666088
+    }
+  ]
+}

@@ -1,0 +1,5852 @@
+[
+  {
+    "file": "pytorch_model.bin",
+    "repository": "13fragments/ner-german-historic-large",
+    "revision": "d164b182346abadef152e09d67a209c95ef797c7"
+  },
+  {
+    "file": "detector.pt",
+    "repository": "22f3003138/dlp-w10-mosquito",
+    "revision": "1db899a3e769c9e62416963d9fd67fa825945ae9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "4evergr8/pyannote-segmentation-3.0",
+    "revision": "e936d9173d56ec5fa0c17fa1f88e976409dea9c0"
+  },
+  {
+    "file": "player_detection_best.pt",
+    "repository": "aabyzov/easychamp-player-detection-yolov8",
+    "revision": "fe4efaee8b887bbff6a637e666b9591a24b89bfc"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aammari/tars-few-shot-classification-pbsp-p2-q1",
+    "revision": "85caab52939566ac5df25165d5953b5c0e81e2e1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "aaraki/vit-base-patch16-224-in21k-finetuned-cifar10",
+    "revision": "63acc43bab8617ad96b6a9cc35760802ba495fa1"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aavvmm/pru1",
+    "revision": "72cfdfbec8a731cc4caca7ecfea10a88299d7ab3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "abid/indonesia-bioner",
+    "revision": "4b3285f891abfb17fea4ddcb1fda3d6a8ce82b85"
+  },
+  {
+    "file": "best.pt",
+    "repository": "AdamCodd/yolo11n-face-age",
+    "revision": "410bdd84fa762b6aa550ef73bd57865a2d30be37"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aehrm/droc-character-recognizer",
+    "revision": "01e70c698d766d5f60bc5a92bb42028c6d6f452d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aehrm/redewiedergabe-freeindirect",
+    "revision": "efa1a88d1d62ef8fe94533429be0384e75c24f98"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aehrm/redewiedergabe-reported",
+    "revision": "57bd610e96c2db14dc24d9b7b8e5880f8bc4b09e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "aglazkova/bart_finetuned_keyphrase_extraction",
+    "revision": "cbb80befa19a2318e2380081c72d4f78f6a16ae9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "AhmedTaha012/Hadith-ner",
+    "revision": "6bb03d2fc6438083f970d223898e3f368f527eb0"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ahmetbagci/bert2bert-turkish-paraphrase-generation",
+    "revision": "27c023c0e5bdcf1067c38093c88411c488e4e382"
+  },
+  {
+    "file": "x416_ft_crazing.pt",
+    "repository": "AiCBL/neu-x811-defect-detection",
+    "revision": "4010dcb6ce0832683c6652373e4357f683baf724"
+  },
+  {
+    "file": "x416_ft_v2.pt",
+    "repository": "AiCBL/neu-x811-defect-detection",
+    "revision": "4010dcb6ce0832683c6652373e4357f683baf724"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "airesearch/wav2vec2-large-xlsr-53-th",
+    "revision": "3155938c549b23eee16b1d4b55dcb161b7fe4bcf"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "Akitsuyoshi/tictactoe-yolo",
+    "revision": "cd174406ab7f0b5cab749da58cc2ff43752dec1e"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "Akitsuyoshi/tictactoe-yolo",
+    "revision": "cd174406ab7f0b5cab749da58cc2ff43752dec1e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "alanakbik/ner-bpe-v0.12.0",
+    "revision": "519353e56217db325c6d63e5e2ae656a1a8137d7"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "alanakbik/ner-gensim",
+    "revision": "0330defae0d07346f0f92d25682a23371a88552a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "alanakbik/test-push-public",
+    "revision": "e41a47a50091667fdee3ad89adab7b98f57ffb2f"
+  },
+  {
+    "file": "best_checkpoint.pt",
+    "repository": "aliffatulmf/SmokeGuardModel",
+    "revision": "ae84cff3645471ccd5bec73366b1baa887f4b778"
+  },
+  {
+    "file": "last_checkpoint.pt",
+    "repository": "aliffatulmf/SmokeGuardModel",
+    "revision": "ae84cff3645471ccd5bec73366b1baa887f4b778"
+  },
+  {
+    "file": "yolo_v3det.pt",
+    "repository": "allen546/beekeeper-robot-detector",
+    "revision": "47e6b22c6227ad986eb56345f8c4bc2083584110"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "allenai/tk-instruct-small-def-pos",
+    "revision": "218ff6484dcc6bfb8bd630a799eae0cfdb01c4bc"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "alphamerian/segmentation-3.0",
+    "revision": "6000cd0841b7dbe20393537b248f4f91cf8a16ff"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "alphamerian/wespeaker-voxceleb-resnet34-LM",
+    "revision": "f8de726262322ce215c4f88408ea5651e5a5a840"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "alvaroalon2/biobert_diseases_ner",
+    "revision": "0a4ed7dd4fd3e6db7229e5b801b70eefcb253759"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Alvenir/bert-punct-restoration-da",
+    "revision": "922d3021a7f7533bb094ea7fba8e26b640586c52"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "AMR-KELEG/Sentence-ALDi",
+    "revision": "78a80ed2c7f2af01f7edb06605e167c7a99debd0"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "amrul-hzz/watermark_detector",
+    "revision": "6d5ae470f2df770cd0ba15a9a0ae82d34e6fe1d8"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "amtam0/timer-ner-en",
+    "revision": "c89664191fc6fcc9ab0755b487610121b5d171d4"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "amtam0/timer-ner-fr",
+    "revision": "d4c6f9038f0d6a969f6b5cbb67ece4de30960252"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "andrewt-cam/bert-finetuned-animacy",
+    "revision": "68db52992f2b6b7169b731cca48b81a111f06936"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "anilbs/segmentation",
+    "revision": "f260c50985ba622b2e3da834e70d7d33cac8a1f5"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "AntoineMC/distilbart-mnli-github-issues",
+    "revision": "e03f5accf460ee557dbe5184003c908b25c013ff"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "apanc/russian-sensitive-topics",
+    "revision": "a5deed3c020f78a0ddb404b86609e2cf5693c3f1"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "apanoush/speaker-diarization-community-1",
+    "revision": "af1b615a1b90ff8d617d75559b989ba5cac2f7c9"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "apanoush/speaker-diarization-community-1",
+    "revision": "af1b615a1b90ff8d617d75559b989ba5cac2f7c9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "artfan123/resnet-18-finetuned-ai-art",
+    "revision": "8176dbc9aac777a23c55d69fc56c00f576026ea0"
+  },
+  {
+    "file": "model.pt",
+    "repository": "arthors/carwin-element-detection",
+    "revision": "2d7d9e6b6e189c27b22601e206c1474e8c8e928f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "aryantyagiase/yolov8-fire-smoke-detection",
+    "revision": "4adc31e5869136b85a4bcd0e91ebc5f9fdd3c2ce"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "aTrain-core/speaker-detection",
+    "revision": "027e7a80b40a5e3e69cb83ccf901725b59a4063d"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "aTrain-core/speaker-detection",
+    "revision": "027e7a80b40a5e3e69cb83ccf901725b59a4063d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Aukelly/diarizen-wavlm-large-s80-md",
+    "revision": "2b125d0cd094d8678ebfd072785cb53576fb2d1c"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "avichr/heBERT",
+    "revision": "01566c04aa226325662d5054331458e14ef3ede1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "avichr/heBERT_sentiment_analysis",
+    "revision": "022c0d00fc26288c25c0b9f5389d7f0991f93de2"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Awais05/leaftrack-yolo11n-seg",
+    "revision": "214411a438007f27c6ca4007c9f2068ec36bc206"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Awais05/leaftrack-yolo11s-seg",
+    "revision": "cc7a6625450b353bc9d5e9db684429607a6d0362"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ayameRushia/bert-base-indonesian-1.5G-sentiment-analysis-smsa",
+    "revision": "89fa5baac367b63b27cf5240552add8649fe0a91"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aymurai/anonymizer-beto-cased-flair",
+    "revision": "47504e5c2fc4fcaefde74f67f5330d7a40256510"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "aymurai/flair-ner-spanish-judicial",
+    "revision": "d6dfe281b29d86bec77f1a711f5484806af5f431"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "AyoubChLin/ESG-bert-BBC_news",
+    "revision": "938fbd1695434744261a7860c9aa827d5f80251b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "bagassdss/Example_FakeNews",
+    "revision": "8c694cef2f7870ba56f9554197e852dc02ddf3ce"
+  },
+  {
+    "file": "best.pt",
+    "repository": "baskarmother/yolov8-ppe-construction",
+    "revision": "3213ed51de90cbc76e577e6944e84f7c74343526"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "bavarian-nlp/flair-barner-wiki-coarse-gbert-large",
+    "revision": "08c7fc909b2b5e87f92606c926168514ffaf3a34"
+  },
+  {
+    "file": "camo-person-yolo.pt",
+    "repository": "bbopen/camo-person-yolo",
+    "revision": "bb6b5f9fc4348a7c02f7a3dac30995a26a2fab38"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "beargreen/speaker-diarization-community-1",
+    "revision": "13dec0e41de6b8ac6621177371272cdd731c012e"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "beargreen/speaker-diarization-community-1",
+    "revision": "13dec0e41de6b8ac6621177371272cdd731c012e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "beclab/embedding",
+    "revision": "b2d21ba6536341e3bc0fd26df46099282387580d"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "beclab/speaker-diarization-community-1",
+    "revision": "e309b6b270a7f253bb81b0551d7ad40802838fe5"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "beclab/speaker-diarization-community-1",
+    "revision": "e309b6b270a7f253bb81b0551d7ad40802838fe5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "befuturepl/embedding",
+    "revision": "e69e0a43207ea6018df820aed97ca53e8d05dc5c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "befuturepl/segmentation",
+    "revision": "53dca2012063dd1fc0db2b5d46f7a48fc34a2898"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "beki/flair-pii-distilbert",
+    "revision": "20fb59f1762edcf253bce67716a94a43cb075ae6"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "benevanoff/spanglish-upos",
+    "revision": "96186da4a185d060f03f47058729023adb6401de"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "benjamin/wtp-canine-s-12l",
+    "revision": "2ae00cd493ec7867203799acfa49352c689f87de"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "benjamin/wtp-canine-s-12l-no-adapters",
+    "revision": "94ec974d8b98df8ffb16d964fea3036366109975"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "benjamin/wtp-canine-s-1l",
+    "revision": "6ced691ccdf8c510a4e7ab3e6627406bed104133"
+  },
+  {
+    "file": "BMD_Watermark_n.pt",
+    "repository": "BitcrushedHeart/bmd_watermark_n",
+    "revision": "de04b81fcdab38b3106988686769202c9be50d07"
+  },
+  {
+    "file": "pipeline/embedding/pytorch_model.bin",
+    "repository": "Bohemian-self/Pyannote-Speaker-Diarization-Community-1-Finetune-Cantonese",
+    "revision": "e633699f21d2b793f64ffe147f5e81642adfb64c"
+  },
+  {
+    "file": "pipeline/segmentation/pytorch_model.bin",
+    "repository": "Bohemian-self/Pyannote-Speaker-Diarization-Community-1-Finetune-Cantonese",
+    "revision": "e633699f21d2b793f64ffe147f5e81642adfb64c"
+  },
+  {
+    "file": "yolo26m_obb_16class_aug.pt",
+    "repository": "boscochanam/circuit-component-detector",
+    "revision": "931b16d5123eef3900992cbeec2728c45d16a7d4"
+  },
+  {
+    "file": "ball11n.pt",
+    "repository": "boxerab/gst-python-ml-football",
+    "revision": "6ff6c36efe5d319d53dde44b2a93377caba74172"
+  },
+  {
+    "file": "football.pt",
+    "repository": "boxerab/gst-python-ml-football",
+    "revision": "6ff6c36efe5d319d53dde44b2a93377caba74172"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "BSC-LT/NextProcurement-NER-Spanish-UTE-Company",
+    "revision": "08e172a375ee01cf54d6d7c346d2a490973cef7e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "BUT-FIT/diarizen-meeting-base",
+    "revision": "5703e6d927305c1d661d03d62cce32e7af777cb2"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "BUT-FIT/diarizen-wavlm-large-s80-md",
+    "revision": "6285693ddd5b38e8229acb93f864f3d04a82bee1"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "BUT-FIT/diarizen-wavlm-large-s80-md-v2",
+    "revision": "027b3e221b9d81dce2be794084f1dbd3ba2da403"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CAiRE/SER-wav2vec2-large-xlsr-53-eng-zho-all-age",
+    "revision": "943315a58185b7b9098b892999128f60207ae49d"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment",
+    "revision": "b0df630d23e5aa5f8a326017605337f6d0863ecd"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CAMeL-Lab/bert-base-arabic-camelbert-mix-ner",
+    "revision": "40b8059a6f3bfbb49d64038e131f49b93cc37417"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment",
+    "revision": "6ef16021f303c8a2bac02fd5af16601593e665d2"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CAMeL-Lab/bert-base-arabic-camelbert-msa-sentiment",
+    "revision": "d383f6d3a1fd2aa63c99186b0155ed4258eb512f"
+  },
+  {
+    "file": "pallet_yolo26m_pose_ft.pt",
+    "repository": "CanelE452/pallet-pose-yolo26m-ft",
+    "revision": "c508ef939d2995db391b78fc33038959962e0637"
+  },
+  {
+    "file": "pallet_yolo26n_pose_ft.pt",
+    "repository": "CanelE452/pallet-pose-yolo26n-ft",
+    "revision": "1d119e672c2c62429fb871aba3509e927712620d"
+  },
+  {
+    "file": "pallet_yolo26n_pose_livegt.pt",
+    "repository": "CanelE452/pallet-pose-yolo26n-livegt",
+    "revision": "5bd69c5c199bafcc4789fbd676eaea585535626a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "chavinlo/alpaca-native",
+    "revision": "bfe7a7a3e70aefc0909598fa56212c95ec5bcc8b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ChoLuckyHexSexySuccubusQueen135Age/simplemobilesystem-sexyGPT-Uncensored",
+    "revision": "9a48b0ffef31f005b1fcbf98ac2cc364cf5295e4"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "christian-phu/bert-finetuned-japanese-sentiment",
+    "revision": "d5bdcb2a681719bcddb3532d4aa60e1d5797f051"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "circulus/canvers-en2ko-v1",
+    "revision": "8b1fcda956a0c0522c9e52bf623fd2277e4d67c7"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "circulus/canvers-ko2en-v1",
+    "revision": "7d4edd67485e5d7472288973f5411d9c8310afab"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "circulus/vits-age-gender-detect",
+    "revision": "4d62f08e44d413a8ee8dc4a5e233773eb855c771"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "clarin-knext/morpho-flair-agp",
+    "revision": "e06de785c4bc9b6714da30fc8ce6dc36b89d3812"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "clarin-knext/morpho-flair-chunk",
+    "revision": "34055b7cfdcd50c3949f2371f84f474992205e1a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "clarin-knext/morpho-flair-pos",
+    "revision": "0e04b865f1407df818538f25c39173298a0a9fc5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "clisi2000/flairmodel",
+    "revision": "714fc8eb1e0d2d60011c1ce42d5b99078ff4c2f2"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "CLTL/MedRoBERTa.nl",
+    "revision": "4f37b95ffad4a6333e9d5b86a9970183052d34c6"
+  },
+  {
+    "file": "vintagereality-1.0.pt",
+    "repository": "cmahnke/vintagereality",
+    "revision": "cc2218f16b939ba91203d8e58fa0bec372155002"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "cnicu/t5-small-booksum",
+    "revision": "0169a67dc4873b529ca3612bdc9d79365632816a"
+  },
+  {
+    "file": "yolov5s.pt",
+    "repository": "CodyLiu/checkThat_YOLOv5",
+    "revision": "fa70fe851a309271f02c4a1b033803b835579ee4"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "collinbarnwell/pyannote-segmentation-30",
+    "revision": "f47575fb2e9be1f0b93981209ea5cba0512b3acb"
+  },
+  {
+    "file": "best.pt",
+    "repository": "corzent/yolo11x_watermark_detection",
+    "revision": "796a3b58a1121f20c5976d59314baea3db659a66"
+  },
+  {
+    "file": "best.pt",
+    "repository": "corzent/yolov12x-dino3-watermark-detection",
+    "revision": "6c5a4d9c66cb7af3e3d360f05377a4e3160af211"
+  },
+  {
+    "file": "finetune-a-v1/yolo11n-ball-original.pt",
+    "repository": "CourtRef/ece-253-models",
+    "revision": "d8f147cdfb9c66092e9b39032519a8e86351b74c"
+  },
+  {
+    "file": "last.pt",
+    "repository": "cpnlab/YOLOR",
+    "revision": "8f663800343a41c9843f96f268e72df3029bb15c"
+  },
+  {
+    "file": "last.pt",
+    "repository": "cpnlab/YOLOR-5GBS",
+    "revision": "735ee61fe668134e96927c3d54778d84767a20bf"
+  },
+  {
+    "file": "last.pt",
+    "repository": "cpnlab/YOLOR-radio",
+    "revision": "b3cdd9c1deb71cb363a13d0beefb1fa6669f9d3a"
+  },
+  {
+    "file": "matched_rgb/weights/best.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "matched_rgb/weights/last.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "matched_thermal/weights/best.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "matched_thermal/weights/last.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "rgb/weights/best.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "rgb/weights/last.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "thermal_merged/weights/best.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "thermal_merged/weights/last.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "thermal_original/weights/best.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "thermal_original/weights/last.pt",
+    "repository": "cpraschl/bambi-models",
+    "revision": "2230399f9b106f38a51e0d40e1c93e82a22dbf22"
+  },
+  {
+    "file": "detector_1k_rgb.pt",
+    "repository": "cpraschl/bambi-orthographic-detectors",
+    "revision": "be65f3493126a027d7db3ba3a11b95d5482c3dc4"
+  },
+  {
+    "file": "detector_1k_thermal.pt",
+    "repository": "cpraschl/bambi-orthographic-detectors",
+    "revision": "be65f3493126a027d7db3ba3a11b95d5482c3dc4"
+  },
+  {
+    "file": "detector_2k_rgb.pt",
+    "repository": "cpraschl/bambi-orthographic-detectors",
+    "revision": "be65f3493126a027d7db3ba3a11b95d5482c3dc4"
+  },
+  {
+    "file": "detector_2k_thermal.pt",
+    "repository": "cpraschl/bambi-orthographic-detectors",
+    "revision": "be65f3493126a027d7db3ba3a11b95d5482c3dc4"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "crangana/trained-gender",
+    "revision": "5cdda77753659b5a2910b793914f6edf98fc9600"
+  },
+  {
+    "file": "models/line_model_best.pt",
+    "repository": "crusnic/BN-DRISHTI",
+    "revision": "35b9999c6871b32fb5c23cbeafb993dd04eb5864"
+  },
+  {
+    "file": "models/word_model_best.pt",
+    "repository": "crusnic/BN-DRISHTI",
+    "revision": "35b9999c6871b32fb5c23cbeafb993dd04eb5864"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "csebuetnlp/banglat5_banglaparaphrase",
+    "revision": "dfa545cd623b80c87e8f28488b70d4c8b06b0560"
+  },
+  {
+    "file": "segmentation-3.0/pytorch_model.bin",
+    "repository": "csukuangfj/pyannote-models",
+    "revision": "c720e69db964bcea299d41fef9093c7c374b7ed3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "daanshil/pyannote-seg-afr-childspeech-ft",
+    "revision": "c1b562f2ed2647ef0da94d01116fbf2fd4e3b3de"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "DamarJati/face-hand-YOLOv5",
+    "revision": "0fc3727ab0e629de11ce6f6d5fddc6506d32794d"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "DamarJati/face-hand-YOLOv5",
+    "revision": "0fc3727ab0e629de11ce6f6d5fddc6506d32794d"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "DanieClar/stillscript-speaker-diarization-community-1",
+    "revision": "1f89d99ad83201c3fb7f504be2c4c0b5e6135359"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "DanieClar/stillscript-speaker-diarization-community-1",
+    "revision": "1f89d99ad83201c3fb7f504be2c4c0b5e6135359"
+  },
+  {
+    "file": "01-yolo11n-640/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "02-yolo11n-640/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "03-yolo11n-640/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "04-yolo11n-640/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "05-yolo11n-640/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "06-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "07-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "08-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "09-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "10-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "11-yolo11n-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "12-yolo11s-1024/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "13-yolo11n-1024-augexp/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "14-yolo11n-1024-augexp/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "15-yolo11n-1024-augexp/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "16-yolo11s-1024-augexp/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "17-yolo11s-1024-augexp/best.pt",
+    "repository": "darkdwine/yolo11-doc-layout-research-papers",
+    "revision": "8650ef0159f15d1059ec9226d48b8ec0d46aaca2"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Darkmachine/FrenchNer",
+    "revision": "695e0b58a65d813c1e197838a4349bf4753564d2"
+  },
+  {
+    "file": "train/Pre Evolve/weights/best.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/Pre Evolve/weights/last.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/exp6/weights/best.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/exp6/weights/last.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection2/weights/best.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection2/weights/last.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection_m_896_v112/weights/best.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection_m_896_v112/weights/last.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection_m_896_v132/weights/best.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "train/ppe_detection_m_896_v132/weights/last.pt",
+    "repository": "DarthRegicid1/YOLOv5_PPE-Detection",
+    "revision": "4789039c313a638f0e96ab7b838cdd339b4cc1a8"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "daspartho/prompt-extend",
+    "revision": "d6573fca022ae35e23a644afad4edc4ac27ff4d2"
+  },
+  {
+    "file": "base_models/yolo/yolo26n.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "base_models/yolo/yolo26x.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "base_models/yolo26n-pose.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "dkkd_detection/dkkd_yolo2/weights/best.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_detection/id_card_corner_detection_smoke_cpu/weights/best.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_detection/id_card_corner_detection_smoke_cpu/weights/last.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_pose/id_card_corner_pose/weights/best.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_pose/id_card_corner_pose_mps_candidate_416/weights/best.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_pose/id_card_corner_pose_mps_candidate_416/weights/last.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_pose/weights/best.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "id_corner_pose/weights/last.pt",
+    "repository": "dathuynh1108/yolo-vietnamese-id-detection",
+    "revision": "2c68e12ec8043eace96e03dfdb4925a469aba4eb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dbmdz/flair-clef-hipe-german-base",
+    "revision": "1bd0a25e12823de125082e5bc70ff5c818f237d3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dbmdz/flair-historic-ner-lft",
+    "revision": "2fd768298649e436b0d50b1f3b299770cdb7471b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dbmdz/flair-historic-ner-onb",
+    "revision": "99c1e7122a688aae8a1f45f875207a358bb109d0"
+  },
+  {
+    "file": "diarization/embedding/pytorch_model.bin",
+    "repository": "deAPI-ai/whisper-large-v3-ct2",
+    "revision": "4f7b24ee99e0e6d008033fe9a6bcf9edb333b5af"
+  },
+  {
+    "file": "diarization/segmentation/pytorch_model.bin",
+    "repository": "deAPI-ai/whisper-large-v3-ct2",
+    "revision": "4f7b24ee99e0e6d008033fe9a6bcf9edb333b5af"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "DeepChem/ChemBERTa-77M-MLM",
+    "revision": "ed8a5374f2024ec8da53760af91a33fb8f6a15ff"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "DeepChem/ChemBERTa-77M-MTR",
+    "revision": "66b895cab8adebea0cb59a8effa66b2020f204ca"
+  },
+  {
+    "file": "best.pt",
+    "repository": "deni1000/yolo26-text-bubble-detection",
+    "revision": "87b52f8ec98b13dac08ba1f87aecef3548815470"
+  },
+  {
+    "file": "best_small.pt",
+    "repository": "deni1000/yolo26-text-bubble-detection",
+    "revision": "87b52f8ec98b13dac08ba1f87aecef3548815470"
+  },
+  {
+    "file": "last.pt",
+    "repository": "deprem-ml/Binafarktespit-yolo5x-v1-xview",
+    "revision": "592746e1aef205720995c4f32d6ab98aec1ae16e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dereklvlv/embedding",
+    "revision": "7397a0bd4b9b9bad5a912260ade78653a9759bce"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dh-unibe/hgb-ner-v1",
+    "revision": "226fca45bf88ddcb08ada571c382bfe6f2784f7d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dh-unibe/hgb-ner-v2",
+    "revision": "9c9e1cdbf1f1523a4561c45b1b57a1eb9a45e34d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dh-unibe/koenigsfelden-ner-v1",
+    "revision": "27cd84241a71d84cd8e2029ad17ea74bb709cdb8"
+  },
+  {
+    "file": "aim_policy_v2_best.pt",
+    "repository": "dhaiwat10/cs2-ai",
+    "revision": "6abaee38d1af195037e9f468029f17ebefa44785"
+  },
+  {
+    "file": "pose_detector_v2_best.pt",
+    "repository": "dhaiwat10/cs2-ai",
+    "revision": "6abaee38d1af195037e9f468029f17ebefa44785"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "dkagramanyan/ner-dutch-flair-endpoint",
+    "revision": "bf2c61e817785854c67a9d9364c94b33a465143f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "drewThomasson/segmentation",
+    "revision": "717b9437d985130e098a7dbe026464157f8955f3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "DroolingPanda/segmentation-3.0",
+    "revision": "f22df52b1782b4a5671dc4b9f98ae2d09d5ea2f2"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "DroolingPanda/speaker-diarization-community-1",
+    "revision": "6e74c356c4b42a54cf375dd154b0f48df5b0eaeb"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "DroolingPanda/speaker-diarization-community-1",
+    "revision": "6e74c356c4b42a54cf375dd154b0f48df5b0eaeb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "DroolingPanda/wespeaker-voxceleb-resnet34-LM",
+    "revision": "0457c4596e1c8c4dba4605ebfba0fe07e2d2a3bd"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "dstefa/roberta-base_topic_classification_nyt_news",
+    "revision": "844504749650b0394fff86267731d9885ba3d7b2"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "DTAI-KULeuven/robbert-v2-dutch-sentiment",
+    "revision": "bb4e1466d94f15534e792fc6870040e024000432"
+  },
+  {
+    "file": "best.pt",
+    "repository": "duartepcruz/forest-guardian-yolov8-seg",
+    "revision": "fab776833e9ce5f65a202ffddb98777f0c0f105d"
+  },
+  {
+    "file": "models/crossing(cbam)/weights/best.pt",
+    "repository": "duj626/crosswalk-traffic-light-detection",
+    "revision": "066916ad0f91995c6bf0fffa85aaad04a7a4dd5f"
+  },
+  {
+    "file": "models/signal(se)/weights/best.pt",
+    "repository": "duj626/crosswalk-traffic-light-detection",
+    "revision": "066916ad0f91995c6bf0fffa85aaad04a7a4dd5f"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ealvaradob/bert-finetuned-phishing",
+    "revision": "fa8fb73a007174c410ab7160d4e4c6e6b8d998d4"
+  },
+  {
+    "file": "best.pt",
+    "repository": "EddyPhyanqz/PedWalk-Yolo",
+    "revision": "48c0982ffc25275aac3e31cc3a1448cdf0cc50da"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "eek/segmentation",
+    "revision": "540db3b5763b2d83fe78f20f62194c550b071cb7"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "eek/wespeaker-voxceleb-resnet293-LM",
+    "revision": "3679327c1609c6d5f9119be8261de033b76a0386"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ehsanaghaei/SecureBERT",
+    "revision": "3a47918dd874e5c769efd152b51c5756a953fb67"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ehsanaghaei/SecureBERT_Plus",
+    "revision": "85a7ab3c9013ef77d38a73b52e5a87293301d543"
+  },
+  {
+    "file": "yolo11l-pose.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11l-seg.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11l.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11m-pose.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11m-seg.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11m.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11n-pose.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11n-seg.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11n.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11s-pose.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11s-seg.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11s.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11x-pose.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11x-seg.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "yolo11x.pt",
+    "repository": "Emperor2004/YOLO11",
+    "revision": "f86e615ef8c9d7d96d764b22c68958b0d173409f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "engdarwish/drone-detection-yolov5",
+    "revision": "dbd4a5e295bb81612ca59189fbdcb591d8e608b6"
+  },
+  {
+    "file": "models/yolov11.pt",
+    "repository": "EngJamesO/pothole-detector",
+    "revision": "73812508005f777f67e00f4959f8a1e4c752de81"
+  },
+  {
+    "file": "models/yolov12n.pt",
+    "repository": "EngJamesO/pothole-detector",
+    "revision": "73812508005f777f67e00f4959f8a1e4c752de81"
+  },
+  {
+    "file": "models/yolov8-fpn.pt",
+    "repository": "EngJamesO/pothole-detector",
+    "revision": "73812508005f777f67e00f4959f8a1e4c752de81"
+  },
+  {
+    "file": "models/yolov8n.pt",
+    "repository": "EngJamesO/pothole-detector",
+    "revision": "73812508005f777f67e00f4959f8a1e4c752de81"
+  },
+  {
+    "file": "models/yolov9c.pt",
+    "repository": "EngJamesO/pothole-detector",
+    "revision": "73812508005f777f67e00f4959f8a1e4c752de81"
+  },
+  {
+    "file": "10_tr_detr_l_revisado_sem_zoom_filtrado_degradado_escala_alinhada/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "11_tr_detr_l_revisado_com_zoom_filtrado_degradado_escala_alinhada/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "12_yolo26n_aluno_combinado_pseudo_labels_correto/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "13_tr_detr_l_degrad_escala_alinhada_padding_preto/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "14_tr_detr_l_degrad_cut_epoch_60/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "15_tr_detr_l_cut_experimento_2_sem_dark/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "16_yolo26n_pseudo_conf030/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "17_yolo26n_pseudo_conf035/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "18_yolo26n_pseudo_conf030_seed1/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "19_yolo26n_pseudo_conf045_seed1/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "1_yolo26l_completo/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "20_yolo26n_pseudo_conf045_seed2/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "21_yolo26n_pseudo_conf030_seed2/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "22_yolo26n_pseudo_conf045_seed0/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "23_yolo26n_exp1_batch8_seed0/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "24_yolo26n_pseudo_conf30_seed0/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "25_yolo26n_exp1_batch8_seed2/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "26_yolo26n_exp1_batch8_seed1/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "2_yolo26l_filtrado/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "3_rt_detr_l_filtrado/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "4_yolo26l_degradado_completo/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "5_yolo26l_degradado_completo_escala_alinhada/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "6_rt_detr_l_filtrado_degradado_escala_alinhada/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "7_tr_detr_l_filtrado_degradado/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "8_yolo26n_aluno_baseline_combinado_allan/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "9_yolo26n_aluno_combinado_pseudo_labels/best.pt",
+    "repository": "erlanliraa/aedes-tcc-weights",
+    "revision": "e6d27ed67aeba48e73211d00062cc7cca4e423b7"
+  },
+  {
+    "file": "yolo11s_seg_1280.pt",
+    "repository": "ethan0502/ttpla-yolo11-seg",
+    "revision": "dbd7c5eda13e12166462c69ab3024744d24c1ad6"
+  },
+  {
+    "file": "yolo11s_seg_ft640.pt",
+    "repository": "ethan0502/ttpla-yolo11-seg",
+    "revision": "dbd7c5eda13e12166462c69ab3024744d24c1ad6"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "euclaise/falcon_1b_stage2",
+    "revision": "c12e9292e69ed01e9e400b3b66869bedb04882d1"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "everyscribe/diarizen-wavlm-base-s80-md",
+    "revision": "f2ac4d2756d8973cf019014b162277fd0f6371ba"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "FatihC/swin-tiny-patch4-window7-224-finetuned-eurosat-watermark",
+    "revision": "564f97fad9806947ae08b2ebcc4c07fc6a59677c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "fatymatariq/pyannote-wespeaker-voxceleb-resnet34-LM",
+    "revision": "27e702798710e6a63dc878ecf71443697abbffff"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "fatymatariq/segmentation-3.0",
+    "revision": "e1b969733a51a05eb785042b84ee22a41fbdc23d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "fatymatariq/wespeaker-voxceleb-resnet34-LM",
+    "revision": "b48dbc7328d5bf48201060f8c19c2588bb40f124"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "fazahmz/nps-tag-classifier",
+    "revision": "b3653a615644a082673ec1788204d98bc1e35473"
+  },
+  {
+    "file": "yolov5n-cls.pt",
+    "repository": "fcakyon/yolov5n-cls-v7.0",
+    "revision": "3c8ab229e0cd3bb3663708f6e2491dec5c59533a"
+  },
+  {
+    "file": "yolov5n-seg.pt",
+    "repository": "fcakyon/yolov5n-seg-v7.0",
+    "revision": "c82134cf40e7a118dd6ce97a51b41f8bee7a7ac5"
+  },
+  {
+    "file": "yolov5n.pt",
+    "repository": "fcakyon/yolov5n-v7.0",
+    "revision": "e63eb5a3061a09a639094279fd5082bc51d8a019"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Finnish-NLP/wav2vec2-xlsr-300m-finnish-lm",
+    "revision": "5ba6a32f063b1f9e866057fd9dd5a93be8f8516e"
+  },
+  {
+    "file": "best.pt",
+    "repository": "FishingROV/scallop_yolov5s_640_model",
+    "revision": "954f5eb43e52d45dec66652dcbb02f9e1602a38e"
+  },
+  {
+    "file": "yolov5s_scallop_mosaic_640_best.pt",
+    "repository": "FishingROV/yolov5s_scallop_mosaic_640",
+    "revision": "d6cae79518249e6031ec715fcb1a48f814428a1d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/chunk-english",
+    "revision": "ba93b25124ccd5b24b8f163b6aa74900bc359c47"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/chunk-english-fast",
+    "revision": "34cdda20b3c51df83695f3bdcb3cfb33d0501415"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/de-pos-fine-grained",
+    "revision": "06416ddc45915bfc384b850bffba2a31d556b586"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-english-4class",
+    "revision": "044685dc2292cb9425c7f0b4f91d1adf96c9d92c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-english-8class",
+    "revision": "b540863b2c47d6bd3723a781366706c94238fd1f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-german-4class",
+    "revision": "7ced7c47c481c358a08e21e15abccd137825d570"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-german-8class",
+    "revision": "6a829de8acafce5da85b765f965dc89dca456fae"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-multilingual-4class",
+    "revision": "ed8faad3ebec255307421677a12ab0a2ea72dc03"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/entity-multilingual-8class",
+    "revision": "051b8f36ae8402cfe57939f09621051a86225621"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/frame-english",
+    "revision": "d8999b42481e939b114ea07291913f2962809b11"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/frame-english-fast",
+    "revision": "4e4832658f8f57f15ff7741862e709264225f94e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-danish",
+    "revision": "5cac0154c3577673ae591cde8098f15740b73ebf"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-dutch",
+    "revision": "16f9e2a2e2c6b739c723b81a8d72a923f4e46b0a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-dutch-large",
+    "revision": "44c285912a9d6eec4d0858580f3cb13b7b8c9959"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english",
+    "revision": "b13c26b4f49340c82d47644a51804db29bec8d3f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english-fast",
+    "revision": "f75577be7dbb6f47ea7681664560349e870aef18"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english-large",
+    "revision": "b56ed2e5a2919cac217acb3e56dd035bea47a37e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english-ontonotes",
+    "revision": "ffa7600048695dade4afcb02d5ff48aee7a018ee"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english-ontonotes-fast",
+    "revision": "4f31790d139f6ba2272315842997d19859611623"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-english-ontonotes-large",
+    "revision": "4ffb3596f4359f0c8799ea15bbf5dbb3b0915a53"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-french",
+    "revision": "5d82975f07f5944387b54dc82f4d5acd98c26ab3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-german",
+    "revision": "4e3f3d15ba39ce3e00575a7a1de5da0ce8198ce7"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-german-large",
+    "revision": "4b459fadcf6237ca0b9ecc8a1c4a852aa781a3c6"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-german-legal",
+    "revision": "69c73dd705665388224cff919a529dd53750fca6"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-multi",
+    "revision": "efbff7533ea394ebf7c0b4877ad13b8e42a76922"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-multi-fast",
+    "revision": "a1613e6f5f67be1174ee6982200d7cc4c341ff3e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/ner-spanish-large",
+    "revision": "9d4671d2f345c1258f37a29ce2321067f2ed296e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/pos-english",
+    "revision": "b32242e2ea016514073ff446ea771ad6f4040f95"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/pos-english-fast",
+    "revision": "78bf413a631e2de4cb977e1f2794295d981e4c13"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/upos-english",
+    "revision": "dbd8c366d6c4c3b4c5dd2f5a8752802f87c57924"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/upos-english-fast",
+    "revision": "8748c221af08eaf5c9f098fdb478564662837b10"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/upos-multi",
+    "revision": "39a0aafd597324a00577158e5148864a50128da6"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flair/upos-multi-fast",
+    "revision": "4610445ba7d097da7e0ff23c3a782e9c474382c8"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flairbook/flairmodel",
+    "revision": "5966905c3b083679ba6d327261d1ce73074e6341"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "flairbook2/flairmodel",
+    "revision": "dba1512be5619b7a11812b492b1a7d37f6639188"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "fvevervre/speaker-diarization-community-1",
+    "revision": "da5c692eae214d5492f22391e053ff8fe366c4f6"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "fvevervre/speaker-diarization-community-1",
+    "revision": "da5c692eae214d5492f22391e053ff8fe366c4f6"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "fxmarty/resnet-tiny-beans",
+    "revision": "9e5efa5cb4c155b1117a60554d5ab1641580ec88"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed1000.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed123.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed1234.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed2024.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed2025.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed3141.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed42.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed456.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed789.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "fasterrcnnv2/best_seed9999.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_1000/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_1000/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_123/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_1234/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_1234/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_2024/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_2024/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_2025/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_2025/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_3141/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_3141/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_42/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_42/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_456/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_789/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_789/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_9999/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "rtdetr/run_9999/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_1000/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_1000/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_123/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_123/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_1234/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_1234/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_2024/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_2024/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_2025/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_2025/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_3141/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_3141/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_42/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_42/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_456/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_456/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_789/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_789/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_9999/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov11s/run_9999/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_1000/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_1000/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_123/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_123/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_1234/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_1234/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_2024/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_2024/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_2025/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_2025/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_3141/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_3141/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_42/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_42/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_456/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_456/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_789/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_789/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_9999/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov12s/run_9999/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_1000/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_123/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_1234/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_2024/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_2025/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_3141/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_3141/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_42/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_456/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_789/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_9999/weights/best.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "yolov8s/run_9999/weights/last.pt",
+    "repository": "GaryFer/smart-parking-weights",
+    "revision": "db436d45379d62987f6a2ff552eb529c4251b203"
+  },
+  {
+    "file": "best.pt",
+    "repository": "gavin199502/deki-yolo",
+    "revision": "31dce0fc4442d7de5143d72e21e724f52bc1f3e4"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Geor111y/flair-ner-addresses-extractor",
+    "revision": "cabf2881925c9ca03312733fe840be032b1eec4b"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Gladiator/roberta-large_ner_conll2003",
+    "revision": "01671e6e3024cb4e85d539bd75ffcf64edaf924d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "gotomypc/wespeaker-cnceleb-resnet34-LM-pyannote",
+    "revision": "ae5b7b07d9955803d3f731ae2b9b33d8e617d162"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "GuiGel/beto-uncased-flert-context-we-finetune-meddocan",
+    "revision": "f60c11a81cdead495a56c4f0c174ba05c3b04c46"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "GuiGel/beto-uncased-flert-lstm-crf-meddocan",
+    "revision": "1f7228c495a1d5af267ab3dcf7248a86d2201c08"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "GuiGel/xlm-roberta-large-flert-finetune-meddocan",
+    "revision": "299392c610251c0fef16264ccfbb18c7e4dd68f9"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Gurveer05/moon-crater-boulder-detection-yolov5",
+    "revision": "4b1e33df02fd371ec801f312ce2bb81ae5edd046"
+  },
+  {
+    "file": "knee_mri_yolo11n.pt",
+    "repository": "hajirabaloch488/knee-mri-yolo11n",
+    "revision": "5a969002e46d3954f2f25b55008d5002f2396eec"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hamedkhaledi/persain-flair-upos",
+    "revision": "d663c4703df738fff7ce2a5872898da9ebf6f30a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hamedkhaledi/persian-flair-ner",
+    "revision": "18387458cd56aecfa6d2f163eb33372d22a68ead"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hamedkhaledi/persian-flair-pos",
+    "revision": "5416429c4120e7ad43c15386999b4a9a4545d357"
+  },
+  {
+    "file": "source/weights/yolov5m-cls.pt",
+    "repository": "HanzoHuang/YOLOv5-RKNN2",
+    "revision": "59945537ed936904e2cf33f854c9a73101a4e733"
+  },
+  {
+    "file": "source/weights/yolov5n-cls.pt",
+    "repository": "HanzoHuang/YOLOv5-RKNN2",
+    "revision": "59945537ed936904e2cf33f854c9a73101a4e733"
+  },
+  {
+    "file": "source/weights/yolov5s-cls.pt",
+    "repository": "HanzoHuang/YOLOv5-RKNN2",
+    "revision": "59945537ed936904e2cf33f854c9a73101a4e733"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Harisanth/Pothole-Finetuned-YOLOv8",
+    "revision": "30a4d21de50998dbfa7cc79abb0d7a0d4aa71a4d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "harsh13333/flair-ner-shipping-labels",
+    "revision": "8596b63c7489ced1e7843f54d1c91de82ab1f9fb"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "hatemnoaman/bert-base-arabic-finetuned-emotion",
+    "revision": "3142c31eb08c6dab2b16521265365b95866c2ae1"
+  },
+  {
+    "file": "best.pt",
+    "repository": "hazemelerefy/DAFEgate-YOLO",
+    "revision": "93c071ae2440b83ea773f36286fa161187a6dd9c"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "helinivan/english-sarcasm-detector",
+    "revision": "f6d0624ff9863e178ac22b5898e0a385cc4be340"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "helpmefindaname/flair-eml-chemicals-exact-match",
+    "revision": "92e21ffd57fa40ea894c8a02af016eb8c39fb316"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "helpmefindaname/flair-eml-diseases-exact-match",
+    "revision": "3d9a755dce825f8eb790f08cc3e48305e01f236f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "helpmefindaname/flair-eml-sapbert-bc5cdr-chemical",
+    "revision": "0aeebbc41e673b96b6d83f7ddd50ccbbe80f9685"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Histochemichael/so101-rack-handle-seg",
+    "revision": "00214f9c5f342628b9061234ecc4d287e7486f3c"
+  },
+  {
+    "file": "best.pt",
+    "repository": "HLouy/yolov26m-sportsmot-football",
+    "revision": "b67bf09bd731b47f23dee06516fc65bfa13e121b"
+  },
+  {
+    "file": "last.pt",
+    "repository": "HLouy/yolov26m-sportsmot-football",
+    "revision": "b67bf09bd731b47f23dee06516fc65bfa13e121b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-64k/flair-hipe-2022-hipe2020-fr",
+    "revision": "b05b5bc09ee3605e543cf4ca1a39e7964f885226"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-64k/flair-hipe-2022-newseye-fi",
+    "revision": "1354926243e2f2f7e659319095f0d899c3c3496f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-64k/flair-icdar-nl",
+    "revision": "fc7c4847944a95cfa3c3e2d71fec3f48a59dca25"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-tiny/flair-hipe-2022-hipe2020-fr",
+    "revision": "beb8d0382cb46ce78d1d235ced0d97dfe8a9a05b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-tiny/flair-hipe-2022-letemps-fr",
+    "revision": "aae1d29af0a3896d4ae8371028e0e653f43cbbfd"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert-tiny/flair-icdar-fr",
+    "revision": "af44f8f50821d7c9ed82b9189279ac64f03020df"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert/flair-hipe-2022-letemps-fr",
+    "revision": "77727b54321c906dbe47399de3b0258f4c463616"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert/flair-hipe-2022-newseye-fi",
+    "revision": "12172182387280b32e6b554fb57ddb6ac6aba160"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbert/flair-hipe-2022-newseye-fr",
+    "revision": "be96d5a6d1309d8eaf72b0342d3df7a1f64429b9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbyt5-preliminary/flair-hipe-2022-letemps-fr",
+    "revision": "461e48d012cebe59fad43c262360efadbe8df1eb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbyt5-preliminary/flair-hipe-2022-newseye-sv",
+    "revision": "d969ddb1ce4a99de755669df7a54bb98e2303dff"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmbyt5-preliminary/flair-icdar-fr",
+    "revision": "dcefea0c22aad44040fa1234c6230be187c80040"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmteams/flair-hipe-2022-ajmc-en",
+    "revision": "7af299ddc23ce97f5eb0395490f1f30bfdd2c523"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmteams/flair-hipe-2022-ajmc-fr",
+    "revision": "cdda4b254f15e183bf197a177fdc1fdde3f4ab07"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hmteams/flair-icdar-fr",
+    "revision": "5a537c4bf31bb8dfe94e69fb4f81a8583ff4c567"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "HooshvareLab/bert-base-parsbert-ner-uncased",
+    "revision": "3d87e20bbca18f8d8d9d545cacd198aee69371fd"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "HooshvareLab/bert-fa-base-uncased-ner-peyma",
+    "revision": "8b7b63371aa8f1fdad62c0f82d462a22b91b37ab"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "HooshvareLab/bert-fa-base-uncased-sentiment-deepsentipers-binary",
+    "revision": "5f8fd46cd438d48ce4ff9fb9a01024b857f6204c"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "HooshvareLab/bert-fa-base-uncased-sentiment-snappfood",
+    "revision": "b6fcfc5e7334c8dbc991153b1406a6f8be547423"
+  },
+  {
+    "file": "best.pt",
+    "repository": "HugoHE/yolov10-bdd-finetune",
+    "revision": "a6357ae8f570840daffbe1db3b3923479f671c3e"
+  },
+  {
+    "file": "best.pt",
+    "repository": "HugoHE/yolov10-kitti-finetune",
+    "revision": "e4a6dfa87b60ae2787274eb4e8d1b75028d8f986"
+  },
+  {
+    "file": "best.pt",
+    "repository": "HugoHE/yolov10-voc-finetune",
+    "revision": "dd0f6175fdd38c5975f4befe77b11e0db27038c3"
+  },
+  {
+    "file": "best.pt",
+    "repository": "HugoSchtr/yolov5_datacat",
+    "revision": "8824445c47882bbf9b391a82d8808d3e63a3e78f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hunflair/biosyn-sapbert-bc2gn-no-ab3p",
+    "revision": "dce88e8475f8e9bf46ef06bf434ce245a1a62ec2"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hunflair/biosyn-sapbert-bc5cdr-chemical-no-ab3p",
+    "revision": "2929796c7af2316d3ae17447780487e5a86a2e8e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "hunflair/sapbert-ncbi-taxonomy-no-ab3p",
+    "revision": "512ba11741b11f818ae31753ddccb16762097e98"
+  },
+  {
+    "file": "basket_handle_yolo11n.pt",
+    "repository": "HyeonCheol1205/basket_handle",
+    "revision": "6347d7ddf35911ac24e9ea9234371eec211efc53"
+  },
+  {
+    "file": "tomato_basket_yolo11n.pt",
+    "repository": "HyeonCheol1205/tomato-basket-yolov11n",
+    "revision": "5f559556ced7a0002e36687ccfab1dd42d012ee9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "idoschw3/FlertDate",
+    "revision": "2db909498ff3dedf4229e714aebbef9919e121b4"
+  },
+  {
+    "file": "pth/patch_00.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_01.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_02.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_03.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_04.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_05.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_06.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_07.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_08.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_09.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_10.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_11.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_12.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_13.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_14.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_15.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_16.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_17.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_18.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_19.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_20.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_21.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_22.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_23.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "pth/patch_24.pt",
+    "repository": "ilessio-aiflowlab/project_ipg",
+    "revision": "8a6ffa4b703eb3bd4b3cc27c8b23b7110ed7b826"
+  },
+  {
+    "file": "best.pt",
+    "repository": "imageomics/mmla",
+    "revision": "7930ec0d758400bdc04e355fc4565ba67b36cdca"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "indolem/indobertweet-base-uncased",
+    "revision": "32e28c05b47e33b6675d2670a1745c50a65e987a"
+  },
+  {
+    "file": "yolov8l.pt",
+    "repository": "IQSH007/YOLOv8",
+    "revision": "b056fd28902d135fc674f23ea3ea7dfa5e972942"
+  },
+  {
+    "file": "yolov8m.pt",
+    "repository": "IQSH007/YOLOv8",
+    "revision": "b056fd28902d135fc674f23ea3ea7dfa5e972942"
+  },
+  {
+    "file": "yolov8n.pt",
+    "repository": "IQSH007/YOLOv8",
+    "revision": "b056fd28902d135fc674f23ea3ea7dfa5e972942"
+  },
+  {
+    "file": "yolov8s.pt",
+    "repository": "IQSH007/YOLOv8",
+    "revision": "b056fd28902d135fc674f23ea3ea7dfa5e972942"
+  },
+  {
+    "file": "yolov8x.pt",
+    "repository": "IQSH007/YOLOv8",
+    "revision": "b056fd28902d135fc674f23ea3ea7dfa5e972942"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ishmamzarif/bengali-diarization_aug_v1",
+    "revision": "e0d5daa44205a965dc5f8c75352e0163d793039a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ishmamzarif/bengali-diarization_aug_v2",
+    "revision": "685a5ea67e6341bf8d0adff39077465b8075bdc4"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ishtiakmoin/diarization_filtered_v1",
+    "revision": "f313371b5e2f92e3acbb8125e3f78ccec7ef0508"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ishtiakmoin/diarization_filtered_v2",
+    "revision": "49eb3626d74b05b3819209112a029925bdc1bd83"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "it-just-works/pyannote-segmentation",
+    "revision": "3809083b17c041f4519a29c1f611ef4fad76985f"
+  },
+  {
+    "file": "baseline_weights.pt",
+    "repository": "ITI121-26S2/1841612D",
+    "revision": "3810d72483d36ca4ab25da4690ec94c4c66764e6"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ITI121-26S2/1841612D",
+    "revision": "3810d72483d36ca4ab25da4690ec94c4c66764e6"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ITI121-26S2/4286349U",
+    "revision": "d0d07f0f2006f41326c874b6fed29bfe4c1373fa"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ivanlau/language-detection-fine-tuned-on-xlm-roberta-base",
+    "revision": "4207aaa00b26aea91d99cb1abc2d7f56814fbe05"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ivensamdh/genderage2",
+    "revision": "fce76670061a5a58935019a3a09a64f32ce13c62"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ivrit-ai/pyannote-segmentation-3.0",
+    "revision": "2a6b1347edb11dcf022a5b87162739a07232c90d"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "iyk89/verba-diarization-v1",
+    "revision": "dadc05e23a9e07532ec5654446a796d9eeacd6b1"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "iyk89/verba-diarization-v1",
+    "revision": "dadc05e23a9e07532ec5654446a796d9eeacd6b1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "j-hartmann/emotion-english-distilroberta-base",
+    "revision": "0e1cd914e3d46199ed785853e12b57304e04178b"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "JackFram/llama-68m",
+    "revision": "9de84537b6aa98de634ad0fbb1608e9d6a019355"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "jaman21/pyannote-speaker-diarization-community-1",
+    "revision": "476dcde61abb4935fbcd75ede0238db7a2bfdbc9"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "jaman21/pyannote-speaker-diarization-community-1",
+    "revision": "476dcde61abb4935fbcd75ede0238db7a2bfdbc9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Jaret/finetuned-afr-babaloon-pyannote-seg-3.0",
+    "revision": "4cded6c576ba7f1372816d712f755dab54d56eb6"
+  },
+  {
+    "file": "idol_tracker.pt",
+    "repository": "jashwanthpeddisetty0712/idol-tracker-yolo",
+    "revision": "c3ec2ec16ece3ba6bcc14744b24be0a2a1a14790"
+  },
+  {
+    "file": "best.pt",
+    "repository": "jashwanthpeddisetty0712/ppe-detection-yolov8m",
+    "revision": "9130f65886b7a84a0fa0b3a6c5d2e0860fea35f9"
+  },
+  {
+    "file": "best.pt",
+    "repository": "jashwanthpeddisetty0712/violation-detection-yolov8",
+    "revision": "5ca9256d2bc1f6536247ebda01ab5b86da02dbc9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Jecenia/anglicism-custom-handler",
+    "revision": "d4e3a2d4d886d258d20f75c6c8eeb7442cf04560"
+  },
+  {
+    "file": "best.pt",
+    "repository": "jfhahn/turtlebot-yolov5",
+    "revision": "e6ffc7e23126278c45af5e231f89d6a163214e58"
+  },
+  {
+    "file": "best.pt",
+    "repository": "joangog/pwmfd-yolov5",
+    "revision": "2261475efc2ab2bd5193fc77a8b7f1e911e9d5de"
+  },
+  {
+    "file": "my_model_PC/my_model.pt",
+    "repository": "johnatanvq/fruits-yolo-model",
+    "revision": "ec825a0094e1a5dc66d2ec46c0f6cca263ec207d"
+  },
+  {
+    "file": "best.pt",
+    "repository": "jojo-ai-mst/mm-deepsnake-v2",
+    "revision": "d2b5971b26083d3e4e250573537080dee240f997"
+  },
+  {
+    "file": "best.pt",
+    "repository": "jopn122/yolov8m-hard-hat-detection",
+    "revision": "785aa26452504b8b3a82031b2cf9297403ac4d03"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "jorgeortizfuentes/chilean-spanish-attitude-types-flair-tulio",
+    "revision": "617c19d2b4574ea04c5ad6ef3bb7804b0c4b78c4"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "jorgeortizfuentes/chilean-spanish-judgment-subtypes-flair-tulio",
+    "revision": "9f3fecb9f971346be9f6ee27115bef0223a43f2a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "JSWOOK/pyannote_3_fine_tuning",
+    "revision": "ec6f66ce1210cb450f9f11d0f8b7520f593c5153"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "jsylee/scibert_scivocab_uncased-finetuned-ner",
+    "revision": "609e6d9db9010d9a0780de954f23dd5c2fb0ed25"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "julien-c/flair-de-ner",
+    "revision": "7f979744b5459a5f289d6d9181ab07bfe84229e9"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "julien-c/flair-ner",
+    "revision": "9b28741e755f4f34f588d50e812ae590a3b6e511"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "julien-c/voice-activity-detection",
+    "revision": "acc249138b33c0eaff12814b270c78e9fdddd923"
+  },
+  {
+    "file": "weights.pt",
+    "repository": "K4L1B3/cetene-redencao-melon-corn_cob",
+    "revision": "bcd771107a73ddd4e0c627b86c109571285fed7b"
+  },
+  {
+    "file": "classification-disease/mango-disease-cls-yolov8n.pt",
+    "repository": "K4L1B3/inspetiva-mango",
+    "revision": "c335ee0cde5344bb4d546370790c77a7329defa6"
+  },
+  {
+    "file": "classification-leaf/mango-leaf-cls-yolov8n.pt",
+    "repository": "K4L1B3/inspetiva-mango",
+    "revision": "c335ee0cde5344bb4d546370790c77a7329defa6"
+  },
+  {
+    "file": "detection/mango-det-yolo11n.pt",
+    "repository": "K4L1B3/inspetiva-mango",
+    "revision": "c335ee0cde5344bb4d546370790c77a7329defa6"
+  },
+  {
+    "file": "detection/mango-det-yolo26n.pt",
+    "repository": "K4L1B3/inspetiva-mango",
+    "revision": "c335ee0cde5344bb4d546370790c77a7329defa6"
+  },
+  {
+    "file": "detection/mango-det-yolov8n.pt",
+    "repository": "K4L1B3/inspetiva-mango",
+    "revision": "c335ee0cde5344bb4d546370790c77a7329defa6"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "kabelomalapane/en_nso_ukuxhumana_model",
+    "revision": "e90db4e63605d6ad0e901acf715a0a45e9018065"
+  },
+  {
+    "file": "yolov8m.pt",
+    "repository": "kadirnar/yolov8m-v8.0",
+    "revision": "0e50f886f17a06172cdd41ff1c2d25e03fc7010d"
+  },
+  {
+    "file": "yolov8n.pt",
+    "repository": "kadirnar/yolov8n-v8.0",
+    "revision": "0ba894191491c6c722b08526ed003e69a255717e"
+  },
+  {
+    "file": "yolov8x6.pt",
+    "repository": "kadirnar/yolov8x6-v8.0",
+    "revision": "d37e490b02e7919edd3e20399e3df5fd802aa722"
+  },
+  {
+    "file": "models/new_clean_yolo12n_raw_pascal_best.pt",
+    "repository": "kagabo/hf_water_meter_models",
+    "revision": "2cfb526273435a0cf3db3f9f32d19f0f425ce1cd"
+  },
+  {
+    "file": "models/old_claude_yolo12n_raw_pascal_best.pt",
+    "repository": "kagabo/hf_water_meter_models",
+    "revision": "2cfb526273435a0cf3db3f9f32d19f0f425ce1cd"
+  },
+  {
+    "file": "models/single_combined_yolo11l_1024_best.pt",
+    "repository": "kagabo/hf_water_meter_models",
+    "revision": "2cfb526273435a0cf3db3f9f32d19f0f425ce1cd"
+  },
+  {
+    "file": "models/single_combined_yolo11m_best.pt",
+    "repository": "kagabo/hf_water_meter_models",
+    "revision": "2cfb526273435a0cf3db3f9f32d19f0f425ce1cd"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "kalawinka/flair-ner-acknowledgments",
+    "revision": "d064454823227351318a86d1dbab5262447b620b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "kaliani/flair-ner-skill",
+    "revision": "93ac521d70107de8983d9f67bb1b0c9bf0f739ab"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "kamilakesbi/segmentation_model_pyannote",
+    "revision": "22d0c8a2ed45a2967bc2c3661f9c7585e45e916f"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "kamilakesbi/spd_pipeline_test",
+    "revision": "2b15c48fbbc587efc87ad2f08ffe0925f111c398"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "kamilakesbi/spd_pipeline_test",
+    "revision": "2b15c48fbbc587efc87ad2f08ffe0925f111c398"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "kamilakesbi/speaker-segmentation-fine-tuned-callhome-jpn",
+    "revision": "2c619f09a9db27ded38942b681fe91c84916c60a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "KB/bert-base-swedish-cased-ner",
+    "revision": "5226665bfceabcfe48ed424744c4b89e7731a2ad"
+  },
+  {
+    "file": "best.pt",
+    "repository": "keremberke/yolov5m-aerial-sheep",
+    "revision": "8a71bd1486d7848e3b39fa0f6d50fb03efab5e0a"
+  },
+  {
+    "file": "best.pt",
+    "repository": "keremberke/yolov5n-valorant",
+    "revision": "3b18aea7ccade8b4a24b22c9b7c03a4544506f63"
+  },
+  {
+    "file": "best.pt",
+    "repository": "keremberke/yolov5s-license-plate",
+    "revision": "038440e2d2de4a27ed050642d6d593f279039736"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Kevinger/ner-english-inference",
+    "revision": "68ed19a2677b7589b3f3502f009553c0d4178ecf"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "kevinscaria/ate_tk-instruct-base-def-pos-laptops",
+    "revision": "ff1a23588a1b959b1033d73df86760102cf2f039"
+  },
+  {
+    "file": "best.pt",
+    "repository": "kgeorgii/vsesvit-layout-yolov8m",
+    "revision": "d1f79a2a902d6c9e1c352e9c26fbf4f69ee288d1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Khalsuu/english-filipino-wav2vec2-l-xls-r-test-09",
+    "revision": "bf299183fc64473d8b887fd98b7a8162c167ebe7"
+  },
+  {
+    "file": "ball_finetuned.pt",
+    "repository": "kjfk/tennis-ball-detector-yolov8",
+    "revision": "5893b2f17261b64af367f0e06013484f208f5c48"
+  },
+  {
+    "file": "ball_finetuned.pt",
+    "repository": "kjfk/tennis-ball-detector-yolov8m",
+    "revision": "2c87e925b73bc47b092f758e9275bd6eb6396e0e"
+  },
+  {
+    "file": "third_party/yolov8x.pt",
+    "repository": "kjfk/tennis-ball-detector-yolov8m",
+    "revision": "2c87e925b73bc47b092f758e9275bd6eb6396e0e"
+  },
+  {
+    "file": "yolov8x.pt",
+    "repository": "kjfk/yolov8x-coco-mirror",
+    "revision": "0f409f15706a424646dfbb7d881c2f0c6bb31c8d"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "koheiduck/bert-japanese-finetuned-sentiment",
+    "revision": "9d7349192f34f1114576ac2bac9813acf0aef4c1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "kredor/punctuate-all",
+    "revision": "0fe37019de3f5e4fbd83289fd94e07fa588e47df"
+  },
+  {
+    "file": "best.pt",
+    "repository": "kris-0918/lidar-food-measurable-yolo11n-seg",
+    "revision": "4b766bcfc0e249deca6912229bbb3956beacac05"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "kriton/greek-text-summarization",
+    "revision": "e513a1e1e40070a3882c7f79550d56f3f9b98443"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ksafiul123/halyid-bmsb-yolo11s",
+    "revision": "fea116542fc54f0b99b1c73bd6f992a14984d11f"
+  },
+  {
+    "file": "deepfashion2_yolov8s-seg.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "face_yolov8m.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "face_yolov8n.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "face_yolov8n_v2.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "face_yolov8s.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "face_yolov9c.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "hand_yolov8n.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "hand_yolov8s.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "hand_yolov9c.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "person_yolov8m-seg.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "person_yolov8n-seg.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "person_yolov8s-seg.pt",
+    "repository": "kylielee505/myadetailermone",
+    "revision": "e57eb831fe5ca6ccd58842a8123feaec723f6793"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "lakshyakh93/deberta_finetuned_pii",
+    "revision": "a038061af92047b0afbbd5ca07d7aa0521789379"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lang-uk/flair-uk-ner",
+    "revision": "9065898dae2becf222238d24a458b72de23f43f7"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lang-uk/flair-uk-pos",
+    "revision": "ae81f190427c6b667a1c6ea86353349f971d50e6"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "LanluZ/vascular-bundle-yolo26",
+    "revision": "940a427bdc523122495b7d232362187043aad77a"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "LanluZ/vascular-bundle-yolov10",
+    "revision": "3a8d9ed34d47c6ebf7863f1081a4f81465a81615"
+  },
+  {
+    "file": "weights/best_previous.pt",
+    "repository": "LanluZ/vascular-bundle-yolov10",
+    "revision": "3a8d9ed34d47c6ebf7863f1081a4f81465a81615"
+  },
+  {
+    "file": "balldetect-11s.pt",
+    "repository": "leeyunjai/yolo11-balldetect",
+    "revision": "c4e75d57756a18df3bea43f8aebfd2cf71f634fd"
+  },
+  {
+    "file": "number-11s.pt",
+    "repository": "leeyunjai/yolo11-number-operator",
+    "revision": "955d2d11a61b1f6c075f3249ccf492499457da77"
+  },
+  {
+    "file": "number_11x.pt",
+    "repository": "leeyunjai/yolo11-number-operator",
+    "revision": "955d2d11a61b1f6c075f3249ccf492499457da77"
+  },
+  {
+    "file": "yolo11m-road-seg.pt",
+    "repository": "leeyunjai/yolo11-road-seg",
+    "revision": "ff0c4058e75bd3cb13fa2112eec097fa724b45dd"
+  },
+  {
+    "file": "model-files/embedding/pytorch_model.bin",
+    "repository": "leonardvorbeck/pyannote4modelfiles",
+    "revision": "3fbbf3c6b9047047f9299f6384a1ff16a146bab5"
+  },
+  {
+    "file": "model-files/segmentation/pytorch_model.bin",
+    "repository": "leonardvorbeck/pyannote4modelfiles",
+    "revision": "3fbbf3c6b9047047f9299f6384a1ff16a146bab5"
+  },
+  {
+    "file": "manga_panel_detector_fp32.pt",
+    "repository": "leoxs22/manga-panel-detector-yolo26n",
+    "revision": "40a2854663d537563cfb95c370288a84c6505b9a"
+  },
+  {
+    "file": "model.pt",
+    "repository": "lew96123/yolov12-nano-halal-logo-finetune",
+    "revision": "e16cc0721f484d38b36436438d778fbe987edeb9"
+  },
+  {
+    "file": "model.pt",
+    "repository": "lew96123/yolov12-small-halal-logo-finetune",
+    "revision": "0e25421e179f8305c63de66c49703e61f4462a13"
+  },
+  {
+    "file": "model.pt",
+    "repository": "lew96123/yolov12-small-halal-logo-scratch",
+    "revision": "4352980f412212918e5bace175cb50e1cf844317"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "lewiswatson/yolov8x-tuned-hand-gestures",
+    "revision": "9c95d253d92827fae68169ed77456396a533517f"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "lewiswatson/yolov8x-tuned-hand-gestures",
+    "revision": "9c95d253d92827fae68169ed77456396a533517f"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp1_2D_Loose/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp2_MIP_Loose/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp3_2p5D_Loose/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Exp4_2p5D_Strict/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp3_posonly/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold5/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold6/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold7/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold8/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegAbl_Exp4_posonly/fold9/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegMatch_Exp3_posonly12/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegMatch_Exp3_posonly12/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/NegMatch_Exp3_posonly12/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.4/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.4/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.4/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.4/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.4/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.5/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.5/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.5/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.5/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.5/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.7/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.7/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.7/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.7/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.7/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.8/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.8/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.8/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.8/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Rsweep_r0.8/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp3_2p5D_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp3_2p5D_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp3_2p5D_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp3_2p5D_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp3_2p5D_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp4_2p5D_Strict/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp4_2p5D_Strict/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp4_2p5D_Strict/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp4_2p5D_Strict/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed1337_Exp4_2p5D_Strict/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp3_2p5D_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp3_2p5D_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp3_2p5D_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp3_2p5D_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp3_2p5D_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp4_2p5D_Strict/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp4_2p5D_Strict/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp4_2p5D_Strict/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp4_2p5D_Strict/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Seed2026_Exp4_2p5D_Strict/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w4/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w4/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w4/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w4/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w4/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w8/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w8/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w8/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w8/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Wsweep_w8/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp3_2p5D_Loose/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp3_2p5D_Loose/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp3_2p5D_Loose/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp3_2p5D_Loose/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp3_2p5D_Loose/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp4_2p5D_Strict/fold0/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp4_2p5D_Strict/fold1/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp4_2p5D_Strict/fold2/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp4_2p5D_Strict/fold3/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/Y26_Exp4_2p5D_Strict/fold4/best.pt",
+    "repository": "Lien-Feng/Lightweight-2-5D-LUNA16",
+    "revision": "d9bc7ec3f06fab778f941fd8f05de145f1a7332c"
+  },
+  {
+    "file": "weights/face_visibility/best.pt",
+    "repository": "LiFLabUC/NoseNet",
+    "revision": "e1ec508144a4de44ae7bc17743b146a905636456"
+  },
+  {
+    "file": "weights/nose_detection/best.pt",
+    "repository": "LiFLabUC/NoseNet",
+    "revision": "e1ec508144a4de44ae7bc17743b146a905636456"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lighthousefeed/yoda-ner",
+    "revision": "f4db8d349d7830e3f3bc5f1d8b3b524698f6920c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lirondos/anglicisms-spanish-flair-bert-beto",
+    "revision": "c7241de6db6358a176908a56471f0beb5416edae"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lirondos/anglicisms-spanish-flair-cs",
+    "revision": "ce0e1a1e7ea5ffc10e34925d6ddfbefb341fb009"
+  },
+  {
+    "file": "best (1).pt",
+    "repository": "lirou-0/yolov11s-gecko-towel",
+    "revision": "7ccf0372fde01316765bfe1eac3d1856891da6df"
+  },
+  {
+    "file": "best.pt",
+    "repository": "LisaGollner/YOLOv8_trained_Bombe",
+    "revision": "704ffdffe192535c79e2a571d99cb86fb7e2877e"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ljamesdatascience/BillboardAdvertDetectionYOLOV5",
+    "revision": "b1a6f2d9e288e7f169a64bf94f55a4c4660f7b4e"
+  },
+  {
+    "file": "yolo11n-cigarette-butts.pt",
+    "repository": "lojony/yolo11n-cigarette-butt-detector",
+    "revision": "2726f3cab27a9440c5c3c8aacc9071cf86be3e36"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "londogard/flair-swe-ner",
+    "revision": "f7ec252c72488deafa3cec6e27d9d1e18a3376ca"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lovehunter9/pyannote-embedding",
+    "revision": "7b3ea6038744ab4acafe2dbe50d1f85919aefc48"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "lovehunter9/speaker-diarization-community-1",
+    "revision": "76c27d1ce8812497ce167f706976dcd1274eb19d"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "lovehunter9/speaker-diarization-community-1",
+    "revision": "76c27d1ce8812497ce167f706976dcd1274eb19d"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "lovehunter9/spk-diar-c1-cold2",
+    "revision": "38e9c5b8682982752adca76bd9e0969a898be971"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "lovehunter9/spk-diar-c1-cold2",
+    "revision": "38e9c5b8682982752adca76bd9e0969a898be971"
+  },
+  {
+    "file": "coral_detector/best.pt",
+    "repository": "lowunderabove/Ocean-yolo",
+    "revision": "a3719c609eeaf60251cd4c8e43361e592971172f"
+  },
+  {
+    "file": "fish_detector/best.pt",
+    "repository": "lowunderabove/Ocean-yolo",
+    "revision": "a3719c609eeaf60251cd4c8e43361e592971172f"
+  },
+  {
+    "file": "sonar_detector/best.pt",
+    "repository": "lowunderabove/Ocean-yolo",
+    "revision": "a3719c609eeaf60251cd4c8e43361e592971172f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "lterriel/endp-yolov5x-35e-bs4",
+    "revision": "ed3aae8a5727e99b1ab7336fd6b59fe94d8173c3"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "lucius-40/speaker-segmentation-fine-tuned-bengali",
+    "revision": "7dbdec3dc6729bb114acaeb2d8db4422c6554d7b"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "lvwerra/distilbert-imdb",
+    "revision": "0fc02cd68445b599a9cb2da2368050e7fb31d29a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "lvwerra/gpt2-imdb",
+    "revision": "f1bfd819c6bee6c18fa5f95bfe88d9198839a435"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "marco0antonio/Manga-Balloon-Detector",
+    "revision": "e3362400d075aff6a10f2e729559f05ba4cf84d9"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "marco0antonio/Manga-Balloon-Detector",
+    "revision": "e3362400d075aff6a10f2e729559f05ba4cf84d9"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "marcuskd/norbert2_sentiment_test1",
+    "revision": "9bc880b67af4a2df21d644a54c666a9502ef2520"
+  },
+  {
+    "file": "Multicrab_detector_yolo11s100.pt",
+    "repository": "MariamEssam204/Multicrab_detector_yolo11s100",
+    "revision": "6cd2c2c8ecff88785873900d83670acb7431e4cf"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "marieke93/MiniLM-evidence-types",
+    "revision": "afdd48fd4eb5d666bdd2d9d34e027bb1405d0b46"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "markussagen/xlm-roberta-longformer-base-4096",
+    "revision": "98bc749a58deebb8811a07a57040a3219277b61f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "matijap/hera",
+    "revision": "d37b280470c821ec5bbdeba625f31a203ad8e5d5"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "matthewburke/korean_sentiment",
+    "revision": "87ed5cf5710f0edd497b22057d37fbdb23a1ed12"
+  },
+  {
+    "file": "yolov5m.pt",
+    "repository": "mayershoc/yolov5-loco",
+    "revision": "5e2243e65b7fe80012add17cd7d3dfae73098f45"
+  },
+  {
+    "file": "yolov5s.pt",
+    "repository": "mayershoc/yolov5-loco",
+    "revision": "5e2243e65b7fe80012add17cd7d3dfae73098f45"
+  },
+  {
+    "file": "yolov5x.pt",
+    "repository": "mayershoc/yolov5-loco",
+    "revision": "5e2243e65b7fe80012add17cd7d3dfae73098f45"
+  },
+  {
+    "file": "best.pt",
+    "repository": "MBARI-org/megamidwater-yolov5",
+    "revision": "79ff8474092ad304d19698784625c79b46aecec0"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "mbehbooei/vit-base-patch16-224-in21k-finetuned-moderation",
+    "revision": "1cac66eaa0db619a6e2723a5f584ce8f0e2309c8"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MBZUAI/LaMini-Flan-T5-248M",
+    "revision": "4e871ba5f20216feaa3b845fc782229cd64eba47"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "medicalai/ClinicalBERT",
+    "revision": "f7c7f65227cb311f33a79c24858d875876d478ac"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "medkit/simsamu-segmentation",
+    "revision": "e6a4acb4671329a6cf8e6e31c881829fc29bf5a2"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "megantosh/flair-arabic-dialects-codeswitch-egy-lev",
+    "revision": "f790d3589a242f91b0c78eeb9e8dfdf42a9b12b6"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "megantosh/flair-arabic-MSA-aqmar",
+    "revision": "1deaf350c222912700cfdaf7779972f0e33f0653"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "megantosh/flair-arabic-multi-ner",
+    "revision": "75348fbb37f7a264dd4baf7ea7cc4062c0de0cb0"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "menciusds/flairmodel",
+    "revision": "b4cd7f5982499291f18eed0c6d6b7346b7bbf4a8"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "michellejieli/emotion_text_classifier",
+    "revision": "dc4df5597fcda82589511c3900fedbe1c0ffec82"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "michellejieli/NSFW_text_classifier",
+    "revision": "652bad24f49ec5b7dd218f5d273c7bbe815242ee"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "microsoft/SportsBERT",
+    "revision": "f42422694738a75002fe11a2802677fea325793c"
+  },
+  {
+    "file": "bbox/Eyeful_v2-Individual.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/Eyeful_v2-Paired.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/breasts_seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/eyeful_v1.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/face_yolov8m.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/face_yolov8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/face_yolov8n_v2.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/face_yolov8s.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/hand_yolov8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/hand_yolov8s.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/nsfw_watermarks_s_yolov8_v1.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/pussy.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "bbox/watermarks_s_yolov8_v1.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Breasts Seg v1 1024m.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Breasts Seg v1 1024n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Breasts Seg v1 1024s.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Eyes -seg-hd.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Face seg 1024 v2 y8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhc Manga Panels -seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhcs ManFace v02 1024 y8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Anzhcs WomanFace v05 1024 y8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/Eyeful_v2-Individual.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/PitEyeDetailer-v2-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/PitGlassesDetailer-v1-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/breasts_seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/deepfashion2_yolov8s-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/face_yolov8m-seg_60.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/face_yolov8n-seg2_60.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/hair_yolov8n-seg_60.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/hand_yolov8n.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/nipples-yolov8s.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/person_yolov8m-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/person_yolov8n-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/person_yolov8s-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/piteyedetailer-v1-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/pitglassesdetailer-v1-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/pithanddetailer-v1-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/skin_yolov8m-seg_400.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/skin_yolov8n-seg_400.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/skin_yolov8n-seg_800.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "segm/wenaka_yolov8s-seg.pt",
+    "repository": "MidnightRunner/Ultralytics",
+    "revision": "b2121b71f6199e5ec9dc70ab534010b1019ccd7e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MilaNLProc/feel-it-italian-emotion",
+    "revision": "6efdabf62230414aeba764986b4ae317ce7c5c47"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MilaNLProc/feel-it-italian-sentiment",
+    "revision": "98744f71b7b3a47ba00d57b2736c3af794c417ff"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MingZhong/unieval-dialog",
+    "revision": "7e6521dab47bfc2bba18ccdfb1661529fda2a6c5"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MingZhong/unieval-fact",
+    "revision": "68e455e999299042881b0cf7f22f45fc7458481f"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "MingZhong/unieval-sum",
+    "revision": "ed8da5a8aa01b19d49a5f8738d382ced54b73ad0"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Mitroshenkov87/meais-pyannote-embedding",
+    "revision": "8d6cc4479484b5cec55aafd0b347b2a71e482ed1"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "Mitroshenkov87/meais-pyannote-speaker-diarization-community-1",
+    "revision": "21668a45a53c53d305d87ec25171dfc7d327b0c5"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "Mitroshenkov87/meais-pyannote-speaker-diarization-community-1",
+    "revision": "21668a45a53c53d305d87ec25171dfc7d327b0c5"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ml6team/bert-base-uncased-city-country-ner",
+    "revision": "e38e683af1174120b192661dbdcbc2358fe56964"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ml6team/keyphrase-extraction-distilbert-inspec",
+    "revision": "9bac7f74b5a14a7660a5c48240a0bc7acfb056a4"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "ml6team/keyphrase-extraction-kbir-inspec",
+    "revision": "75baef776a9c6080987f53c3381cfbbdd9e83576"
+  },
+  {
+    "file": "brats2021/fold0_best.pt",
+    "repository": "MohamedAhmedAE/medianomaly-yolo-seg",
+    "revision": "99bf4b7de0b720fb133f5e5f7fb25d5a7dcdbef7"
+  },
+  {
+    "file": "brats2021/fold1_best.pt",
+    "repository": "MohamedAhmedAE/medianomaly-yolo-seg",
+    "revision": "99bf4b7de0b720fb133f5e5f7fb25d5a7dcdbef7"
+  },
+  {
+    "file": "brats2021/fold2_best.pt",
+    "repository": "MohamedAhmedAE/medianomaly-yolo-seg",
+    "revision": "99bf4b7de0b720fb133f5e5f7fb25d5a7dcdbef7"
+  },
+  {
+    "file": "brats2021/fold3_best.pt",
+    "repository": "MohamedAhmedAE/medianomaly-yolo-seg",
+    "revision": "99bf4b7de0b720fb133f5e5f7fb25d5a7dcdbef7"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "MohammadKhosravi/Flair-Persian-NER-Finetuned",
+    "revision": "5257defaa1a4a7272ba87b9fae9a9b668040318b"
+  },
+  {
+    "file": "detection_best.pt",
+    "repository": "moshabann/yolov5-alpr-egypt",
+    "revision": "a40dc43d6d70765fe12b7a7289e77eddb9d85190"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "mpajas/mipro-ner",
+    "revision": "eeb443dffac32d7233d4cae4e31b5c3af65fc4b4"
+  },
+  {
+    "file": "best.pt",
+    "repository": "mrhacker7599/yolov5n-license-plate",
+    "revision": "e0f4431f9bbac806d8b8f9e7d7aa19f729b2a4d1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "mrm8488/bert-spanish-cased-finetuned-ner",
+    "revision": "b11721d41d9e948da32fcdabeeef4fb0f3ebcdf7"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "mrm8488/t5-small-finetuned-common_gen",
+    "revision": "ac76a88701e5b6b8af75be9603ee26f4b361fe2f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "mrsubtle/pyannote-segmentation-3.0",
+    "revision": "1eaee104191a2c11fbaf01956571375e2035e399"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "mrsubtle/pyannote-wespeaker-voxceleb-resnet34-LM",
+    "revision": "b6c836b601abad8c9b790b8c6137f3fca355879f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "mschonhardt/ius-commune-citations-ner",
+    "revision": "a9ab543ae4f6d7dbda0a9332c1518ea048659275"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "mschonhardt/latin-contextual-lb-detector",
+    "revision": "19d0a34ac6801e97c5e52bfd60c8cb77e7fc3a5a"
+  },
+  {
+    "file": "best.pt",
+    "repository": "mudasir13cs/floorcad-yolov8n-detect",
+    "revision": "02995225d7aed598bc7e0214f5b7f3fe7fe95657"
+  },
+  {
+    "file": "floorcad-yolov8n-detect.pt",
+    "repository": "mudasir13cs/floorcad-yolov8n-detect",
+    "revision": "02995225d7aed598bc7e0214f5b7f3fe7fe95657"
+  },
+  {
+    "file": "best.pt",
+    "repository": "mudasir13cs/floorcad-yolov8n-seg",
+    "revision": "afd5bf64ebc3709e10acbe5b402678c3979503c2"
+  },
+  {
+    "file": "floorcad-yolov8n-seg.pt",
+    "repository": "mudasir13cs/floorcad-yolov8n-seg",
+    "revision": "afd5bf64ebc3709e10acbe5b402678c3979503c2"
+  },
+  {
+    "file": "best.pt",
+    "repository": "nakamura196/yolov5-kao",
+    "revision": "9e9f7cbb2123826b33b53787b3f4aeec065fb5af"
+  },
+  {
+    "file": "best.pt",
+    "repository": "nakamura196/yolov5-kunshujo",
+    "revision": "5b00c633feb411fd498c1016333973d3ef1e3dd1"
+  },
+  {
+    "file": "best.pt",
+    "repository": "nakamura196/yolov5-ndl-layout",
+    "revision": "33e02987c50ca535d3eb2d9b0089ba5351796484"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Nara-Lab/History_LM",
+    "revision": "4339c701acf34295170d66493bc9d10a8c6c08c5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Nara-Lab/History_NER",
+    "revision": "ea762cc580bd0a4ac7464cfad5136cab43d06a63"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "nateraw/vit-base-beans",
+    "revision": "41f85ace09a4613c2c65495b3b8465c4ceee1d00"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "naver/trecdl22-crossencoder-debertav3",
+    "revision": "24f6a61d11707432d5780a1d5cf4e3af25cfaddb"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "nealcly/detection-longformer",
+    "revision": "61d3aab2e0e5afcce6cb00b92661b0f9ee18ac2b"
+  },
+  {
+    "file": "corpo-cls/corpo-cls.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "corpo-detector/corpo-detector.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "v7a-lateral/v7a-lateral.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "v8a-lateral/v8a-lateral.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "v9a-lateral/v9a-lateral.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "v9b-lateral-calibrado/v9b-lateral.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "v9b-lateral/v9b-lateral.pt",
+    "repository": "Nerton/pnaat-modelos",
+    "revision": "b3f099b81eefffbca6f985e9ba7fc3ccd8c979d0"
+  },
+  {
+    "file": "best.pt",
+    "repository": "nexwayne/fursuit-yolo11m",
+    "revision": "5be3b4c1fa4cf620760db893adea485681917971"
+  },
+  {
+    "file": "best.pt",
+    "repository": "nexwayne/fursuit-yolo11m-v2",
+    "revision": "4eb8b82d8abcfd1b8f5553c1e04299312f8f231f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "niki-stha/asl-detection-yolov5",
+    "revision": "9459dc7beba324f5b29414eaaf465161f9a4b69a"
+  },
+  {
+    "file": "brouhaha/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "ci-segmentation/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/2.1/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/2022.07/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/ASRU2021/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/develop/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/main/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "segmentation-3.0/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "segmentation/develop/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "segmentation/main/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "separation-ami-1.0/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "speaker-diarization-community-1/embedding/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "speaker-diarization-community-1/segmentation/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "test-model-for-continuous-integration/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "wespeaker-voxceleb-resnet34-LM/pytorch_model.bin",
+    "repository": "niobures/Pyannote",
+    "revision": "8c838e76b3cc7776d006e0690ac3b8304535645e"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "niobures/speaker-diarization-community-1",
+    "revision": "6076af006b92d962a9a7656cb2bf95357eae50ec"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "niobures/speaker-diarization-community-1",
+    "revision": "6076af006b92d962a9a7656cb2bf95357eae50ec"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "nlp-tlp/mwo-ner-6",
+    "revision": "8def625e70746c53a97902098639da42e27dc685"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "nlp-tlp/mwo-ner-test",
+    "revision": "6ae01bf5d7e035bc1e0776232c3cbf1c9dbe713b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "nlp-tlp/mwo-re",
+    "revision": "5f8a5e81a96d0c4022097528a90f659755081994"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "noharm-ai/anony",
+    "revision": "5aabddd6043128b2c5b51019d92d69d9eee21aba"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "objects76/speaker-diarization-v1",
+    "revision": "124ab85008cbdd95b704eaa011c831e2261dc9bf"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "olgen/ner-german",
+    "revision": "f4639163b23a2e049804924c08ef7a5fa8296219"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Omnifact/flair-ner-multi",
+    "revision": "ecb7b55185a5fdfa773a7edc58ba1a126c03145e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "onlplab/alephbert-base",
+    "revision": "1745fb3ff5137e41e9eb4d6246e0758f63b93e46"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "onurkeles/hamshetsnag-pos-tagger",
+    "revision": "2d1d4b44e4c18cbbdd0988eced13884f3aa9f4ab"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "OpenAssistant/reward-model-deberta-v3-large-v2",
+    "revision": "c355404efa9ad2ad069f3a197cae0523c14244fc"
+  },
+  {
+    "file": "best.pt",
+    "repository": "OrDinaD/belarus-road-signs-yolov8",
+    "revision": "d5ea772abd3b0900f49f1b456313af4e06f8ac40"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "osanseviero/flair-ner-english",
+    "revision": "eafe20407ee6a0abc614d9d6eda4c46489b05ff5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "osanseviero/flair_test",
+    "revision": "572f2f958a60c3f259f3bd67041c478e705fa04e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "osanseviero/flair_test3",
+    "revision": "29d465df2fbb578f9767a3df94bff107868460e5"
+  },
+  {
+    "file": "baloot-fan-v2.pt",
+    "repository": "osos3lom/baloot-fan-v2",
+    "revision": "ea8fd6080f4285c53837c0ac1073db7ce0fe1432"
+  },
+  {
+    "file": "best.pt",
+    "repository": "osos3lom/baloot-fan-v2",
+    "revision": "ea8fd6080f4285c53837c0ac1073db7ce0fe1432"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Owesh12/license",
+    "revision": "8c686da65b797a25750f5d7bea156d918edf2fa3"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Owesh12/License-plate-detection",
+    "revision": "6b90396b4ec52787e8273cae691be9a3c7070099"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "padmajabfrl/Gender-Classification",
+    "revision": "92fe3158f93f3b4fd427b2e351c1df6bab5f8747"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Panhapich/diarizen-khmer-sim-finetuned",
+    "revision": "228d44465eee1cff8d23788f93a028e871af4866"
+  },
+  {
+    "file": "any_best.pt",
+    "repository": "ParsaVictor/pcb-component-detection-yolo26",
+    "revision": "fcbf18c44e927af7e31c30f102ad52c51826dcaf"
+  },
+  {
+    "file": "fine_best.pt",
+    "repository": "ParsaVictor/pcb-component-detection-yolo26",
+    "revision": "fcbf18c44e927af7e31c30f102ad52c51826dcaf"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ParsaVictor/pcb-solder-defect-detection-yolo26",
+    "revision": "3b7ec12d89b69d6346a1134c02a161374022eaee"
+  },
+  {
+    "file": "detector_yolo26s_best.pt",
+    "repository": "ParsaVictor/tomato-detector-yolo26s",
+    "revision": "ca1d131d1a3e4a1fe5d200945dc7478f315e87ef"
+  },
+  {
+    "file": "checkpoint-1500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base",
+    "revision": "4b5f3af55ea5c6fd93efb929912f3ea6da950474"
+  },
+  {
+    "file": "checkpoint-2000/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base",
+    "revision": "4b5f3af55ea5c6fd93efb929912f3ea6da950474"
+  },
+  {
+    "file": "checkpoint-2500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base",
+    "revision": "4b5f3af55ea5c6fd93efb929912f3ea6da950474"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base",
+    "revision": "4b5f3af55ea5c6fd93efb929912f3ea6da950474"
+  },
+  {
+    "file": "checkpoint-1500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base-plus",
+    "revision": "02c289c4471cd1ba4b0ff3e7c304afe395c5026a"
+  },
+  {
+    "file": "checkpoint-2000/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base-plus",
+    "revision": "02c289c4471cd1ba4b0ff3e7c304afe395c5026a"
+  },
+  {
+    "file": "checkpoint-2500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base-plus",
+    "revision": "02c289c4471cd1ba4b0ff3e7c304afe395c5026a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-base-plus",
+    "revision": "02c289c4471cd1ba4b0ff3e7c304afe395c5026a"
+  },
+  {
+    "file": "checkpoint-1500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-large",
+    "revision": "e70e3a062ec399c46008ee55d1fb52c7ba338d5c"
+  },
+  {
+    "file": "checkpoint-2000/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-large",
+    "revision": "e70e3a062ec399c46008ee55d1fb52c7ba338d5c"
+  },
+  {
+    "file": "checkpoint-2500/training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-large",
+    "revision": "e70e3a062ec399c46008ee55d1fb52c7ba338d5c"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "patrickvonplaten/wavlm-libri-clean-100h-large",
+    "revision": "e70e3a062ec399c46008ee55d1fb52c7ba338d5c"
+  },
+  {
+    "file": "checkpoint-500/training_args.bin",
+    "repository": "philschmid/bart-large-cnn-samsum",
+    "revision": "e49b3d60d923f12db22bdd363356f1a4c68532ad"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "philschmid/bart-large-cnn-samsum",
+    "revision": "e49b3d60d923f12db22bdd363356f1a4c68532ad"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "philschmid/distilbert-base-multilingual-cased-sentiment",
+    "revision": "b45a713783e49ac09c94dfda4bff847f4ad771c5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "philschmid/flair-ner-english-ontonotes-large",
+    "revision": "468b3456104669dfd7ccc1885fc7b01ce2b27ee1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "philschmid/flan-t5-base-samsum",
+    "revision": "dab5b3234360d786065ab29c6dd5af00a0bff05f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "philschmid/pyannote-segmentation",
+    "revision": "d13283ce236dd60ccbe5dafe181ae8fc57e85bfb"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "philschmid/tiny-bert-sst2-distilled",
+    "revision": "874eb28543ea7a7df80b6158bbf772d203efcab6"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "phiyodr/bert-large-finetuned-squad2",
+    "revision": "5f4b89a4f92c4c975bb405548fc62869dc70f312"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "pisar/speaker-diarization-community-1",
+    "revision": "26d8f135ef438a50366992ea8612d70c129af22d"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "pisar/speaker-diarization-community-1",
+    "revision": "26d8f135ef438a50366992ea8612d70c129af22d"
+  },
+  {
+    "file": "duck_detect.pt",
+    "repository": "pollen-robotics/microduck-duck-detector",
+    "revision": "9b24ae0589c97b43611dfd97247a2fcbec9c8bae"
+  },
+  {
+    "file": "object_detect.pt",
+    "repository": "pollen-robotics/microduck-object-detector",
+    "revision": "abcd5f646fe398cfbde8f120e3bc775cd579ee5d"
+  },
+  {
+    "file": "person_detect.pt",
+    "repository": "pollen-robotics/microduck-person-detector",
+    "revision": "972ea1b4f539ac953719e290fb2b6876e4a49a0c"
+  },
+  {
+    "file": "best.pt",
+    "repository": "poorvika4566/YOLOv8-Traffic-Sign-Light-OCR",
+    "revision": "03c2490e410294c268a4587b59a795612db85d5c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "PooryaPiroozfar/Flair-Persian-NER",
+    "revision": "c68ea9d098dbbc88e3d95c4bdd79ee08b0d7185d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "popcornell/pyannote-segmentation-chime6-mixer6",
+    "revision": "a79e66dcd274b0efebe99292e12e07188067f7e0"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "pprokopidis/elNER18-bert-base-greek-uncased-v1-bs8-e150-lr5e-06",
+    "revision": "84304928430cabc38f3157ae04175ac2dbc5ee7f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "prath0029/Zerodefect-1.0",
+    "revision": "2a331f070d37ae4c3bf317b8f43d614e32eebc29"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "PrimeQA/tydiqa-boolean-question-classifier",
+    "revision": "3a86131ea15cce3baeabba78cb64d0d35d373f67"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "prithivida/grammar_error_correcter_v1",
+    "revision": "28f92ee33c2512814c22268b056a725364dae143"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "prithivida/parrot_adequacy_model",
+    "revision": "87a35bc291d7455cfc86fc5f6a374c92de0156af"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "prithivida/parrot_paraphraser_on_T5",
+    "revision": "9f32aa1e456e8e8a90d97e8673365f3090fa49fa"
+  },
+  {
+    "file": "yolov8_baseline.pt",
+    "repository": "pulipakav-1/gerberformer",
+    "revision": "51fd7db80fc6e550d52181a1cd0d1a0d17c76280"
+  },
+  {
+    "file": "yolov8_gerber_alpha010.pt",
+    "repository": "pulipakav-1/gerberformer",
+    "revision": "51fd7db80fc6e550d52181a1cd0d1a0d17c76280"
+  },
+  {
+    "file": "yolov8_gerber_alpha025.pt",
+    "repository": "pulipakav-1/gerberformer",
+    "revision": "51fd7db80fc6e550d52181a1cd0d1a0d17c76280"
+  },
+  {
+    "file": "yolov8_gerber_alpha050.pt",
+    "repository": "pulipakav-1/gerberformer",
+    "revision": "51fd7db80fc6e550d52181a1cd0d1a0d17c76280"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "pyannote-community/speaker-diarization-community-1",
+    "revision": "8a527374977391da736e0daaef26855d949d9685"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "pyannote-community/speaker-diarization-community-1",
+    "revision": "8a527374977391da736e0daaef26855d949d9685"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "pyannote/ci-segmentation",
+    "revision": "6a32662a07995c775f4d1113f5766b5b977af37f"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "pyannote/wespeaker-voxceleb-resnet34-LM",
+    "revision": "837717ddb9ff5507820346191109dc79c958d614"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "pysentimiento/robertuito-emotion-analysis",
+    "revision": "bcd6835f4d1ab1a061bd7437c9d762623c8437ad"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "q-future/one-align",
+    "revision": "dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "qanastek/51-languages-classifier",
+    "revision": "966ca1a15a30f218ad48561943f046d809d4ed26"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "qanastek/pos-french",
+    "revision": "30ca0021a0d21c5bd27b0c10bf26012d081bcd50"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "qanastek/pos-french-camembert-flair",
+    "revision": "ceef7e8e36f3d92621dfefe3c77f94a26c50d3bf"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "QCRI/bert-base-multilingual-cased-pos-english",
+    "revision": "997ca3fe700f07d95caef6d6bd868c7bb2ba357e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "qiyuw/WSPAlign-ft-kftt",
+    "revision": "5952a796fd19f94e0c541cd77c12b4626c7fa2ad"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "qiyuw/WSPAlign-mbert-base",
+    "revision": "008b5c093f66a662644e903bc753df1fefebe415"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "quangdung/diarization-2-speaker-221226",
+    "revision": "fc2bc4da2b86dbee9a76ebf20700e1fd4f51b121"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "quangdung/diarization-2-speaker-221226",
+    "revision": "fc2bc4da2b86dbee9a76ebf20700e1fd4f51b121"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "r-f/wav2vec-english-speech-emotion-recognition",
+    "revision": "2c59b3f6092ca069fbf79629eeadd13b9f243ce8"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Rakib/roberta-base-on-cuad",
+    "revision": "c0171973e286d120865dbeb4311af5af1b47d765"
+  },
+  {
+    "file": "speaker-diarization-community-1/embedding/pytorch_model.bin",
+    "repository": "rarad/test-pyannote-modified",
+    "revision": "0c7f6a199459714878b4c01f221e47a51e9fc34a"
+  },
+  {
+    "file": "speaker-diarization-community-1/segmentation/pytorch_model.bin",
+    "repository": "rarad/test-pyannote-modified",
+    "revision": "0c7f6a199459714878b4c01f221e47a51e9fc34a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "regel-corpus/biosyn-sapbert-regel-bto",
+    "revision": "9055c0c7a65255a13bacd7ef52514bade48184bb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "regel-corpus/hunflair-enhancer",
+    "revision": "0eb0d58511b08757c92ac8b59b71363283b5bc15"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "regel-corpus/hunflair2-regel-tfbs",
+    "revision": "19e407c3112d6c55568aa612371f4622ff092f1d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Revai/pyannote-wespeaker-voxceleb-resnet34-LM",
+    "revision": "8b39fe790a820a6764b2b8b942e743c73643eac2"
+  },
+  {
+    "file": "geotrax_hbb_yolov8s_1920_v1.pt",
+    "repository": "rfonod/geo-trax",
+    "revision": "de9de9ac6d7a61dfe24359c2554851541b47e981"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "richielo/small-e-czech-finetuned-ner-wikiann",
+    "revision": "d20223af629a24f25585b6f5b80d83322aea28f9"
+  },
+  {
+    "file": "argus_yolo11l_1280.pt",
+    "repository": "RoblabWhGe/ARGUS-YOLO",
+    "revision": "94eecfdce85fb895862ceac3b3b588dfcf2c1b11"
+  },
+  {
+    "file": "argus_yolo11x_1280.pt",
+    "repository": "RoblabWhGe/ARGUS-YOLO",
+    "revision": "94eecfdce85fb895862ceac3b3b588dfcf2c1b11"
+  },
+  {
+    "file": "argus_yolo26x_1280.pt",
+    "repository": "RoblabWhGe/ARGUS-YOLO",
+    "revision": "94eecfdce85fb895862ceac3b3b588dfcf2c1b11"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "rociiu/yolo-go-stone-classifier",
+    "revision": "fdd5ed0b820a84e463a01bd4763ba6783f1ceeac"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "rociiu/yolo-go-stone-classifier",
+    "revision": "fdd5ed0b820a84e463a01bd4763ba6783f1ceeac"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "rsvp-ai/bertserini-bert-base-squad",
+    "revision": "1c93f9f29544f8ce8d6ee99133f91e5bd4dfed36"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch0.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch10.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch20.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch30.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch40.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch50.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/epoch60.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "rujutashashikanjoshi/yolo12-drone-detection-0205_full-100m",
+    "revision": "64fe1fa3d1ff98d750b6a2cbaa472311ae57f812"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch0.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch10.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch20.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch30.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch40.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch50.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch60.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch70.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/epoch80.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full-v2_1-100m",
+    "revision": "b512e8e8ef89ad7057b5ca1dcc20cbd6047050c9"
+  },
+  {
+    "file": "weights/best.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch0.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch10.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch20.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch30.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch40.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch50.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch60.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch70.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch80.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/epoch90.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "weights/last.pt",
+    "repository": "rujutashashikanjoshi/yolo26-vehicle-detection-4139_full_v1.10-100m",
+    "revision": "b97c59e58cff2f9c0f13c5533eb4063bf7881249"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Saisam/Inquirer_ner",
+    "revision": "896a0da2add37b60196cd8a9da218fe12f8a3718"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Saisam/Inquirer_ner_loc",
+    "revision": "1f6b6a2aaa28696557ef83450fcaa8b50a7e7d1b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "salmanshahid/segmentation",
+    "revision": "07d5bbe98cfc6a90dd265f3c383489cdc21ebc47"
+  },
+  {
+    "file": "best_final.pt",
+    "repository": "sangramrout/AIC_Challenge",
+    "revision": "7236e0711d01e065a3345a8161888e0ac4296ade"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "sasha/regardv3",
+    "revision": "9232a1d0729b2cfe298fbc61cad9d616fa029c04"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "sbcBI/sentiment_analysis_model",
+    "revision": "a994fec145b4e096961210b871c376a0ba8440ba"
+  },
+  {
+    "file": "monster_yolo.pt",
+    "repository": "scarletx99/botgame-monster-yolo",
+    "revision": "af5ed62d0e0c6a44c0529074461be2b9adadfc99"
+  },
+  {
+    "file": "model.pt",
+    "repository": "sdoerrich97/true_colon_rtdetr_realcolon_s123",
+    "revision": "2ad2090b12589d847bffaf57089f53fcd176f668"
+  },
+  {
+    "file": "model.pt",
+    "repository": "sdoerrich97/true_colon_yolov11m_realcolon_s123",
+    "revision": "1d36371a70634ce47be45061bc5dea1536090280"
+  },
+  {
+    "file": "model.pt",
+    "repository": "sdoerrich97/true_colon_yolov8m_realcolon_s0",
+    "revision": "f7dc6db10fe5cd42dd2da09c9d2c1b03b8c5dcba"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "segment-any-text/sat-3l",
+    "revision": "a3b7ba6b61881d619989757aea971cde7d3d6a98"
+  },
+  {
+    "file": "damage_best.pt",
+    "repository": "shanexf/car-damage-yolo11m-ft",
+    "revision": "0f389e0277d4c92bdeb97f69f6c5a17a76325a02"
+  },
+  {
+    "file": "panel_best.pt",
+    "repository": "shanexf/car-panel-yolo11s-seg-scratch",
+    "revision": "25a5e6ad22cfea68ba32eba42009b951392cd00a"
+  },
+  {
+    "file": "NanoDetector_YOLOv5m_v1.pt",
+    "repository": "sheneman/NanoDetector",
+    "revision": "2320e3a0726b08e49c765fb3bcc792a24e587037"
+  },
+  {
+    "file": "yolo26_widerdataset.pt",
+    "repository": "Shubham12864/YOLO26n-face",
+    "revision": "db780460fbe83ca7126bbc3e0f926e4e93bc9153"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Shushant/nepaliBERT",
+    "revision": "8da8e78010a2748571da2ac8993870be4d548d14"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "siebert/sentiment-roberta-large-english",
+    "revision": "74cea614e245b0832c770ec9aa51bd58df965b9c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "sikaro/pyannote-wespeaker-SimAM_ResNet100",
+    "revision": "a1e7f070fa8f369ccd569ace8cf01803f5998068"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "sikaro/pyannote-wespeaker-voxceleb-resnet152-LM",
+    "revision": "920fde95fd93ba8ed7c279f0e2b9eebb16caf208"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Skriller0208/Crop-Weed-Classifier",
+    "revision": "db8b5a8bf2982213a43ebfaffe28bd16c7fb1ea5"
+  },
+  {
+    "file": "runs/detect/train/weights/best.pt",
+    "repository": "Skriller0208/Crop-Weed-Classifier",
+    "revision": "db8b5a8bf2982213a43ebfaffe28bd16c7fb1ea5"
+  },
+  {
+    "file": "runs/detect/train/weights/last.pt",
+    "repository": "Skriller0208/Crop-Weed-Classifier",
+    "revision": "db8b5a8bf2982213a43ebfaffe28bd16c7fb1ea5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "skulick/xlmb-ck05-yid1",
+    "revision": "b4a92f472e8b3be966f4a7a2ce5ea19e2cf19346"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "slauw87/bart_summarisation",
+    "revision": "e6097186162a3d9d75ba0a1297640f985baadf52"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "sli521/speaker-diarization",
+    "revision": "0d1ed5b569df916a6fb306617835cb8c1d40f236"
+  },
+  {
+    "file": "best.pt",
+    "repository": "small-models-for-glam/index-card-detector-v4",
+    "revision": "5214877b9f70ee0f674d9fd8cb237083b794c936"
+  },
+  {
+    "file": "best.pt",
+    "repository": "small-models-for-glam/index-card-detector-v5",
+    "revision": "9a4622a47d84864fb95c07a58cd2fa909e9f0d42"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "smam/pyannote-segmentation-bengali-finetuned",
+    "revision": "2cf09402bdd67bc9cc40959c29419e6e992eb9eb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "smam/pyannote-segmentation-bengali-multilingual",
+    "revision": "657e7387c86e3ba7999e77940e9393de23f41b18"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "smam/pyannote-segmentation-bengali-multilingual-v2",
+    "revision": "d5e63368209a11c8b0f82c5c986400248364b444"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "smilegate-ai/kor_unsmile",
+    "revision": "f597423eeff8e6da99cad85cbe3a81adf5225637"
+  },
+  {
+    "file": "ss_v5_p6_1280_best_kys.pt",
+    "repository": "soulsoft/soulsoft_v5_p6",
+    "revision": "ff841e1f10d412269c82a8f14f9120e9fd4471ea"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "stefan-it/hmbench-ajmc-fr-hmbyt5-bs4-wsFalse-e10-lr0.00015-poolingfirst-layers-1-crfFalse-3",
+    "revision": "eda2518ce9b1b2a5230e1fc7c31898f9ed24cc37"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "stefan-it/hmbench-newseye-fi-hmbert_tiny-bs8-wsFalse-e10-lr5e-05-poolingfirst-layers-1-crfFalse-1",
+    "revision": "79185b3abf7f28c7e608fc02311ef6331eca29bb"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "stefan-it/hmbench-topres19th-en-hmbert-bs8-wsFalse-e10-lr3e-05-poolingfirst-layers-1-crfFalse-2",
+    "revision": "8c1c2e0f9f4c66840621d97393577646c5683b4a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "succinctly/text2image-prompt-generator",
+    "revision": "b7e96e38b77149daaded8f5101cdc81482330b4b"
+  },
+  {
+    "file": "model.pt",
+    "repository": "Sunix2026/Port-model",
+    "revision": "07dc43c65849a43f744317b19815ef8bfa0f174a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "syndi-models/ner-english-fast",
+    "revision": "3d3d35790f78a00ef319939b9004209d1d05f788"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tadejmagajna/flair-sl-pos",
+    "revision": "ba815bf66da987b021803b26d4245c0012bfba8e"
+  },
+  {
+    "file": "pothole2v.pt",
+    "repository": "tahaUgan/pothole-yolo11n",
+    "revision": "5cc2892b1366ca3c70d4ef4b13f1a940dddb2cc5"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tensorlake/segmentation-3.0",
+    "revision": "035d994949a433ff5a0aa4187f34fd2e1e374281"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tensorlake/wespeaker-voxceleb-resnet34-LM",
+    "revision": "2abb322acb3c15904dec967d30f5690c2fcfcb1c"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "TestZee/t5-small-finetuned-pytorch-final",
+    "revision": "c5f07e828c16d4752dbea822eaeb737655989979"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "textattack/bert-base-uncased-MNLI",
+    "revision": "3a97f689528cbd91bcc71ab29ea6c20c089d8f28"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "textattack/bert-base-uncased-SST-2",
+    "revision": "95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "textattack/bert-base-uncased-STS-B",
+    "revision": "8a1d8f1cc0523b7af746daf104ddd0c1ce5911c1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "textattack/roberta-base-CoLA",
+    "revision": "3ccf3a400f2fa75ff257eac171047603ffbe84f1"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "thanathorn/mt5-cpe-kmutt-thai-sentence-sum",
+    "revision": "cc479312c558c62618d794a961d994be2a12d0fc"
+  },
+  {
+    "file": "best.pt",
+    "repository": "TheBlindMaster/yolov8n-manga-frame-seg",
+    "revision": "66e3775b7f17dc52c220f1444a9e3c6b76efa840"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "theoracleguy/speaker-diarization-community-1",
+    "revision": "b9b9941cf4011204b8bfe45036a59a2ab21af50b"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "theoracleguy/speaker-diarization-community-1",
+    "revision": "b9b9941cf4011204b8bfe45036a59a2ab21af50b"
+  },
+  {
+    "file": "best.pt",
+    "repository": "ThreeSixNine/yolo11n-poker-table-cards",
+    "revision": "54d6f2a7060c607c7d4bbdedef229c4edd622327"
+  },
+  {
+    "file": "best_mixed.pt",
+    "repository": "ThreeSixNine/yolo11n-poker-table-cards",
+    "revision": "54d6f2a7060c607c7d4bbdedef229c4edd622327"
+  },
+  {
+    "file": "last.pt",
+    "repository": "ThreeSixNine/yolo11n-poker-table-cards",
+    "revision": "54d6f2a7060c607c7d4bbdedef229c4edd622327"
+  },
+  {
+    "file": "last_mixed.pt",
+    "repository": "ThreeSixNine/yolo11n-poker-table-cards",
+    "revision": "54d6f2a7060c607c7d4bbdedef229c4edd622327"
+  },
+  {
+    "file": "yolo_line_seg.pt",
+    "repository": "TibetanCodexAITeam/PechaBridgeLineSegmentation",
+    "revision": "6d1698db2dcd5578ecaeb0a928d96733ffc24102"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "TieIncred/distilbert-base-uncased-finetuned-emotional",
+    "revision": "d085c18db67e0901f1f60e4c3bec315b205c9c49"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "Tinigon/pyannote-diarization-community-1",
+    "revision": "5fc2fc6caa50581a1ff770282a4f1fc3a939ae3e"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "Tinigon/pyannote-diarization-community-1",
+    "revision": "5fc2fc6caa50581a1ff770282a4f1fc3a939ae3e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tmagajna/test",
+    "revision": "674999ce57135b76dd75591f8f6f8e10ae96d9b0"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "tonakaya/ai-transcribe-summarize-diarization",
+    "revision": "e9c6533307168fac6b1315b07a02fefd992ea47e"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "tonakaya/ai-transcribe-summarize-diarization",
+    "revision": "e9c6533307168fac6b1315b07a02fefd992ea47e"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "TonyStark003/speaker-diarization-3.0",
+    "revision": "f983c85e48d93fcf508c910440f6035a75742283"
+  },
+  {
+    "file": "box2boxcam-ball-v1.0.pt",
+    "repository": "Totorotibo84/box2boxcam-football-ball-detection",
+    "revision": "c3ef1ef0ac742f6d49454c1e05e1eac3f979540d"
+  },
+  {
+    "file": "best.pt",
+    "repository": "Totorotibo84/pitchlens-yolo26x-v002-teacher",
+    "revision": "a8b641fb8512909d53eb3af01ce3e7d3af58af37"
+  },
+  {
+    "file": "highres_960/best.pt",
+    "repository": "Totorotibo84/pitchlens-yolo26x-v002-teacher",
+    "revision": "a8b641fb8512909d53eb3af01ce3e7d3af58af37"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "transformersbook/pegasus-samsum",
+    "revision": "f00170164d55821831b9396cc3da176af59f30ec"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tuko-tanzwoo/bengali-diarization-natok",
+    "revision": "f16efa804bfd8a6ded4b2ad41af7f866f053133a"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "tuko-tanzwoo/bengali-diarization-natok1",
+    "revision": "9662f8edfb232cbe501b992552fab1a639ce199c"
+  },
+  {
+    "file": "yolov5s.pt",
+    "repository": "turhancan97/yolov5-detect-trash-classification",
+    "revision": "47d22c84bbdf918c0cd65ebb220791c4008df5ff"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "TweebankNLP/bertweet-tb2_ewt-pos-tagging",
+    "revision": "1616a205d6f1953421a242105d38f58d67c82f8a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "twmkn9/albert-base-v2-squad2",
+    "revision": "eb613ac0a88a507c701b46de597aff50a1089dc1"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "ubitec/pyannote-segmentation-3.0",
+    "revision": "e66f3d3b9eb0873085418a7b813d3b369bf160bb"
+  },
+  {
+    "file": "yolo26l-cls.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26l-obb.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26l-pose.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26l-seg.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26l.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26m-cls.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26m-obb.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26m-pose.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26m-seg.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26m.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26n-cls.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26n-obb.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26n-pose.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26n-seg.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26n.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26s-cls.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26s-obb.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26s-pose.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26s-seg.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26s.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26x-cls.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26x-obb.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26x-pose.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26x-seg.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "yolo26x.pt",
+    "repository": "Ufikkkkk/YOLO26",
+    "revision": "5c3037cb9df5f6c4e207a3fe5bc88b395d4b7f20"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "UGARIT/flair_grc_bert_ner",
+    "revision": "971ad46dbb24e7314861f82465cd2184d98c3e3c"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "UGARIT/flair_grc_multi_ner",
+    "revision": "7a0442e20b01fd60743b77b7545b76ca847a98e0"
+  },
+  {
+    "file": "best.pt",
+    "repository": "uisikdag/yolo-v5-construction-machine-detection",
+    "revision": "8d9c3ed0c1dd09d11d7237a71c95ec6fc295eace"
+  },
+  {
+    "file": "best.pt",
+    "repository": "uisikdag/yolo-v5-logo-of-mimar-sinan-university-detection",
+    "revision": "cfd85318c460247351bd4d05e37d73783186a261"
+  },
+  {
+    "file": "best.pt",
+    "repository": "uisikdag/yolo-v5-rock-paper-scissors-detection",
+    "revision": "2d50d14ce7e3f840a5fb7917827e0a65fb747c26"
+  },
+  {
+    "file": "yolo11l-pose.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11l-seg.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11l.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11m-pose.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11m-seg.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11m.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11n-pose.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11n-seg.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11n.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11s-pose.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11s-seg.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11s.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11x-pose.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11x-seg.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo11x.pt",
+    "repository": "Ultralytics/YOLO11",
+    "revision": "8b8ac7d1fae7468f85dbf89670dd66f41f485aab"
+  },
+  {
+    "file": "yolo26l-cls.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26l-obb.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26l-pose.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26l-seg.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26l.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26m-cls.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26m-obb.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26m-pose.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26m-seg.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26m.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26n-cls.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26n-obb.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26n-pose.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26n-seg.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26n.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26s-cls.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26s-obb.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26s-pose.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26s-seg.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26s.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26x-cls.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26x-obb.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26x-pose.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26x-seg.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolo26x.pt",
+    "repository": "Ultralytics/YOLO26",
+    "revision": "070ac3c51435984d992ba92eb3f234daf4e4500d"
+  },
+  {
+    "file": "yolov5l.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5l6.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5m.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5m6.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5n.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5n6.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5s.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov5s6.pt",
+    "repository": "Ultralytics/YOLOv5",
+    "revision": "5bca797074771ecdfd6267d6e9be32ee201d937b"
+  },
+  {
+    "file": "yolov8l.pt",
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d"
+  },
+  {
+    "file": "yolov8m.pt",
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d"
+  },
+  {
+    "file": "yolov8n.pt",
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d"
+  },
+  {
+    "file": "yolov8s.pt",
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d"
+  },
+  {
+    "file": "yolov8x.pt",
+    "repository": "Ultralytics/YOLOv8",
+    "revision": "27f858f2dc238503a66ce10248cf7ec71a3ded5d"
+  },
+  {
+    "file": "best.pt",
+    "repository": "uonco/brain-mri-5disease-yolo26s-seg",
+    "revision": "47a8d481ac97aa21df6f31628341b2b20af68afa"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "usernamtadejm/flairbookmodel1234",
+    "revision": "1d12e5a2b5e4903e5b21eaef7bd496f9bdc96676"
+  },
+  {
+    "file": "yolo11l_640_best.pt",
+    "repository": "uzbtrust/smart-road-pci-yolo11",
+    "revision": "721d0744c5a0a3502ed5afc87cba62905a159b3d"
+  },
+  {
+    "file": "yolo11l_640_last.pt",
+    "repository": "uzbtrust/smart-road-pci-yolo11",
+    "revision": "721d0744c5a0a3502ed5afc87cba62905a159b3d"
+  },
+  {
+    "file": "yolo11m_1024_best.pt",
+    "repository": "uzbtrust/smart-road-pci-yolo11",
+    "revision": "721d0744c5a0a3502ed5afc87cba62905a159b3d"
+  },
+  {
+    "file": "yolo11m_1024_last.pt",
+    "repository": "uzbtrust/smart-road-pci-yolo11",
+    "revision": "721d0744c5a0a3502ed5afc87cba62905a159b3d"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "valhalla/t5-base-e2e-qg",
+    "revision": "c652651334cd5516f2bd0f0fb5303a01a678024e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "valhalla/t5-base-qg-hl",
+    "revision": "6b9bc6f65b1df793cd1d08674b149263b0b88515"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "valhalla/t5-small-qa-qg-hl",
+    "revision": "a9d81e686f2169360fd59d8329235d3c4ba74f4f"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "valhalla/t5-small-qg-hl",
+    "revision": "9fdee3255929ba5f0b9d45e76e1e0184f664a368"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "vibhorag101/roberta-base-suicide-prediction-phr",
+    "revision": "6e9b96d32711c81d8fc7bd0b221355f2d497ba44"
+  },
+  {
+    "file": "cobotsort_yolo11n.pt",
+    "repository": "VictorGoncalves/cobotsort-yolo11n-cubes",
+    "revision": "7ff62124a5c355fa1c56b6fca00c70d41eb8e294"
+  },
+  {
+    "file": "best.pt",
+    "repository": "vineetsarpal/yolov11n-car-damage",
+    "revision": "ad93b6cbb6f1e14a385945c43cd36cf700385c86"
+  },
+  {
+    "file": "brick_kilns_finder_yolo_model.pt",
+    "repository": "vitala100/brick-kiln-yolo-detector",
+    "revision": "702ec4db390855db3c161b3a6c224eff87645da3"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "vumichien/whisper-medium-jp",
+    "revision": "660fde35b27cc012c76a2ccef2b03f3a11c88d7f"
+  },
+  {
+    "file": "best.pt",
+    "repository": "vvvvtrt/yolov8-alcohol-detector",
+    "revision": "cd479bd90e05ff9cff470c27c4996e9f2207f68a"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "wannaphong/wav2vec2-large-xlsr-53-th-cv8-newmm",
+    "revision": "18381b4cfbe8b2e7462827f2c6dea681a31ef5b9"
+  },
+  {
+    "file": "model.pt",
+    "repository": "Werea-co/Werea-Gemstone-Person-Object-Detector-Small",
+    "revision": "0f04b977c3c86bb057e72a8bd5bd968ced3be0c3"
+  },
+  {
+    "file": "best.pt",
+    "repository": "wh1tel1ne/object.detection_thesis",
+    "revision": "02d0a48b83a88272c8ad5b29b5f08d72383928e1"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "Wikidepia/SB-AutoSegment",
+    "revision": "56d5349e734c305764dee3937ddcc241b71e772f"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "Wikidepia/wav2vec2-xls-r-300m-indonesian",
+    "revision": "8a9d507f0804f8e5fca07b17214b2c0266ba7491"
+  },
+  {
+    "file": "sayeye_10class_seg.pt",
+    "repository": "window7458/sayeye-yolo11n-seg-10class",
+    "revision": "d1fe76185ded4504556cadb5da795cca12daf51e"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "wu981526092/Sentence-Level-Stereotype-Detector",
+    "revision": "5c75e032b25a9bb695d3e4b9379c31a791a8d006"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "XSY/albert-base-v2-fakenews-discriminator",
+    "revision": "49230d434cd1df26a368a2284ada7aeeacd8f25b"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "yanekyuk/camembert-keyword-extractor",
+    "revision": "99e635ce87c9b2b3a4abd3497a1993a5fcc6237a"
+  },
+  {
+    "file": "best.pt",
+    "repository": "yash0158/yolov5m-license-plate",
+    "revision": "600efa90e164b0232518df2d1e0c6c650e056cd2"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "yiyanghkust/finbert-fls",
+    "revision": "443586dc31c765c0aaf1c4daaed8cf3643c92fa5"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "youzanai/bert-product-title-chinese",
+    "revision": "b42a1dd0733c2936276cebf90a0bbb69dce9a83d"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "yudiwbs/absa_elektronik_aspek_v2",
+    "revision": "625c0dd8474bc8e36df08a75f13a86d22427ff9b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "yyjjtt/test-model",
+    "revision": "3ea8330f61a47f16861415359f09ff0c6a210f27"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "zarifmahir21/bengali-speaker-diarization_v1",
+    "revision": "71f92ba2caa06bc87c8a1eca3c731c4c84779328"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "zarifmahir21/bengali-speaker-diarization_v2",
+    "revision": "7c461a13572c7db0e0b49c2a0d6a9e7c73919d88"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "zenoverflow/pyannote_3_0_alt",
+    "revision": "dba126384fa8d000a7134d29950d36320a76129b"
+  },
+  {
+    "file": "pytorch_model.bin",
+    "repository": "zermok/segmentation",
+    "revision": "7cc8981665aa696b79c11c0339e73602af4c7350"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "zhiqiulin/clip-flant5-xl",
+    "revision": "3b4a6b1b618f4e286f5353b5b5147a3ae7d9ec55"
+  },
+  {
+    "file": "training_args.bin",
+    "repository": "zhiqiulin/clip-flant5-xxl",
+    "revision": "89bad6fffe1126b24d4360c1e1f69145eb6103aa"
+  },
+  {
+    "file": "embedding/pytorch_model.bin",
+    "repository": "zjl1998/speaker-diarization-community-1",
+    "revision": "c148fd16588dea4d50afdcd4c225ea5c50d7e769"
+  },
+  {
+    "file": "segmentation/pytorch_model.bin",
+    "repository": "zjl1998/speaker-diarization-community-1",
+    "revision": "c148fd16588dea4d50afdcd4c225ea5c50d7e769"
+  },
+  {
+    "file": "coral_detector/best.pt",
+    "repository": "zjunlp/Ocean-yolo",
+    "revision": "226c809345fb331d04ac7d0087475759483fbbf7"
+  },
+  {
+    "file": "fish_detector/best.pt",
+    "repository": "zjunlp/Ocean-yolo",
+    "revision": "226c809345fb331d04ac7d0087475759483fbbf7"
+  },
+  {
+    "file": "sonar_detector/best.pt",
+    "repository": "zjunlp/Ocean-yolo",
+    "revision": "226c809345fb331d04ac7d0087475759483fbbf7"
+  }
+]

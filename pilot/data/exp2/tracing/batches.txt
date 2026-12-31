@@ -1,0 +1,20 @@
+2026-12-30T11:20:22Z started, 60 GB free
+2026-12-30T11:30:26Z ended, exit code 124 (124: the time of this batch was over), 11 files traced so far
+2026-12-30T18:50:57Z batch 2 started, at most 1800 seconds, 60 GB free
+2026-12-30T18:52:28Z refused file: status 401, reason None; a traced file at the same moment: 302; UNCLEAR
+2026-12-30T18:52:28Z STOPPED: files were reported as not available, and it is not clear why. They are open again, the answers are kept
+2026-12-30T18:52:28Z batch 2 ended, exit code 77 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 25 files done so far, of them closed 0
+2026-12-30T19:27:18Z stored answer: status 401, a traced file worked at the same moment; final
+2026-12-30T19:27:19Z batch 3 started, at most 6000 seconds, 60 GB free
+2026-12-30T20:32:17Z note: batch 3 was broken off at about 20:18 UTC by a stop in the app; the machine then restarted. 438 files done were kept, the file in progress stays open. The researcher asked to continue at 20:19:08 UTC
+2026-12-30T20:32:35Z batch 4 started, at most 6000 seconds, 60 GB free
+2026-12-30T21:28:16Z batch 4 ended, exit code 1 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 1165 files done so far, of them closed 1
+2026-12-30T22:56:58Z batch 3 ended, no exit code: broken off at about 2026-12-30T20:18Z by a stop in the app, last trace saved at 20:16, 438 files done at that time. This entry was added afterwards by hand
+2026-12-31T05:53:03Z batch 5 started, at most 1200 seconds, 60 GB free
+2026-12-31T05:53:14Z batch 5 ended, exit code 1 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 1169 files done so far, of them closed 1
+2026-12-31T06:55:41Z batch 6 started, at most 1200 seconds, 60 GB free
+2026-12-31T06:55:46Z batch 6 ended, exit code 1 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 1169 files done so far, of them closed 1
+2026-12-31T07:57:33Z batch 7 started, at most 1200 seconds, 60 GB free
+2026-12-31T07:57:39Z batch 7 ended, exit code 1 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 1169 files done so far, of them closed 1
+2026-12-31T08:59:32Z batch 8 started, at most 1200 seconds, 60 GB free
+2026-12-31T08:59:38Z batch 8 ended, exit code 0 (0: all traced, 124: time over, 75: request limit, 76: technical failures, 77: unclear refusal, 1: files still open), 1170 files done so far, of them closed 1

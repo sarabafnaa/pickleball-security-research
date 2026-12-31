@@ -1,0 +1,34 @@
+repository,test_case,file,reason
+Gurveer05/moon-crater-boulder-detection-yolov5,yolov5,,a file of this repository cannot be fully traced
+HugoHE/yolov10-bdd-finetune,ultralytics,,a file of this repository cannot be fully traced
+HugoHE/yolov10-kitti-finetune,ultralytics,,a file of this repository cannot be fully traced
+HugoHE/yolov10-voc-finetune,ultralytics,,a file of this repository cannot be fully traced
+JSWOOK/pyannote_3_fine_tuning,pyannote,training_args.bin,training-state or settings file
+Jaret/finetuned-afr-babaloon-pyannote-seg-3.0,pyannote,training_args.bin,training-state or settings file
+LisaGollner/YOLOv8_trained_Bombe,ultralytics,,a file of this repository cannot be fully traced
+MidnightRunner/Ultralytics,ultralytics,,a file of this repository cannot be fully traced
+MidnightRunner/Ultralytics,ultralytics,segm/deepfashion2_yolov8s-seg.pt,empty import list
+allen546/beekeeper-robot-detector,,,not available at the revision recorded with the listing
+aryantyagiase/yolov8-fire-smoke-detection,ultralytics,,a file of this repository cannot be fully traced
+aryantyagiase/yolov8-fire-smoke-detection,ultralytics,,matching repository with no eligible file
+aryantyagiase/yolov8-fire-smoke-detection,ultralytics,best.pt,empty import list
+hunflair/biosyn-sapbert-bc2gn-no-ab3p,flair,,a file of this repository cannot be fully traced
+hunflair/biosyn-sapbert-bc2gn-no-ab3p,flair,,matching repository with no eligible file
+hunflair/biosyn-sapbert-bc2gn-no-ab3p,flair,pytorch_model.bin,empty import list
+hunflair/biosyn-sapbert-bc5cdr-chemical-no-ab3p,flair,,a file of this repository cannot be fully traced
+hunflair/biosyn-sapbert-bc5cdr-chemical-no-ab3p,flair,,matching repository with no eligible file
+hunflair/biosyn-sapbert-bc5cdr-chemical-no-ab3p,flair,pytorch_model.bin,empty import list
+hunflair/sapbert-ncbi-taxonomy-no-ab3p,flair,,a file of this repository cannot be fully traced
+hunflair/sapbert-ncbi-taxonomy-no-ab3p,flair,,matching repository with no eligible file
+hunflair/sapbert-ncbi-taxonomy-no-ab3p,flair,pytorch_model.bin,empty import list
+kamilakesbi/speaker-segmentation-fine-tuned-callhome-jpn,pyannote,training_args.bin,training-state or settings file
+ljamesdatascience/BillboardAdvertDetectionYOLOV5,yolov5,,a file of this repository cannot be fully traced
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-306/optimizer.pt,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-306/rng_state.pth,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-306/scheduler.pt,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-306/training_args.bin,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-456/optimizer.pt,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-456/rng_state.pth,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-456/scheduler.pt,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,checkpoint-456/training_args.bin,training-state or settings file
+lucius-40/speaker-segmentation-fine-tuned-bengali,pyannote,training_args.bin,training-state or settings file

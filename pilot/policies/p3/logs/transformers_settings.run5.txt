@@ -1,0 +1,15 @@
+-------------------------------------------------------------
+Generating CPG and policy for: transformers_settings
+Creating CPG:
+/joern/joern-cli/target/universal/stage/pysrc2cpg -J-Xmx33554432k libraries/transformers/src -o /tmp/transformers_settings.cpg
+Traceback (most recent call last):
+  File "/pickleball/evaluation/generate-policies.py", line 214, in <module>
+    generate_policy(librarycfg, systemcfg, systemmem)
+  File "/pickleball/evaluation/generate-policies.py", line 129, in generate_policy
+    pickleball.create_cpg(
+  File "/pickleball/pickleball-generate.py", line 82, in create_cpg
+    result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/joern/joern-cli/target/universal/stage/pysrc2cpg', '-J-Xmx33554432k', 'libraries/transformers/src', '-o', '/tmp/transformers_settings.cpg']' returned non-zero exit status 137.

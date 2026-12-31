@@ -2,7 +2,7 @@
 
 The rules are in `preregistration.md` and `amendments.md` (Amendments 1, 2 and 4). This page only gives the order of the commands. Every step that collects data, traces files or calculates coverage needs the author's own approval first.
 
-When this file was committed, no Experiment 2 listing, model file, coverage or rescue result existed. The scripts had been tested on made-up data only.
+When this file was first committed (30 December 2026), no Experiment 2 listing, model file, coverage or rescue result existed. The scripts had been tested on made-up data only.
 
 | File | Purpose |
 | --- | --- |
@@ -18,6 +18,21 @@ When this file was committed, no Experiment 2 listing, model file, coverage or r
 | `test_*exp2*.py` | Tests on made-up data. `test_exp2_chain.py` runs all steps below against a made-up server |
 
 Python 3.9 or later, and nothing else, except for tracing (Docker) and the policies (see `envs/policy-generation/README.md`).
+
+## The route that is used (Amendment 9)
+
+Link rule 4 is not decided by people. Steps 1 to 3 below are done as written. The analyzer ran out of memory for the settings case (part J). Then, instead of steps 4 to 7:
+
+```
+python3 pilot/exp2_cards.py fetch      # the model cards are not in the repository (Data Note 1)
+python3 pilot/exp2_first.py groups --approved-run
+# commit all inputs, then in each of two clean copies of that commit:
+python3 pilot/exp2_first.py run --approved-run --core59 evaluation/weights-only/weightsonly.json
+python3 pilot/check_first.py --pilot pilot --core59 evaluation/weights-only/weightsonly.json
+python3 pilot/repro.py compare FIRST/pilot SECOND/pilot --experiment exp2
+```
+
+`exp2_first.py` calculates everything with the fewest and with the most links and gives no decision. `check_first.py` repeats it with separate code. Whoever has seen the groups or the results can no longer label.
 
 ## Order of work
 

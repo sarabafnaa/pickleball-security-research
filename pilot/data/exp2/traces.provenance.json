@@ -1,0 +1,8 @@
+{
+  "status": "final",
+  "traces_sha256": "42bb16dce18f3c08fb5845e90b377db258e44afe60157fa74e48cbd74c81f333",
+  "tracer_sha256": "20b3cd3577ba1de3b0c0c6237389e11847e9bad3d70f9b719f4fce9305a2d977",
+  "python": "3.13.18",
+  "files": 1170,
+  "incomplete": 12
+}
